@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "La soberanía no puede quedar en manos de la improvisación",
+  "texto": "El diputado nacional Sebastián Galmarini analiza la actuación del gobierno argentino, con el Canciller Quirno a la cabeza, tras el revés judicial por Malvinas. La nota La soberanía no puede quedar en manos de la improvisación se publicó primero en Infocielo . Escrita por Sebastián Galmarini Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/la-soberania-no-puede-quedar-en-manos-de-la-improvisacion",
+  "publicado": "2026-11-28T22:23:04+00:00",
+  "id": "ffcdf7c78ce4c7da",
+  "titulo_norm": "la soberanía no puede quedar en manos de la improvisación",
+  "resumen": "El diputado nacional Sebastián Galmarini critica la actuación del gobierno, encabezado por el canciller Quirno, tras un revés judicial por Malvinas. Sostiene que la soberanía no puede quedar en manos de la improvisación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T22:27:30+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "La Plata 1",
   "autor": "La Plata 1",
   "tipo": "nota",

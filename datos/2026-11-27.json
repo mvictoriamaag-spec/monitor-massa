@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "www.examedia.com.ar",
+  "autor": "www.examedia.com.ar",
+  "tipo": "nota",
+  "titulo": "Misiones: Passalacqua rompió con el Frente Renovador y lanzó su candidatura a gobernador - Medios Provincia",
+  "texto": "El jefe provincial liderará el Movimiento por lo que Viene y pidió mayor transparencia y control sobre las cuentas públicas misioneras. El gobernador de Misi…",
+  "url": "https://www.examedia.com.ar/portada/post/88318945",
+  "publicado": "2026-11-27T23:48:44+00:00",
+  "id": "c089fa78ceea88fc",
+  "titulo_norm": "misiones passalacqua rompió con el frente renovador y lanzó su candidatura a gobernador medios provincia",
+  "resumen": "Passalacqua rompió con el Frente Renovador, lidera el Movimiento por lo que Viene y lanzó su candidatura a gobernador de Misiones. Pidió mayor transparencia y control sobre las cuentas públicas provinciales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T22:27:30+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Bache3000",
   "autor": "Bache3000",
   "tipo": "nota",
