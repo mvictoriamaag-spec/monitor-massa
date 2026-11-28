@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Clarin.com",
+  "autor": "Clarin.com",
+  "tipo": "nota",
+  "titulo": "Suspensión de las PASO: el PJ prepara su tercera cumbre con Massa, Máximo y Kicillof y quiere dar el golpe en Diputados",
+  "texto": "Será antes del 16 de diciembre, cuando se votaría la Reforma Política en la Cámara baja. Gerardo Zamora ya ofreció recibir a los dirigentes en Santiago del Estero. En paralelo, surgen diferencias sobre cómo hacer una eventual interna si no hay primarias obligatorias.",
+  "url": "https://www.clarin.com/politica/suspension-paso-pj-prepara-tercera-cumbre-massa-maximo-kicillof-quiere-dar-golpe-diputados_0_Saslugpirn.html",
+  "publicado": "2026-11-28T20:18:23+00:00",
+  "id": "e696d8c72e9d6148",
+  "titulo_norm": "suspensión de las paso el pj prepara su tercera cumbre con massa máximo y kicillof y quiere dar el golpe en diputados",
+  "resumen": "El PJ prepara una tercera cumbre con Sergio Massa, Máximo Kirchner y Axel Kicillof para impulsar la suspensión de las PASO antes del 16 de diciembre, cuando Diputados votaría la reforma política. Surgen diferencias sobre cómo hacer una eventual interna.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T20:27:11+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador pidió explicaciones a Pablo Quirno tras el fallo sobre Malvinas y pidió abrir una \"mesa de diálogo\"",
+  "texto": "El espacio liderado por Sergio Massa planteó el pedido tras el fallo que rechazó frenar preventivamente la explotación petrolera y propuso consensuar una respuesta antes de marzo de 2027.",
+  "url": "https://elintransigente.com/2026/11/28/frente-renovador-pidio-explicaciones-pablo-quirno-fallo-sobre-malvinas-pidio-abrir-mesa-dialogo/",
+  "publicado": "2026-11-28T20:17:47+00:00",
+  "id": "ba7df9b2a809297a",
+  "titulo_norm": "el frente renovador pidió explicaciones a pablo quirno tras el fallo sobre malvinas y pidió abrir una mesa de diálogo",
+  "resumen": "El Frente Renovador, espacio liderado por Sergio Massa, pidió explicaciones al canciller Pablo Quirno tras el fallo sobre Malvinas que rechazó frenar preventivamente la explotación petrolera. Propone una \"mesa de diálogo\" y consensuar una respuesta antes de marzo de 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T20:27:11+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
@@ -30,6 +62,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-11-28T19:57:05+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Argentino Diario",
+  "autor": "El Argentino Diario",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador pide que Quirno explique la estrategia por Malvinas",
+  "texto": "El espacio de Massa advierte que el fallo de Hamburgo le deja un argumento al Reino Unido y propone una mesa con todas las fuerzas, Tierra del Fuego y ex cancilleres.",
+  "url": "https://elargentinodiario.com.ar/politica/28/11/2026/el-frente-renovador-pide-que-quirno-explique-la-estrategia-por-malvinas/",
+  "publicado": "2026-11-28T19:26:20+00:00",
+  "id": "ccd830e08ff4bd0d",
+  "titulo_norm": "el frente renovador pide que quirno explique la estrategia por malvinas",
+  "resumen": "El espacio de Sergio Massa pide que Pablo Quirno explique su estrategia por Malvinas, advirtiendo que el fallo de Hamburgo da un argumento al Reino Unido. Propone una mesa con todas las fuerzas políticas, Tierra del Fuego y ex cancilleres.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T20:27:11+00:00"
  },
  {
   "plataforma": "portal",
