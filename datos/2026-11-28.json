@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "C5N",
+  "autor": "C5N",
+  "tipo": "nota",
+  "titulo": "El respaldo de Sergio Massa a Pedro Sánchez antes de las elecciones en España: \"¡Fuerza!\"",
+  "texto": "En la previa de los comicios generales en España, Sergio Massa publicó una foto de Pedro Sánchez en sus redes sociales y le envió un mensaje de apoyo.",
+  "url": "https://www.c5n.com/politica/el-respaldo-sergio-massa-pedro-sanchez-antes-las-elecciones-espana-fuerza-n255569",
+  "publicado": "2026-11-28T23:19:00+00:00",
+  "id": "fdd81b415e987721",
+  "titulo_norm": "el respaldo de sergio massa a pedro sánchez antes de las elecciones en españa fuerza",
+  "resumen": "C5N informa que Sergio Massa publicó una foto de Pedro Sánchez en sus redes antes de las elecciones generales en España, con un mensaje de apoyo: \"¡Fuerza!\". Es una declaración de respaldo propia de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T23:27:26+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "La Política Online",
   "autor": "La Política Online",
   "tipo": "nota",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-11-28T22:27:30+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Noticias Tornquist",
+  "autor": "Noticias Tornquist",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador pidió explicaciones al Gobierno por la estrategia sobre Malvinas",
+  "texto": "Reclaman que el canciller informe ante el Congreso.",
+  "url": "https://www.noticiastornquist.com.ar/2026/11/28/el-frente-renovador-pidio-explicaciones-al-gobierno-por-la-estrategia-sobre-malvinas-1/",
+  "publicado": "2026-11-28T22:02:50+00:00",
+  "id": "d1cfe5d9b84c4a6d",
+  "titulo_norm": "el frente renovador pidió explicaciones al gobierno por la estrategia sobre malvinas",
+  "resumen": "El Frente Renovador reclamó al Gobierno explicaciones sobre su estrategia en torno a Malvinas y pidió que el canciller informe ante el Congreso. Es una posición de crítica o reclamo del bloque.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T23:27:26+00:00"
  },
  {
   "plataforma": "interior",
