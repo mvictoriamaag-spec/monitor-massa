@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "Hartos con los “caprichos bonaerenses”: el candidato del Norte que puede desplazar a Kicillof",
+  "texto": "El peronismo del interior empieza a marcar distancia de la pelea en la Provincia y reclama internas para definir 2027. Quintela, Zamora y Massa aparecen en distintas combinaciones mientras Kicillof busca ampliar su armado y la suspensión de las PASO reordena todas las estrategias",
+  "url": "https://www.cronista.com/columnistas/hartos-con-los-caprichos-bonaerenses-el-candidato-del-norte-que-puede-desplazar-a-kicillof/",
+  "publicado": "2026-11-28T14:01:23+00:00",
+  "id": "eae30b747d22c628",
+  "titulo_norm": "hartos con los caprichos bonaerenses el candidato del norte que puede desplazar a kicillof",
+  "resumen": "El peronismo del interior toma distancia de la disputa bonaerense y reclama internas para definir 2027. Massa aparece en distintas combinaciones de candidaturas junto a Quintela y Zamora, mientras Kicillof amplía su armado tras la suspensión de las PASO.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T14:06:42+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Voz de San Justo",
   "autor": "La Voz de San Justo",
