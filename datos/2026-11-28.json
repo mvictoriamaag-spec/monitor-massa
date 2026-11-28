@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Malvinas: el peronismo cuestionó la estrategia de LLA tras el fallo del Tribunal del Mar y llevarán el tema al Congreso",
+  "texto": "Dirigentes del PJ y el Frente Renovador cuestionaron los pasos de Cancillería de llevar el reclamo contra el proyecto petrolero Sea Lion ante un tribunal internacional. Leer más",
+  "url": "https://www.perfil.com/politica/malvinas-el-peronismo-cuestiono-la-estrategia-de-quirno-tras-el-fallo-del-tribunal-del-mar-y-pidio-explicaciones-en-el-congreso-aDd6r8S93XHF",
+  "publicado": "2026-11-28T19:43:09+00:00",
+  "id": "c6b7c28241d8c19b",
+  "titulo_norm": "malvinas el peronismo cuestionó la estrategia de lla tras el fallo del tribunal del mar y llevarán el tema al congreso",
+  "resumen": "Dirigentes del PJ y del Frente Renovador cuestionan la estrategia de Cancillería de llevar el reclamo por el proyecto petrolero Sea Lion a un tribunal internacional, tras el fallo del Tribunal del Mar sobre Malvinas. El tema irá al Congreso.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T19:57:05+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "El Esquiu",
+  "autor": "El Esquiu",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador pidió que Quirno explique la estrategia del Gobierno en el Congreso",
+  "texto": "",
+  "url": "https://www.elesquiu.com/politica/2026/11/28/el-frente-renovador-pidio-que-quirno-explique-la-estrategia-del-gobierno-en-el-congreso-605133.html",
+  "publicado": "2026-11-28T19:30:00+00:00",
+  "id": "858f0bef1208c5a7",
+  "titulo_norm": "el frente renovador pidió que quirno explique la estrategia del gobierno en el congreso",
+  "resumen": "El Frente Renovador pidió que el canciller Quirno explique en el Congreso la estrategia del Gobierno en el reclamo por Malvinas. La nota sólo incluye el título, sin detalles adicionales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T19:57:05+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Popular",
   "autor": "Diario Popular",
