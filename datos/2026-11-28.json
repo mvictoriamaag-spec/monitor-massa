@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Diario Pregon de Jujuy",
+  "autor": "Diario Pregon de Jujuy",
+  "tipo": "nota",
+  "titulo": "Malvinas: el Frente Renovador pidió que Pablo Quirno se presente en el Congreso y solicitó al Gobierno abrir una mesa de diálogo",
+  "texto": "El espacio liderado por Sergio Massa pidi&oacute; explicaciones al canciller acerca de la estrategia que adopta el Gobierno por el reclamo de soberan&iacute;a.",
+  "url": "https://www.pregon.com.ar/nota/-75896/2026/11/malvinas--el-frente-renovador-pidio-que-pablo-quirno-se-presente-en-el-congreso-y-solicito-al-gobierno-abrir-una-mesa-de-dialogo",
+  "publicado": "2026-11-28T18:45:44+00:00",
+  "id": "0b9103eab5d889d1",
+  "titulo_norm": "malvinas el frente renovador pidió que pablo quirno se presente en el congreso y solicitó al gobierno abrir una mesa de ",
+  "resumen": "El Frente Renovador, liderado por Sergio Massa, pidió que el canciller Pablo Quirno se presente en el Congreso para dar explicaciones sobre la estrategia del Gobierno en el reclamo de soberanía por Malvinas. También solicitó abrir una mesa de diálogo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T18:56:58+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Diario Huarpe (San Juan)",
+  "autor": "Diario Huarpe (San Juan)",
+  "tipo": "nota",
+  "titulo": "La estrategia de Cristina y Massa para complicar la candidatura de Kicillof",
+  "texto": "La suspensión de las PASO nacionales y las negociaciones por cargos en Buenos Aires profundizan la disputa por el liderazgo del PJ rumbo a 2027.",
+  "url": "https://www.diariohuarpe.com/nota/cristina-kirchner-y-massa-desafian-a-kicillof-por-la-candidatura-presidencial-2026112815450",
+  "publicado": "2026-11-28T18:45:00+00:00",
+  "id": "5d59adaa2797998b",
+  "titulo_norm": "la estrategia de cristina y massa para complicar la candidatura de kicillof",
+  "resumen": "Nota que analiza la estrategia de Cristina Fernández y Sergio Massa para complicar la candidatura de Axel Kicillof. Señala que la suspensión de las PASO y las negociaciones por cargos en Buenos Aires profundizan la disputa por el liderazgo del PJ rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T18:56:58+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Info del Estero",
   "autor": "Info del Estero",
   "tipo": "nota",
