@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Popular",
+  "autor": "Diario Popular",
+  "tipo": "nota",
+  "titulo": "Malvinas: el Frente Renovador reclamó explicaciones a Quirno y pidió una mesa de diálogo",
+  "texto": "El espacio político que lidera Sergio Massa cuestionó la actuación del Gobierno nacional ante el Tribunal Internacional del Derecho del Mar por la explotación petrolera en el archipiélago.",
+  "url": "https://www.diariopopular.com.ar/politica/malvinas-el-frente-renovador-reclamo-explicaciones-quirno-y-pidio-una-mesa-dialogo-n931538",
+  "publicado": "2026-11-28T19:20:00+00:00",
+  "id": "e27874d311b9f360",
+  "titulo_norm": "malvinas el frente renovador reclamó explicaciones a quirno y pidió una mesa de diálogo",
+  "resumen": "El Frente Renovador, que lidera Sergio Massa, cuestionó la actuación del Gobierno nacional ante el Tribunal Internacional del Derecho del Mar por la explotación petrolera en Malvinas. Reclamó explicaciones al canciller Quirno y pidió una mesa de diálogo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T19:26:48+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Pregon de Jujuy",
   "autor": "Diario Pregon de Jujuy",
