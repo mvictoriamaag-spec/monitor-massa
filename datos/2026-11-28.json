@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "El kicillofismo y el Frente Renovador cargaron contra el Gobierno por la decisión del Tribunal del Mar sobre Malvinas",
+  "texto": "El ministro Carlos Bianco acusó a Milei de dejar pasar “casi nueve meses” desde que las empresas anunciaron su decisión de invertir; el massismo señaló que “la improvisación tiene costos”",
+  "url": "https://www.lanacion.com.ar/politica/el-kicillofismo-y-el-frente-renovador-cargaron-contra-el-gobierno-por-la-decision-del-tribunal-del-nid28112026/",
+  "publicado": "2026-11-28T17:18:12+00:00",
+  "id": "2e332afcaab82d0b",
+  "titulo_norm": "el kicillofismo y el frente renovador cargaron contra el gobierno por la decisión del tribunal del mar sobre malvinas",
+  "resumen": "El kicillofismo y el massismo cuestionan al Gobierno por la decisión del Tribunal del Mar sobre Malvinas. Bianco acusa a Milei de demorar casi nueve meses, y el massismo advierte que \"la improvisación tiene costos\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T17:26:39+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "TN",
+  "autor": "TN",
+  "tipo": "nota",
+  "titulo": "La emboscada de Cristina Kirchner y Sergio Massa contra Axel Kicillof: qué negocian en secreto para no dejarlo afuera de 2027",
+  "texto": "El mandatario bonaerense tiene dos herramientas de negociación: el desdoblamiento electoral y la eventual suspensión de las PASO provinciales. En paralelo, el massismo revisa su postura sobre la reelección de los intendentes y busca avanzar en la cobertura de las cuatro vacantes de la Suprema Corte provincial.",
+  "url": "https://tn.com.ar/politica/2026/11/28/la-jugada-de-cristina-kirchner-y-sergio-massa-contra-axel-kicillof-y-las-dos-cartas-del-gobernador-para-defender-su-candidatura/",
+  "publicado": "2026-11-28T17:11:08+00:00",
+  "id": "ee1805009bbc3ad9",
+  "titulo_norm": "la emboscada de cristina kirchner y sergio massa contra axel kicillof qué negocian en secreto para no dejarlo afuera de ",
+  "resumen": "La nota describe supuestas negociaciones entre Cristina Kirchner y Sergio Massa con Axel Kicillof de cara a 2027, centradas en el desdoblamiento electoral y la suspensión de las PASO. También menciona que el massismo revisa su postura sobre la reelección de intendentes y la cobertura de vacantes en la Suprema Corte bonaerense.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T17:26:39+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "REALPOLITIK",
   "autor": "REALPOLITIK",
   "tipo": "nota",
