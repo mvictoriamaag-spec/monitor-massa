@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Voz de San Justo",
+  "autor": "La Voz de San Justo",
+  "tipo": "nota",
+  "titulo": "Rodrigo Massa, entre las partituras del Libertador y el sueño de componer",
+  "texto": "Rodrigo Massa, entre las partituras del Libertador y el sueño de componer.",
+  "url": "https://www.lavozdesanjusto.com.ar/rodrigo-massa-entre-las-partituras-del-libertador-y-el-sueno-de-componer",
+  "publicado": "2026-11-28T13:00:00+00:00",
+  "id": "b239cf3ee1dd585d",
+  "titulo_norm": "rodrigo massa entre las partituras del libertador y el sueño de componer",
+  "resumen": "Nota sobre Rodrigo Massa, centrada en las partituras del Libertador y en su sueño de componer. Es otra persona con el mismo apellido, no Sergio Massa ni dirigentes del Frente Renovador.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T13:11:11+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Alternativa en Papel",
   "autor": "Alternativa en Papel",
   "tipo": "nota",
