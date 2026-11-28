@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "InfoPlatense",
+  "autor": "InfoPlatense",
+  "tipo": "nota",
+  "titulo": "Sin PASO, el peronismo prepara otra cumbre: Kicillof, Máximo y Massa buscan frenar la suspensión en Diputados",
+  "texto": "El peronismo prepara una tercera cumbre del PJ con Kicillof, Máximo y Massa para frenar en Diputados la suspensión de las PASO. Zamora ofreció Santiago del Estero.",
+  "url": "https://www.infoplatense.com.ar/sin-paso-el-peronismo-prepara-otra-cumbre-kicillof-maximo-y-massa-buscan-frenar-la-suspension-en-diputados/",
+  "publicado": "2026-11-28T21:33:45+00:00",
+  "id": "2b7e9695ead6368e",
+  "titulo_norm": "sin paso el peronismo prepara otra cumbre kicillof máximo y massa buscan frenar la suspensión en diputados",
+  "resumen": "Nota de InfoPlatense que anticipa una nueva cumbre del PJ con Axel Kicillof, Máximo Kirchner y Sergio Massa para frenar en Diputados la suspensión de las PASO. Se menciona que Gerardo Zamora ofreció Santiago del Estero como sede.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T21:42:17+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diario Lo Nuestro",
   "autor": "Diario Lo Nuestro",
   "tipo": "nota",
