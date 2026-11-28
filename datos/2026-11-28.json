@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Info del Estero",
+  "autor": "Info del Estero",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador cuestionó la estrategia argentina por Malvinas y pidió que Quirno explique el fallo ante el Congreso",
+  "texto": "El espacio político advirtió sobre las consecuencias jurídicas del rechazo del Tribunal Internacional del Derecho del Mar a las medidas solicitadas por la Argentina para frenar el proyecto petrolero Sea Lion.",
+  "url": "https://infodelestero.com/2026/11/28/el-frente-renovador-cuestiono-la-estrategia-argentina-por-malvinas-y-pidio-que-quirno-explique",
+  "publicado": "2026-11-28T18:27:28+00:00",
+  "id": "f6dcb422b75eebaf",
+  "titulo_norm": "el frente renovador cuestionó la estrategia argentina por malvinas y pidió que quirno explique el fallo ante el congreso",
+  "resumen": "El Frente Renovador cuestionó la estrategia argentina por Malvinas tras el rechazo del Tribunal Internacional del Derecho del Mar a las medidas pedidas para frenar el proyecto petrolero Sea Lion. Advirtió sobre consecuencias jurídicas y pidió que Quirno explique el fallo ante el Congreso.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T18:32:57+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Contexto Tucumán",
   "autor": "Contexto Tucumán",
   "tipo": "nota",
