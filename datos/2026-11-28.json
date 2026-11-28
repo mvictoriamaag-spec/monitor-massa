@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Contexto Tucumán",
+  "autor": "Contexto Tucumán",
+  "tipo": "nota",
+  "titulo": "La jugada de Cristina Kirchner y Sergio Massa contra Axel Kicillof y las dos cartas del gobernador para defender su candidatura",
+  "texto": "",
+  "url": "https://www.contextotucuman.com/nota/429691/la-jugada-de-cristina-kirchner-y-sergio-massa-contra-axel-kicillof-y-las-dos-cartas-del-gobernador-para-defender-su-candidatura.html",
+  "publicado": "2026-11-28T17:26:00+00:00",
+  "id": "a3bdd0e2021e0094",
+  "titulo_norm": "la jugada de cristina kirchner y sergio massa contra axel kicillof y las dos cartas del gobernador para defender su cand",
+  "resumen": "Nota de Contexto Tucumán que analiza una jugada atribuida a Cristina Kirchner y Sergio Massa contra el gobernador Axel Kicillof, y las dos cartas con las que Kicillof buscaría defender su candidatura.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T18:03:59+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
