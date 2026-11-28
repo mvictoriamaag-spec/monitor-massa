@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Que Pasa Web",
+  "autor": "Que Pasa Web",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini criticó la gestión de Julio Zamora: \"No aguantamos mas\"",
+  "texto": "La referente del Frente Renovador cuestionó \"el deterioro de los servicios municipales, la falta de planificación urbana y las prioridades de la actual gestión\". Además, convocó a construir una nueva etapa de propuestas para el distrito.",
+  "url": "https://www.quepasaweb.com.ar/malena-galmarini-critico-la-gestion-de-julio-zamora-no-aguantamos-mas-szn1/",
+  "publicado": "2026-11-28T15:21:00+00:00",
+  "id": "cd357e085a98c5ed",
+  "titulo_norm": "malena galmarini criticó la gestión de julio zamora no aguantamos mas",
+  "resumen": "Malena Galmarini, referente del Frente Renovador, criticó la gestión de Julio Zamora por el deterioro de los servicios municipales, la falta de planificación urbana y las prioridades actuales. Convocó a construir una nueva etapa de propuestas para el distrito.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T15:26:31+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
