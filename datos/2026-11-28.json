@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "La Plata 1",
+  "autor": "La Plata 1",
+  "tipo": "nota",
+  "titulo": "Massa desembarcó en Córdoba y apuntó contra Milei por las PASO: “El Gobierno se apura si celebra”",
+  "texto": "El líder del Frente Renovador participó de una actividad universitaria y cuestionó al Gobierno nacional. Su visita se produjo en medio de los movimientos del...",
+  "url": "https://www.laplata1.com/2026-11-28/massa-desembarco-en-cordoba-y-apunto-contra-milei-por-las-paso-el-gobierno-se-apura-si-celebra-127376/",
+  "publicado": "2026-11-28T21:41:00+00:00",
+  "id": "25a8470c438a62c0",
+  "titulo_norm": "massa desembarcó en córdoba y apuntó contra milei por las paso el gobierno se apura si celebra",
+  "resumen": "Sergio Massa, líder del Frente Renovador, visitó Córdoba para participar de una actividad universitaria y cuestionó al Gobierno de Milei por las PASO con la frase “El Gobierno se apura si celebra”. Es una crítica política al oficialismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T22:03:00+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "InfoPlatense",
   "autor": "InfoPlatense",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-11-28T21:42:17+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "InfoYa",
+  "autor": "InfoYa",
+  "tipo": "nota",
+  "titulo": "La jugada de Cristina Kirchner y Sergio Massa contra Axel Kicillof",
+  "texto": "El mandatario bonaerense tiene dos cartas para defender su candidatura en la negociación: el desdoblamiento electoral y la eventual suspensión de las PASO provinciales",
+  "url": "https://www.diarioinfoya.com.ar/politica/la-jugada-de-cristina-kirchner-y-sergio-massa-contra-axel-kicillof/",
+  "publicado": "2026-11-28T21:10:00+00:00",
+  "id": "3b0cc887d8dc713a",
+  "titulo_norm": "la jugada de cristina kirchner y sergio massa contra axel kicillof",
+  "resumen": "Análisis de una supuesta jugada de Cristina Kirchner y Sergio Massa frente a Axel Kicillof en la negociación interna. El gobernador tendría dos cartas para defender su candidatura: el desdoblamiento electoral y una eventual suspensión de las PASO provinciales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T22:03:00+00:00"
  },
  {
   "plataforma": "portal",
