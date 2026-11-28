@@ -1,6 +1,23 @@
 [
  {
   "plataforma": "x",
+  "fuente": "El Profe Romero @romerodiario",
+  "autor": "El Profe Romero @romerodiario",
+  "tipo": "post",
+  "titulo": "",
+  "texto": "Con Massa, asado. Con Milei, paloma. Y encima más cara. Una Argentina sin impuestos, dicen.",
+  "url": "https://x.com/romerodiario/status/2126678549327188131",
+  "seguidores": 223478,
+  "publicado": "2026-11-28T14:04:12+00:00",
+  "id": "a4e9ef7f9ac4544d",
+  "titulo_norm": "",
+  "resumen": "Publicación satírica de El Profe Romero que contrapone a Massa, asociado con el asado, a Milei, asociado con la paloma, más cara aún. Ironiza sobre la promesa de una Argentina sin impuestos, en tono crítico hacia el gobierno actual.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T14:10:47+00:00"
+ },
+ {
+  "plataforma": "x",
   "fuente": "Carlos Zenozain @zenozain_carlos",
   "autor": "Carlos Zenozain @zenozain_carlos",
   "tipo": "post",
