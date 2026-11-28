@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Los Andes (Mendoza)",
+  "autor": "Los Andes (Mendoza)",
+  "tipo": "nota",
+  "titulo": "La reacción opositora al fallo por Malvinas: críticas a la estrategia de Casa Rosada y pedido de diálogo",
+  "texto": "El Frente Renovador y el Gobierno de la Provincia de Buenos Aires lanzaron duros comunicados contra el Reino Unido y la política exterior de Javier Milei.",
+  "url": "https://www.losandes.com.ar/politica/la-reaccion-opositora-al-fallo-malvinas-criticas-la-estrategia-casa-rosada-y-pedido-dialogo-n6015942",
+  "publicado": "2026-11-28T20:26:00+00:00",
+  "id": "01aa5a2d626470d7",
+  "titulo_norm": "la reacción opositora al fallo por malvinas críticas a la estrategia de casa rosada y pedido de diálogo",
+  "resumen": "Nota sobre la reacción opositora al fallo por Malvinas. El Frente Renovador y el Gobierno bonaerense emitieron duros comunicados contra el Reino Unido y la política exterior de Javier Milei, y la opositora crítica la estrategia de Casa Rosada y pide diálogo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T20:32:53+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
