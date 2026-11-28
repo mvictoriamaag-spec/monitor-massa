@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Minuto Uno",
+  "autor": "Minuto Uno",
+  "tipo": "nota",
+  "titulo": "\"Ese abrazo eterno que une a España y Argentina\": Sergio Massa apoyó a Pedro Sánchez de cara a las elecciones",
+  "texto": "El exministro argentino compartió una foto de Pedro Sánchez antes de las elecciones en España y le deseó \"fuerza\" de cara a un domingo clave.",
+  "url": "https://www.minutouno.com/politica/ese-abrazo-eterno-que-une-espana-y-argentina-sergio-massa-apoyo-pedro-sanchez-cara-las-elecciones-n6350427",
+  "publicado": "2026-11-28T23:23:00+00:00",
+  "id": "34105d34afe1ac20",
+  "titulo_norm": "ese abrazo eterno que une a españa y argentina sergio massa apoyó a pedro sánchez de cara a las elecciones",
+  "resumen": "Sergio Massa expresó su apoyo a Pedro Sánchez antes de las elecciones en España. Compartió una foto del presidente español, habló de un abrazo que une a ambos países y le deseó fuerza para un domingo clave.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-28T23:33:25+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "C5N",
   "autor": "C5N",
   "tipo": "nota",
