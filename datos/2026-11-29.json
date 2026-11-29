@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Eduardo German",
+  "autor": "Eduardo German",
+  "tipo": "nota",
+  "titulo": "Quintela, ante la juventud del Frente Renovador: «El futuro de nuestro movimiento también se construye escuchando",
+  "texto": "El gobernador riojano difundió este sábado la charla del miércoles en la sede de CABA del espacio de Sergio Massa, en el ciclo de Formación Política. Ese mismo día ya había destacado a Massa, Kicil…",
+  "url": "https://eduardogerman.com/2026/11/29/quintela-juventud-frente-renovador-futuro-movimiento-escuchando/",
+  "publicado": "2026-11-29T13:00:30+00:00",
+  "id": "aead691a6939a901",
+  "titulo_norm": "quintela ante la juventud del frente renovador el futuro de nuestro movimiento también se construye escuchando",
+  "resumen": "El gobernador riojano Quintela difundió la charla que dio a la juventud del Frente Renovador en su sede de CABA, dentro del ciclo de Formación Política. Ese mismo día ya había destacado a Massa y a otros dirigentes del espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T13:14:11+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "La Plata 1",
   "autor": "La Plata 1",
@@ -46,6 +62,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-11-29T11:43:57+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Fenix951",
+  "autor": "Fenix951",
+  "tipo": "nota",
+  "titulo": "Massa comparó al peronismo con un avión: Una definición que abrió el debate politico",
+  "texto": "",
+  "url": "https://www.fenix951.com.ar/noticia.php?id=362086",
+  "publicado": "2026-11-29T05:53:10+00:00",
+  "id": "6341358f2ecd1d47",
+  "titulo_norm": "massa comparó al peronismo con un avión una definición que abrió el debate politico",
+  "resumen": "Sergio Massa comparó al peronismo con un avión, una definición que abrió debate en el ámbito político. La nota gira en torno a esa metáfora y a las reacciones que generó.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T13:14:11+00:00"
  },
  {
   "plataforma": "nacional",
