@@ -336,6 +336,22 @@
   "recolectado": "2026-11-29T01:27:39+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Diario Huarpe",
+  "autor": "Diario Huarpe",
+  "tipo": "nota",
+  "titulo": "Se recalienta la interna peronista: la jugada de Cristina y Massa contra Kicillof",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzc4Sl8wN1pfbmo0NWlXeU5DZUhSN09aV2ppTHpKby1vUlpqWS1KRjdIWV9kZ1RVN0h1bk1lb3pXV2IyV0NJZl9EUnVnRzhaR2dSVE9CUmptZFdtVUhsWlZLYUtHU3FCUUZ1Q21LNnNDbzQ0cTZoMUVmOGhQU05md1hYV2VkaXppUFN5Ul96R0FMakkyMEM5TGZBQWtla1otZzVMakh3X0N5V3NtZ2lLQ0xxVXNoVVc5ZFFTcmEtTkZNNGM?oc=5",
+  "publicado": "2026-11-28T18:50:34+00:00",
+  "id": "a35a949dd878dc8c",
+  "titulo_norm": "se recalienta la interna peronista la jugada de cristina y massa contra kicillof",
+  "resumen": "Nota sobre la interna del peronismo que señala una jugada conjunta de Cristina Kirchner y Sergio Massa contra Kicillof. Massa aparece como protagonista de una maniobra dentro del espacio peronista.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T17:11:12+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Pregon de Jujuy",
   "autor": "Diario Pregon de Jujuy",
