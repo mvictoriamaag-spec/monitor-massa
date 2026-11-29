@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "TN",
+  "autor": "TN",
+  "tipo": "nota",
+  "titulo": "En medio de las diferencias internas, Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir a su candidato presidencial",
+  "texto": "El avance de la reforma electoral que impulsa Javier Milei obligó al peronismo a explorar alternativas para evitar una ruptura. El rol de Cristina Kirchner y las conversaciones con otras fuerzas opositoras.",
+  "url": "https://tn.com.ar/politica/2026/11/29/en-medio-de-las-internas-massa-kicillof-y-el-pj-federal-buscan-acordar-un-mecanismo-para-elegir-a-su-candidato-presidencial/",
+  "publicado": "2026-11-29T23:26:45+00:00",
+  "id": "b30cf5823d25c3fd",
+  "titulo_norm": "en medio de las diferencias internas massa kicillof y el pj federal buscan acordar un mecanismo para elegir a su candida",
+  "resumen": "Massa, Kicillof y el PJ federal buscan acordar un mecanismo para elegir al candidato presidencial en medio de diferencias internas. La nota vincula el movimiento con la reforma electoral impulsada por Javier Milei y con el rol de Cristina Kirchner.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T23:45:27+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "periodismoypunto",
+  "autor": "periodismoypunto",
+  "tipo": "nota",
+  "titulo": "Massa respaldo a Pedro Sánchez en España",
+  "texto": "",
+  "url": "https://periodismoypunto.com/contenido/5331/massa-respaldo-a-pedro-sanchez-en-espana",
+  "publicado": "2026-11-29T22:07:30+00:00",
+  "id": "ba5870a00b61d569",
+  "titulo_norm": "massa respaldo a pedro sánchez en españa",
+  "resumen": "Massa expresó su respaldo al presidente del Gobierno español, Pedro Sánchez. Es una declaración de apoyo del dirigente argentino hacia el líder socialista.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T23:45:27+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Clarín",
   "autor": "Clarín",
   "tipo": "nota",
