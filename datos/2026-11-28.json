@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "diario5dias.com.ar",
+  "autor": "diario5dias.com.ar",
+  "tipo": "nota",
+  "titulo": "Del reclamo por las PASO a impulsar a Massa: el giro de Mario Giacobbe que no pasó desapercibido en el PJ de Berazategui",
+  "texto": "Las piezas comenzaron a moverse dentro del peronismo bonaerense de cara a 2027 y, en Berazategui, algunos dirigentes que buscan recuperar protagonismo ya empezaron a fijar posición sobre el futuro del PJ.",
+  "url": "https://diario5dias.com.ar/noticia/Del-reclamo-PASO-impulsar-Massa",
+  "publicado": "2026-11-29T01:58:25+00:00",
+  "id": "3b90e9c01c837335",
+  "titulo_norm": "del reclamo por las paso a impulsar a massa el giro de mario giacobbe que no pasó desapercibido en el pj de berazategui",
+  "resumen": "El dirigente del PJ de Berazategui Mario Giacobbe cambió su postura: pasó de reclamar por las PASO a impulsar a Massa, en un movimiento que se nota en el peronismo bonaerense rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T02:03:21+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Fenix951",
   "autor": "Fenix951",
   "tipo": "nota",
