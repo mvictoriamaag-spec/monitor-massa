@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Deudores alimentarios afuera de la cancha y los recitales: Diputados dio media sanción al veto en espectáculos pagos",
+  "texto": "La Cámara Baja otorgó media sanción a un proyecto unificado de Ayelén Rasquetti (FR) y Natalia Blanco (PRO) que obliga a organizadores y asociaciones deportivas a controlar el Registro de Deudores Alimentarios Morosos antes de permitir el ingreso a eventos pagos, bajo pena de fuertes multas y clausuras. La nota Deudores alimentarios afuera de la cancha y los recitales: Diputados dio media sanción al veto en espectáculos pagos se publicó primero en Infocielo . Escrita por Gonzalo Seoane Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/deudores-alimentarios-afuera-de-la-cancha-y-los-recitales-diputados-dio-media-sancion-al-veto-en-espectaculos-pagos",
+  "publicado": "2026-11-29T13:52:36+00:00",
+  "id": "0e7a8f3c86a4aece",
+  "titulo_norm": "deudores alimentarios afuera de la cancha y los recitales diputados dio media sanción al veto en espectáculos pagos",
+  "resumen": "Diputados dio media sanción a un proyecto de Ayelén Rasquetti (FR) y Natalia Blanco (PRO) que obliga a organizadores de eventos pagos y clubes a controlar el Registro de Deudores Alimentarios Morosos antes de permitir el ingreso, bajo pena de multas y clausuras.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T13:59:10+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "DameNoticias",
   "autor": "DameNoticias",
