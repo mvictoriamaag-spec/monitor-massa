@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Diario El Independiente",
+  "autor": "Diario El Independiente",
+  "tipo": "nota",
+  "titulo": "Malvinas: el Frente Renovador pidió una mesa de diálogo y que Quirno vaya el Congreso",
+  "texto": "El espacio liderado por Sergio Massa pidió explicaciones al canciller acerca de la estrategia que adopta el Gobierno por el reclamo de soberanía",
+  "url": "https://www.elindependiente.com.ar/pagina.php?id=387847",
+  "publicado": "2026-11-29T01:51:05+00:00",
+  "id": "399e04aa019a98e9",
+  "titulo_norm": "malvinas el frente renovador pidió una mesa de diálogo y que quirno vaya el congreso",
+  "resumen": "El Frente Renovador, espacio liderado por Sergio Massa, pidió una mesa de diálogo y que el canciller Quirno explique en el Congreso la estrategia del Gobierno en el reclamo de soberanía sobre Malvinas. Es un pedido de la oposición.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T22:30:16+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Fenix951",
   "autor": "Fenix951",
   "tipo": "nota",
