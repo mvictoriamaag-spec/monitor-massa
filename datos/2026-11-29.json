@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "TN",
+  "autor": "TN",
+  "tipo": "nota",
+  "titulo": "La apuesta de Milei para blindar su alianza con Trump, la jugada de Massa con Duhalde y el cortocircuito entre Caputo y Menem",
+  "texto": "La Casa Rosada busca dar un marco institucional al vínculo con Estados Unidos, mientras que el peronismo negocia su armado electoral para 2027. Los problemas informáticos en Diputados volvieron a exponer las diferencias entre el asesor presidencial y el titular de la Cámara baja.",
+  "url": "https://tn.com.ar/politica/2026/11/29/la-apuesta-de-milei-para-blindar-su-alianza-con-trump-la-jugada-de-massa-con-duhalde-y-el-cortocircuito-entre-caputo-y-menem/",
+  "publicado": "2026-11-29T17:07:54+00:00",
+  "id": "fb65d22032056f4b",
+  "titulo_norm": "la apuesta de milei para blindar su alianza con trump la jugada de massa con duhalde y el cortocircuito entre caputo y m",
+  "resumen": "Nota de TN sobre el armado electoral del peronismo rumbo a 2027, que menciona una jugada de Sergio Massa junto a Duhalde. También aborda el vínculo de Milei con Trump y las diferencias entre Caputo y Menem por problemas informáticos en Diputados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T17:29:33+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Canciller",
   "autor": "El Canciller",
