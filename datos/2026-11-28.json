@@ -144,6 +144,22 @@
   "recolectado": "2026-11-28T23:27:26+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Diario Digital Conclusión",
+  "autor": "Diario Digital Conclusión",
+  "tipo": "nota",
+  "titulo": "Fallo por Malvinas: el Frente Renovador pidió abrir una mesa de diálogo y que Quirno se presente en el Congreso",
+  "texto": "El espacio que comanda el ex ministro de Economía Sergio Massa realizó un posteo en la red social X para referirse acerca de la decisión del Tribunal Internacional del Derecho del Mar TIDM titulado En política exterior la improvisación tiene costos enormes y los pagan todos los argentinos",
+  "url": "https://www.conclusion.com.ar/politica/fallo-por-malvinas-el-frente-renovador-pidio-abrir-una-mesa-de-dialogo-y-que-quirno-se-presente-en-el-congreso/11/2026/",
+  "publicado": "2026-11-28T21:55:35+00:00",
+  "id": "47ecb60d2823cb0c",
+  "titulo_norm": "fallo por malvinas el frente renovador pidió abrir una mesa de diálogo y que quirno se presente en el congreso",
+  "resumen": "El Frente Renovador, espacio que comanda Sergio Massa, publicó en X una crítica al fallo del Tribunal Internacional del Derecho del Mar sobre Malvinas. Pidió abrir una mesa de diálogo y que Quirno se presente en el Congreso, acusando improvisación en política exterior.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T21:30:06+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "La Plata 1",
   "autor": "La Plata 1",
