@@ -32,6 +32,22 @@
   "recolectado": "2026-11-29T13:44:09+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "Elecciones 2027: desde el espacio de Kicillof plantean que sin PASO solo hay dos opciones para definir un candidato",
+  "texto": "Lo dijo Carlos Bianco, ministro de Gobierno bonaerense y mano derecha del gobernador bonaerense, en alusión a Sergio Massa. Señaló que de concretarse la suspensión de las Primarias deberán sentarse a dialogar entre el sector de Cristina Kirchner y el de Movimiento Derecho al Futuro.",
+  "url": "https://www.clarin.com/politica/elecciones-2027-espacio-kicillof-plantean-paso-solo-opciones-definir-candidato_0_SsMDO7d8VM.html",
+  "publicado": "2026-11-29T13:28:14+00:00",
+  "id": "9d7c1b1f16403229",
+  "titulo_norm": "elecciones 2027 desde el espacio de kicillof plantean que sin paso solo hay dos opciones para definir un candidato",
+  "resumen": "Carlos Bianco, ministro de Gobierno bonaerense, alude a Sergio Massa al advertir que, si se suspenden las PASO, solo quedarían dos opciones para definir candidato: dialogar entre el sector de Cristina Kirchner y Movimiento Derecho al Futuro.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T16:29:43+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Eduardo German",
   "autor": "Eduardo German",
