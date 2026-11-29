@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Ámbito",
+  "autor": "Ámbito",
+  "tipo": "nota",
+  "titulo": "A horas de las elecciones en España, Sergio Massa devuelve gentilezas y envía apoyo a Pedro Sánchez",
+  "texto": "El líder del Frente Renovador posteó en sus redes sociales un mensaje en favor del mandatario español. Un triunfo sería un golpe para el presidente argentino Javier Milei, enemigo declarado de Sánchez. En 2023, el mensaje había sido al revés.",
+  "url": "https://www.ambito.com/politica/a-horas-las-elecciones-espana-sergio-massa-devuelve-gentilezas-y-envia-apoyo-pedro-sanchez-n6350432",
+  "publicado": "2026-11-29T00:26:00+00:00",
+  "id": "4697f8275d05282d",
+  "titulo_norm": "a horas de las elecciones en españa sergio massa devuelve gentilezas y envía apoyo a pedro sánchez",
+  "resumen": "Sergio Massa publicó en redes un mensaje de apoyo a Pedro Sánchez antes de las elecciones en España. La nota remarca que un triunfo sería un golpe para Javier Milei, enemigo declarado de Sánchez, y que en 2023 el gesto había sido al revés.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T00:33:52+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Minuto Uno",
   "autor": "Minuto Uno",
   "tipo": "nota",
