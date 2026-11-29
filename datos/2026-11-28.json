@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "HolaSalta Noticias",
+  "autor": "HolaSalta Noticias",
+  "tipo": "nota",
+  "titulo": "Elecciones en España: Sergio Massa envió un mensaje de apoyo a Pedro Sánchez",
+  "texto": "El exministro de Economía respaldó al presidente del Gobierno español en la víspera de las elecciones en España que definirán la conducción del país.",
+  "url": "https://holasalta.com/post/elecciones-en-espana-sergio-massa-envio-un-mensaje-de-apoyo-a-pedro-sanchez/",
+  "publicado": "2026-11-29T00:30:39+00:00",
+  "id": "ef57067bbf6cb3d0",
+  "titulo_norm": "elecciones en españa sergio massa envió un mensaje de apoyo a pedro sánchez",
+  "resumen": "Nota de HolaSalta Noticias que informa que Sergio Massa, exministro de Economía argentino, envió un mensaje de respaldo al presidente del Gobierno español, Pedro Sánchez, en la víspera de las elecciones en España.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T00:42:33+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Ámbito",
   "autor": "Ámbito",
