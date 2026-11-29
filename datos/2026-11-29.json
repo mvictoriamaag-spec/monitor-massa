@@ -32,6 +32,22 @@
   "recolectado": "2026-11-29T20:15:00+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Contexto Tucumán",
+  "autor": "Contexto Tucumán",
+  "tipo": "nota",
+  "titulo": "La apuesta de Javier Milei para blindar su alianza con Trump, la jugada de Massa con Duhalde y el cortocircuito entre Caputo y Menem",
+  "texto": "",
+  "url": "https://www.contextotucuman.com/nota/429760/la-apuesta-de-javier-milei-para-blindar-su-alianza-con-trump-la-jugada-de-massa-con-duhalde-y-el-cortocircuito-entre-caputo-y-menem.html",
+  "publicado": "2026-11-29T19:34:00+00:00",
+  "id": "093c666b0cdb5983",
+  "titulo_norm": "la apuesta de javier milei para blindar su alianza con trump la jugada de massa con duhalde y el cortocircuito entre cap",
+  "resumen": "Nota de análisis político que menciona una jugada de Sergio Massa junto a Eduardo Duhalde, en el marco de la estrategia de Javier Milei para afianzar su alianza con Trump y de un choque entre Luis Caputo y Karina Milei... ",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T22:00:02+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia 1",
   "autor": "La Noticia 1",
