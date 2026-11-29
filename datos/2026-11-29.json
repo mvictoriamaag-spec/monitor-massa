@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "DameNoticias",
+  "autor": "DameNoticias",
+  "tipo": "nota",
+  "titulo": "Massa manifestó su apoyo a Sánchez de cara a los comicios en España",
+  "texto": "",
+  "url": "https://damenoticias.com/nota/661189-massa-manifesto-su-apoyo-a-sanchez-de-cara-a-los-comicios-en-espana",
+  "publicado": "2026-11-29T13:34:42+00:00",
+  "id": "b5a380f109078a57",
+  "titulo_norm": "massa manifestó su apoyo a sánchez de cara a los comicios en españa",
+  "resumen": "Massa expresó su respaldo a Pedro Sánchez de cara a las elecciones en España. La nota da cuenta de una declaración de apoyo al líder del PSOE, sin más detalles disponibles.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T13:44:09+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Eduardo German",
   "autor": "Eduardo German",
   "tipo": "nota",
