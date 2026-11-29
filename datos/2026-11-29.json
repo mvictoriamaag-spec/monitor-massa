@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Clarin.com",
+  "autor": "Clarin.com",
+  "tipo": "nota",
+  "titulo": "El “principio de revelación” de Santiago Caputo, las dudas por las PASO y la definición de Massa",
+  "texto": "El asesor volvió a apuntar contra Martín Menem y nadie garantiza la ley de Soberanía. La suspensión de las primarias todavía tiene resistencia. El plazo que puso Massa.",
+  "url": "https://www.clarin.com/politica/principio-revelacion-santiago-caputo-dudas-paso-definicion-massa_0_BXxCjvXzTd.html",
+  "publicado": "2026-11-29T19:55:57+00:00",
+  "id": "82e1faae504f9e1d",
+  "titulo_norm": "el principio de revelación de santiago caputo las dudas por las paso y la definición de massa",
+  "resumen": "Nota de Clarín sobre Santiago Caputo, que volvió a atacar a Martín Menem, y sobre las dudas por la suspensión de las PASO. Menciona que Massa fijó un plazo en ese debate.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T20:15:00+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia 1",
   "autor": "La Noticia 1",
