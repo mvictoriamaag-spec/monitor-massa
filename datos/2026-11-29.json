@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia 1",
+  "autor": "La Noticia 1",
+  "tipo": "nota",
+  "titulo": "Bianco dijo que sin PASO el PJ deberá acordar entre Kicillof y Massa para las elecciones: \"No veo más que dos opciones\"",
+  "texto": "El ministro de Gobierno bonaerense cuestionó el proyecto para eliminar las Primarias y planteó que deberán negociar los sectores que responden a Cristina Kirchner y Axel Kicillof. Además, anticipó una nueva ronda de conversaciones entre los principales referentes del peronismo.",
+  "url": "https://www.lanoticia1.com/noticia/bianco-dijo-que-sin-paso-el-pj-debera-acordar-entre-kicillof-y-massa-para-las-elecciones-no-veo-mas-que-dos-opciones",
+  "publicado": "2026-11-29T18:08:56+00:00",
+  "id": "6ee79203939ca352",
+  "titulo_norm": "bianco dijo que sin paso el pj deberá acordar entre kicillof y massa para las elecciones no veo más que dos opciones",
+  "resumen": "El ministro de Gobierno bonaerense Bianco cuestionó el proyecto para eliminar las PASO y sostuvo que el PJ deberá negociar entre Kicillof y Massa, junto a sectores cercanos a Cristina Kirchner. Anticipó una nueva ronda de conversaciones entre referentes peronistas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T18:29:45+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
