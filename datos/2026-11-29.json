@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "El Canciller",
+  "autor": "El Canciller",
+  "tipo": "nota",
+  "titulo": "\"Ese abrazo eterno que une a España y Argentina\": Massa le envió un mensaje de apoyo a Pedro Sánchez antes de las elecciones en el país europeo, y destacó \"la fuerza de las mujeres\" y de los jóvenes\".",
+  "texto": "Somos una plataforma digital de actualidad y noticias, compuesta por jóvenes profesionales expertos en la distribución de contenidos en Internet.",
+  "url": "https://elcanciller.com/placas/-ese-abrazo-eterno-que-une-a-espana-y-argentina---massa-le-envio-un-mensaje-de-apoyo-a-pedro-sanchez-antes-de-las-elecciones-en-el-pais-europeo--y-destaco--la-fuerza-de-las-mujeres--y-de-los-jovenes--_a6b0c410b6456b9ae90f1895f",
+  "publicado": "2026-11-29T15:13:15+00:00",
+  "id": "8842103edab0cfa0",
+  "titulo_norm": "ese abrazo eterno que une a españa y argentina massa le envió un mensaje de apoyo a pedro sánchez antes de las eleccione",
+  "resumen": "Sergio Massa envió un mensaje de apoyo al presidente español Pedro Sánchez antes de las elecciones en España, en el que destacó «la fuerza de las mujeres» y de los jóvenes. Es una declaración propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T16:59:28+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
