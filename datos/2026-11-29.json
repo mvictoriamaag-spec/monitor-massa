@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "Descubren otro negocio de Javier Faroni con la AFA en Miami que terminó con una demanda judicial por problemas con los pagos",
+  "texto": "DILNAY LLC, una empresa vinculada al ex diputado del Frente Renovador, participó de la organización del famoso Fan Fest de Miami para la Copa América de 2024 que anunció el Chiqui Tapia. Pero por falta de pago, un contratista le inició un juicio que se cerró cuando terceros pusieron 500 mil dólares.",
+  "url": "https://www.clarin.com/politica/descubren-negocio-javier-faroni-afa-miami-termino-demanda-judicial-problemas-pagos_0_mbJN3qSbno.html",
+  "publicado": "2026-11-29T20:31:23+00:00",
+  "id": "e3df9616b4b8bf4e",
+  "titulo_norm": "descubren otro negocio de javier faroni con la afa en miami que terminó con una demanda judicial por problemas con los p",
+  "resumen": "Clarín revela un negocio de Javier Faroni, ex diputado del Frente Renovador, con la AFA: su empresa DILNAY LLC organizó el Fan Fest para la Copa América 2024. Un contratista demandó por falta de pago; el juicio se cerró cuando terceros pusieron 500 mil dólares.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T23:30:24+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Pirámide",
   "autor": "La Pirámide",
