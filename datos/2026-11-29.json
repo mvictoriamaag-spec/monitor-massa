@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Pirámide",
+  "autor": "La Pirámide",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel cruzó a Rolando Figueroa por el gasoducto que llega al norte entrerriano",
+  "texto": "",
+  "url": "https://www.lapiramide.net/amp/noticias/2026/11/29/367080-guillermo-michel-cruzo-a-rolando-figueroa-por-el-gasoducto-que-llega-al-norte-entrerriano",
+  "publicado": "2026-11-29T20:02:51+00:00",
+  "id": "55f3dae95aaea617",
+  "titulo_norm": "guillermo michel cruzó a rolando figueroa por el gasoducto que llega al norte entrerriano",
+  "resumen": "Guillermo Michel, dirigente del Frente Renovador, cuestionó al gobernador neuquino Rolando Figueroa por el gasoducto que llega al norte entrerriano. La nota muestra una confrontación política entre ambos por esa obra energética.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-29T21:14:59+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
