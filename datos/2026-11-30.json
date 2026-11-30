@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Artificios del peronismo para ordenar una interna descarnada: del Face ID a una mesa bonaerense y la rebelión del interior",
+  "texto": "El avance parlamentario de Milei descolocó a los principales referentes del PJ. Insfrán y Zamora buscan llevar al interior la discusión por el poder. Massa trabaja en un sistema de votación por reconocimiento facial. Las alternativas de Kicillof, el factor Santilli y una mala noticia desde España",
+  "url": "https://www.infobae.com/politica/2026/11/30/artificios-del-peronismo-para-ordenar-una-interna-descarnada-del-face-id-a-una-mesa-bonaerense-y-la-rebelion-del-interior/",
+  "publicado": "2026-11-30T11:12:04+00:00",
+  "id": "a4099ac11aa79687",
+  "titulo_norm": "artificios del peronismo para ordenar una interna descarnada del face id a una mesa bonaerense y la rebelión del interio",
+  "resumen": "Nota sobre la interna del peronismo tras el avance parlamentario de Milei, que descolocó a referentes del PJ. Según el texto, Massa trabaja en un sistema de votación por reconocimiento facial para ordenar la interna, junto con movimientos de Insfrán, Zamora y Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T11:16:48+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El diario de Tandil",
   "autor": "El diario de Tandil",
