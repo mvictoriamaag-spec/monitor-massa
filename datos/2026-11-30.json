@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Una nueva encuesta ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje",
+  "texto": "Política | El relevamiento nacional de la consultora QSocial le otorga al exministro de Economía un 45% de intención de voto frente al 41% del Presidente.",
+  "url": "https://www.infoban.com.ar/30/11/2026/una-nueva-encuesta-ubica-a-sergio-massa-por-encima-de-javier-milei-en-un-eventual-balotaje/",
+  "publicado": "2026-11-30T16:45:47+00:00",
+  "id": "6d5cd4e6a315c1ad",
+  "titulo_norm": "una nueva encuesta ubica a sergio massa por encima de javier milei en un eventual balotaje",
+  "resumen": "Encuesta nacional de la consultora QSocial que ubica a Sergio Massa con 45% de intención de voto en un eventual balotaje, por encima del 41% de Javier Milei. Se presenta como noticia de política, sin declaraciones del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T17:02:43+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "24con",
   "autor": "24con",
