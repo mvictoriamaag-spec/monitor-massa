@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Provincia de Buenos Aires |",
+  "autor": "Provincia de Buenos Aires |",
+  "tipo": "nota",
+  "titulo": "Marinucci plantea registrarlos y advierte sobre la conducción temeraria",
+  "texto": "Tras los recientes episodios de conducción temeraria en los médanos de Pinamar, el ministro de Transporte de la Provincia de Buenos Aires, Martín Marinucci, planteó la necesidad de registrar los UTV y cuatriciclos para facilitar su identificación mediante imágenes aéreas y fortalecer las acciones de fiscalización.",
+  "url": "https://www.gba.gob.ar/seguridadvial/noticias/marinucci_plantea_registrarlos_y_advierte_sobre_la_conducci%C3%B3n_temeraria",
+  "publicado": "2026-11-30T12:34:17+00:00",
+  "id": "6a9683fcd7ae1b5c",
+  "titulo_norm": "marinucci plantea registrarlos y advierte sobre la conducción temeraria",
+  "resumen": "Martín Marinucci, ministro de Transporte bonaerense, propone registrar los UTV y cuatriciclos tras episodios de conducción temeraria en los médanos de Pinamar, para identificarlos desde imágenes aéreas y reforzar la fiscalización. Declaración pública sobre seguridad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T13:02:04+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Bichos de Campo",
   "autor": "Bichos de Campo",
   "tipo": "nota",
