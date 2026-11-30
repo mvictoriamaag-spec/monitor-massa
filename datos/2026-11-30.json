@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "PBA: aprobaron el proyecto de Ayelén Rasquetti que obliga a las petroleras a anticipar cambios en los combustibles",
+  "texto": "La Cámara de Diputados bonaerense dio media sanción a un proyecto de ley que busca frenar los cambios sorpresivos en los precios de los combustibles. La propuesta, impulsada por la diputada del Frente Renovador Ayelén Rasquetti, establece nuevas obligaciones para las petroleras y las estaciones de servicio, con el objetivo de garantizar mayor previsibilidad a … Continuar leyendo \"PBA: aprobaron el proyecto de Ayelén Rasquetti que obliga a las petroleras a anticipar cambios en los combustibles\"",
+  "url": "https://www.lanoticiaweb.com.ar/pba-aprobaron-el-proyecto-de-ayelen-rasquetti-que-obliga-a-las-petroleras-a-anticipar-cambios-en-los-combustibles/",
+  "publicado": "2026-11-30T21:13:57+00:00",
+  "id": "e3bd50cae531d72c",
+  "titulo_norm": "pba aprobaron el proyecto de ayelén rasquetti que obliga a las petroleras a anticipar cambios en los combustibles",
+  "resumen": "La Cámara de Diputados bonaerense dio media sanción a un proyecto de la diputada del Frente Renovador Ayelén Rasquetti para frenar cambios sorpresivos en los precios de los combustibles. Obliga a petroleras y estaciones de servicio a anticipar modificaciones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T21:33:10+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Chaco Día por Día",
+  "autor": "Chaco Día por Día",
+  "tipo": "nota",
+  "titulo": "Quieren armar una cumbre del PJ para definir cómo se eligen los candidatos sin PASO",
+  "texto": "El gobernador de Formosa, Gildo Insfrán, propuso armar una cubre del peronismo que incluya a Massa, Kicillof, Máximo y los gobernadores, para debatir cómo se definirán los candidatos, si la Cámara de Diputados termina de convertir en ley la suspensión de las PASO, que ya votó el Senado. Zamora ofreció Santiago del Estero como sede del encuentro. El senador y hombre fuerte de Santiago del Estero, Gerardo Zamora, ofreció su provincia como sede para el encuentro. “No está confirmado cuándo y dónde se haría, pero Máximo le dio el ok a Zamora para que se haga en su provincia y Melella y Zillioto contestaron que se adaptaban a lo que definiera el resto”, afirmó a LPO un dirigente que participó de las reuniones en el Hotel Emperador y la Casa de La Pampa. Todavía no se contactaron con Sergio Massa, que como afirmó durante su visita a Córdoba, cree que la pelea en Diputados todavía puede ganarse. En el entorno de Massa ponen la lupa sobre los diputados del MID, Oscar Zago y Eduardo Falcone; y la ex libertaria mendocina Lourdes Arrieta, que necesita las primarias para pelear la renovación de su mandato. Como sea, Mayans mantuvo el martes por la noche una reunión con los apoderados del PJ para analizar cómo se podría elegir un candidato a presidente, sin poner en riesgola unidad del peronismo. “Estamos trabajando e incluso hay que ver si tenemos que reformar la carta orgánica del partido”, comentó a LPO uno de los abogados que asistió el encuentro con el jefe del bloque se senadores pe",
+  "url": "https://chacodiapordia.com/quieren-armar-una-cumbre-del-pj-para-definir-como-se-eligen-los-candidatos-sin-paso/",
+  "publicado": "2026-11-30T21:03:00+00:00",
+  "id": "fff6a1b534f20c30",
+  "titulo_norm": "quieren armar una cumbre del pj para definir cómo se eligen los candidatos sin paso",
+  "resumen": "El gobernador Gildo Insfrán propone una cumbre del PJ con Sergio Massa, Kicillof, Máximo Kirchner y gobernadores para definir cómo elegir candidatos si se elimina las PASO. Massa aparece como uno de los convocados, aún sin contacto confirmado.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T21:33:10+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Letra P",
   "autor": "Letra P",
