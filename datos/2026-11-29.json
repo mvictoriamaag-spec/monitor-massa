@@ -257,6 +257,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini y una posible candidatura en Tigre: “Estoy pensando seriamente en volver a hacerlo”",
+  "texto": "De cara a las elecciones de 2027, comienza a moverse el escenario político en Tigre. En una entrevista, la dirigente reconoció que analiza volver a postularse como candidata a intendenta y lanzó fuertes cuestionamientos contra la administración de Julio Zamora. “Ahora estoy pensando seriamente en volver a hacerlo”, expresó. Consultada directamente sobre una eventual candidatura … Continuar leyendo \"Malena Galmarini y una posible candidatura en Tigre: “Estoy pensando seriamente en volver a hacerlo”\"",
+  "url": "https://www.lanoticiaweb.com.ar/malena-galmarini-y-una-posible-candidatura-en-tigre-estoy-pensando-seriamente-en-volver-a-hacerlo/",
+  "publicado": "2026-11-29T11:32:07+00:00",
+  "id": "424cdae83791af74",
+  "titulo_norm": "malena galmarini y una posible candidatura en tigre estoy pensando seriamente en volver a hacerlo",
+  "resumen": "Malena Galmarini, dirigente del Frente Renovador, evalúa volver a postularse como candidata a intendenta de Tigre de cara a 2027. En la entrevista critica con dureza la gestión del intendente Julio Zamora.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T03:45:58+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "2Urbanos",
   "autor": "2Urbanos",
   "tipo": "nota",
