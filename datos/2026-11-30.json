@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Aries On Line",
+  "autor": "Aries On Line",
+  "tipo": "nota",
+  "titulo": "Massa, Máximo Kirchner y Kicillof preparan otra cumbre para frenar la suspensión de las PASO",
+  "texto": "",
+  "url": "https://ariesonline.com.ar/contenido/217949/massa-maximo-kirchner-y-kicillof-preparan-otra-cumbre-para-frenar-la-suspension",
+  "publicado": "2026-11-30T10:05:00+00:00",
+  "id": "5d6976063d499059",
+  "titulo_norm": "massa máximo kirchner y kicillof preparan otra cumbre para frenar la suspensión de las paso",
+  "resumen": "Nota sobre la estrategia de Sergio Massa, Máximo Kirchner y Axel Kicillof, que preparan una nueva cumbre para frenar la suspensión de las PASO. Massa aparece como parte de la negociación política.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T14:05:13+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El diario de Tandil",
   "autor": "El diario de Tandil",
   "tipo": "nota",
