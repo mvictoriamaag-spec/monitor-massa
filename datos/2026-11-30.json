@@ -1,0 +1,34 @@
+[
+ {
+  "plataforma": "portal",
+  "fuente": "Alfil",
+  "autor": "Alfil",
+  "tipo": "nota",
+  "titulo": "Massa en la UNC: Perez mostró músculo e incomoda a la Casa de Trejo",
+  "texto": "",
+  "url": "https://diarioalfil.com.ar/amp/24257/massa-en-la-unc-perez-mostro-musculo-e-incomoda-a-la-casa-de-trejo",
+  "publicado": "2026-11-30T04:20:00+00:00",
+  "id": "2a63ea59cb342c42",
+  "titulo_norm": "massa en la unc perez mostró músculo e incomoda a la casa de trejo",
+  "resumen": "Nota sobre una visita o presencia de Sergio Massa en la Universidad Nacional de Córdoba. Señala que Pérez exhibió fortaleza política, lo que incomoda a la Casa de Trejo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T08:01:27+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Alfil",
+  "autor": "Alfil",
+  "tipo": "nota",
+  "titulo": "A la espera de definiciones, el massismo mueve sus fichas en el sur",
+  "texto": "",
+  "url": "https://diarioalfil.com.ar/contenido/24250/a-la-espera-de-definiciones-el-massismo-mueve-sus-fichas-en-el-sur",
+  "publicado": "2026-11-30T03:40:00+00:00",
+  "id": "c09b20cae34a51aa",
+  "titulo_norm": "a la espera de definiciones el massismo mueve sus fichas en el sur",
+  "resumen": "Nota que informa sobre el massismo en el sur del país, que mueve sus fichas políticas mientras aguarda definiciones. Refiere al espacio liderado por Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T08:01:27+00:00"
+ }
+]
