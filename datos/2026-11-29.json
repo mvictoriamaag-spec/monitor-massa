@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Prensa Mercosur",
+  "autor": "Prensa Mercosur",
+  "tipo": "nota",
+  "titulo": "Argentina — Cristina como primera opción, Massa por su experiencia y Kicillof en carrera: Freites analizó el futuro del peronismo",
+  "texto": "En diálogo con FM del Pueblo, Freites se refirió a la discusión interna del justicialismo, los posibles candidatos presidenciales y la necesidad de construir una estrategia electoral común frente al escenario económico y social que… | Noticias del MERCOSUR: política, economía y actualidad regional del Prensa Mercosur.",
+  "url": "https://prensamercosur.org/2026/11/29/argentina-cristina-como-primera-opcion-massa-por-su-experiencia-y-kicillof-en-carrera-freites-analizo-el-futuro-del-peronismo/",
+  "publicado": "2026-11-30T02:56:28+00:00",
+  "id": "54d53f8c0ded96ab",
+  "titulo_norm": "argentina cristina como primera opción massa por su experiencia y kicillof en carrera freites analizó el futuro del pero",
+  "resumen": "Freites, en diálogo con FM del Pueblo, analiza el futuro del peronismo y los posibles candidatos presidenciales: ubica a Cristina Kirchner como primera opción, a Massa por su experiencia y a Kicillof como aspirante. Plantea la necesidad de una estrategia electoral común.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T03:15:45+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
