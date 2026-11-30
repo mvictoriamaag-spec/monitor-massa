@@ -112,6 +112,22 @@
   "recolectado": "2026-11-29T18:29:45+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Red 23 Noticias",
+  "autor": "Red 23 Noticias",
+  "tipo": "nota",
+  "titulo": "Cristina como primera opción, Massa por su experiencia y Kicillof en carrera: Freites analizó el futuro del peronismo",
+  "texto": "La diputada nacional por Tierra del Fuego, profesora Andrea Freites, del Partido Justicialista (PJ), analizó el escenario político de cara a las ele",
+  "url": "https://red23noticias.com.ar/nota/20707/cristina-como-primera-opcion-massa-por-su-experiencia-y-kicillof-en-carrera-freites-analizo-el-futuro-del-peronismo/",
+  "publicado": "2026-11-29T17:57:50+00:00",
+  "id": "284a1a1a69c4710e",
+  "titulo_norm": "cristina como primera opción massa por su experiencia y kicillof en carrera freites analizó el futuro del peronismo",
+  "resumen": "La diputada nacional Andrea Freites (PJ) analiza el futuro del peronismo de cara a las elecciones. Menciona a Cristina Fernández como primera opción, a Sergio Massa por su experiencia y a Kicillof como candidato en carrera.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T00:30:28+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
