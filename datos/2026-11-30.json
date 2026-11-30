@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Cronos noticias",
+  "autor": "Cronos noticias",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini puso a la Intendencia de Tigre en la mira y tensiona con Zamora de cara a 2027",
+  "texto": "La legisladora de la provincia de Buenos Aires no descartó una candidatura a intendenta, repasó las problemáticas que atraviesa el distrito y en es",
+  "url": "https://infocronos.com.ar/nota/59114/malena-galmarini-puso-a-la-intendencia-de-tigre-en-la-mira-y-tensiona-con-zamora-de-cara-a-2027/",
+  "publicado": "2026-11-30T18:06:46+00:00",
+  "id": "180c1a7809162ae0",
+  "titulo_norm": "malena galmarini puso a la intendencia de tigre en la mira y tensiona con zamora de cara a 2027",
+  "resumen": "La legisladora bonaerense Malena Galmarini no descartó una candidatura a intendenta de Tigre, repasó problemáticas del distrito y tensiona con Zamora de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T18:18:01+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoBAN",
   "autor": "InfoBAN",
