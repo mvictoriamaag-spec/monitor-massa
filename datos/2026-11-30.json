@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Tigre: Zamora respondió con ironía a Malena Galmarini por la polémica de los faroles",
+  "texto": "Un nuevo cruce político tuvo como protagonistas al intendente de Tigre, Zamora, y a la senadora provincial Malena Galmarini. Esta vez, las diferencias entre ambos dirigentes giraron en torno a las características de las luminarias instaladas por el Municipio. La referente del Frente Renovador había cuestionado el supuesto reemplazo de los tradicionales faroles de hierro … Continuar leyendo \"Tigre: Zamora respondió con ironía a Malena Galmarini por la polémica de los faroles\"",
+  "url": "https://www.lanoticiaweb.com.ar/tigre-zamora-respondio-con-ironia-a-malena-galmarini-por-la-polemica-de-los-faroles/",
+  "publicado": "2026-11-30T23:22:14+00:00",
+  "id": "94222ce682123473",
+  "titulo_norm": "tigre zamora respondió con ironía a malena galmarini por la polémica de los faroles",
+  "resumen": "El intendente de Tigre, Zamora, respondió con ironía a la senadora provincial Malena Galmarini, referente del Frente Renovador, quien había cuestionado el reemplazo de los faroles tradicionales de hierro por otras luminarias. El cruce es político y gira en torno a la polémica.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T23:48:31+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Desalambrar",
   "autor": "Desalambrar",
   "tipo": "nota",
