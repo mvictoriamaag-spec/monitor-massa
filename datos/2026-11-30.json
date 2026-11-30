@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Urgente24",
+  "autor": "Urgente24",
+  "tipo": "nota",
+  "titulo": "Se consolida el rechazo a Milei, que pierde indecisos también contra Massa",
+  "texto": "La encuesta de QSocial volvió a indagar sobre un posible balotaje en 2027 y, al igual que con Kicillof, Javier Milei también pierde indecisos contra Massa.",
+  "url": "https://urgente24.com/actualidad/se-consolida-el-rechazo-milei-que-pierde-indecisos-tambien-contra-massa-n637752",
+  "publicado": "2026-11-30T20:03:00+00:00",
+  "id": "75d2a629a34e19b0",
+  "titulo_norm": "se consolida el rechazo a milei que pierde indecisos también contra massa",
+  "resumen": "Una encuesta de QSocial sobre un posible balotaje en 2027 muestra que Javier Milei pierde votos de indecisos frente a Sergio Massa, al igual que frente a Kicillof. La nota presenta a Massa como competidor electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T20:27:48+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
