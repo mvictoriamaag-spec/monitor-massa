@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Desalambrar",
+  "autor": "Desalambrar",
+  "tipo": "nota",
+  "titulo": "Pistolas Taser: avanza en la Legislatura bonaerense el proyecto del Frente Renovador",
+  "texto": "El proyecto de ley impulsado por el diputado provincial Carlos Puglelli avanzó hoy en la Legislatura bonaerense tras obtener la aprobación en la comisión de Legislación General, presidida por Rubén…",
+  "url": "https://desalambrar.com.ar/pistolas-taser-avanza-en-la-legislatura-bonaerense-el-proyecto-del-frente-renovador/",
+  "publicado": "2026-11-30T23:03:29+00:00",
+  "id": "4d846904b3a784cb",
+  "titulo_norm": "pistolas taser avanza en la legislatura bonaerense el proyecto del frente renovador",
+  "resumen": "Un proyecto de ley sobre pistolas Taser, impulsado por el Frente Renovador a través del diputado provincial Carlos Puglelli, avanzó en la Legislatura bonaerense tras ser aprobado en la comisión de Legislación General.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T23:18:34+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Avellaneda Hoy",
+  "autor": "Avellaneda Hoy",
+  "tipo": "nota",
+  "titulo": "Luca Bertolotto se reunió con Sergio Massa para dialogar sobre los desafíos de la Argentina en el mundo",
+  "texto": "El concejal de Avellaneda mantuvo un encuentro con el referente del Frente Renovador para intercambiar perspectivas sobre la disputa entre Estados Uni",
+  "url": "https://avellanedahoy.com.ar/nota/24798/luca-bertolotto-se-reunio-con-sergio-massa-para-dialogar-sobre-los-desafios-de-la-argentina-en-el-mundo/",
+  "publicado": "2026-11-30T23:00:50+00:00",
+  "id": "c916e9c0470020bf",
+  "titulo_norm": "luca bertolotto se reunió con sergio massa para dialogar sobre los desafíos de la argentina en el mundo",
+  "resumen": "El concejal de Avellaneda Luca Bertolotto se reunió con Sergio Massa, referente del Frente Renovador, para intercambiar perspectivas sobre los desafíos de la Argentina en el mundo y la disputa entre Estados Unidos y otros actores.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T23:18:34+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Agencia El Vigía",
   "autor": "Agencia El Vigía",
   "tipo": "nota",
