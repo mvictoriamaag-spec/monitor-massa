@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Bichos de Campo",
+  "autor": "Bichos de Campo",
+  "tipo": "nota",
+  "titulo": "Lluvia de dólares para el año electoral: Sin ayuda de la guerra ni el “dólar soja” de Massa, el agro aportaría casi 39.3",
+  "texto": "Este es un dato que interesa dentro de Casa Rosada y el ministerio de Economía, porque en pleno año electoral,",
+  "url": "https://bichosdecampo.com/lluvia-de-dolares-para-el-ano-electoral-sin-ayuda-de-la-guerra-ni-el-dolar-soja-de-massa-el-agro-aportaria-casi-39-300-millones-en-2027-el-segundo-mejor-registro-de-la-historia/",
+  "publicado": "2026-11-30T11:45:12+00:00",
+  "id": "799eb98ae899df8a",
+  "titulo_norm": "lluvia de dólares para el año electoral sin ayuda de la guerra ni el dólar soja de massa el agro aportaría casi 39 3",
+  "resumen": "Nota que estima que, en el año electoral, el agro aportaría casi 39.3 sin ayuda de la guerra ni del “dólar soja” de Massa, al que alude. El texto indica que el dato interesa en Casa Rosada y el Ministerio de Economía.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T12:01:55+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
