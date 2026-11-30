@@ -32,6 +32,22 @@
   "recolectado": "2026-11-30T12:01:55+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "La Tecla Mar del Plata",
+  "autor": "La Tecla Mar del Plata",
+  "tipo": "nota",
+  "titulo": "Presupuesto 2027: el Frente Renovador puso la lupa sobre las obras pendientes y el gasto en seguridad",
+  "texto": "El massismo presentó sus consultas sobre la ejecución de las partidas y las metas previstas para el próximo ejercicio. El bloque reclamó precisiones sobre proyectos que vuelven a figurar en las cuentas municipales y programas que no alcanzaron los objetivos previstos. Las dudas también apuntan al financiamiento de las fuerzas federales.",
+  "url": "https://www.lateclamardelplata.com.ar/67754-presupuesto-2027-el-frente-renovador-puso-la-lupa-sobre-las-obras-pendientes-y-el-gasto-en-seguridad",
+  "publicado": "2026-11-30T11:32:29+00:00",
+  "id": "539cf21bbffbb7ac",
+  "titulo_norm": "presupuesto 2027 el frente renovador puso la lupa sobre las obras pendientes y el gasto en seguridad",
+  "resumen": "El massismo y el Frente Renovador presentaron consultas sobre la ejecución del Presupuesto 2027 municipal: obras pendientes, metas incumplidas, gasto en seguridad y financiamiento de las fuerzas federales. Es un planteo crítico desde el bloque opositor.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T13:04:08+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
