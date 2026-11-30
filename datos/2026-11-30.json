@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "El diario de Tandil",
+  "autor": "El diario de Tandil",
+  "tipo": "nota",
+  "titulo": "¿Auza ya está jugando con D’Alessandro y Massa?",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkhGRWVrYjFlMU5ZaDJ0X0lGYWd3NE5MWGJ6RW1FX1d3TjlSV2Vtd0p2RmdnM1k1RGQ3S2JHUFYxUDF0aEdLWVBrbHE0NjJWb29maTlzeGJFSTNlb1NTVlFnR3pYUjRPcGJ0UnJvVHFQMEZXWVIyQW5rMlJabmJWTTVHNkdwV1UzVTdmY0FKR0N1YzdmbndjQzBqUERQdw?oc=5",
+  "publicado": "2026-11-30T09:56:50+00:00",
+  "id": "11f7db8c30028ba8",
+  "titulo_norm": "auza ya está jugando con d alessandro y massa",
+  "resumen": "Nota que pregunta si Auza ya estaría armando una jugada política junto a D'Alessandro y Sergio Massa. Sugiere un posible acercamiento o alianza entre esos dirigentes, sin más detalles.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-11-30T10:01:33+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Alfil",
   "autor": "Alfil",
   "tipo": "nota",
