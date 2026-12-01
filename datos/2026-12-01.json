@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "MDZ Online",
+  "autor": "MDZ Online",
+  "tipo": "nota",
+  "titulo": "Axel Kicillof, Sergio Massa y Máximo Kirchner, en un rompecabezas con piezas redondas y cuadradas",
+  "texto": "",
+  "url": "https://www.mdzol.com/politica/2026/12/1/axel-kicillof-sergio-massa-y-maximo-kirchner-en-un-rompecabezas-con-piezas-redondas-y-cuadradas-1999027.html",
+  "publicado": "2026-12-01T09:49:37+00:00",
+  "id": "0be5b15f9b1dc3bb",
+  "titulo_norm": "axel kicillof sergio massa y máximo kirchner en un rompecabezas con piezas redondas y cuadradas",
+  "resumen": "Nota de MDZ Online que presenta a Sergio Massa junto a Axel Kicillof y Máximo Kirchner como piezas de un rompecabezas de formas redondas y cuadradas, usando la metáfora de cómo encajan entre sí estos dirigentes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T10:04:47+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
