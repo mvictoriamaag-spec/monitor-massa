@@ -16,6 +16,22 @@
   "recolectado": "2026-12-01T18:21:13+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "elconurbano.com.ar",
+  "autor": "elconurbano.com.ar",
+  "tipo": "nota",
+  "titulo": "Luca Bertolotto y Massa analizaron el rol de Argentina en el mundo",
+  "texto": "En un escenario internacional marcado por la competencia económica y estratégica entre Estados Unidos y China, Luca Bertolotto, concejal de Avellaneda y dirigente del Frente Renovador, se reunió con Sergio Massa para conversar sobre la situación global y las oportunidades que podría ofrecerle a la Argentina.",
+  "url": "https://elconurbano.com.ar/luca-bertolotto-se-reunio-con-massa-y-analizaron-el-rol-de-la-argentina-en-el-mundo/86629/",
+  "publicado": "2026-12-01T17:29:28+00:00",
+  "id": "cfb16cfc2d22b8d8",
+  "titulo_norm": "luca bertolotto y massa analizaron el rol de argentina en el mundo",
+  "resumen": "Luca Bertolotto, concejal de Avellaneda y dirigente del Frente Renovador, se reunió con Sergio Massa para analizar la competencia entre Estados Unidos y China y las oportunidades que podría ofrecer a la Argentina.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T20:51:24+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "MDZ Online",
   "autor": "MDZ Online",
