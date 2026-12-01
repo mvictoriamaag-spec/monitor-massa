@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario Mendoza Today",
+  "autor": "Diario Mendoza Today",
+  "tipo": "nota",
+  "titulo": "El relevamiento que le saca una sonrisa a Massa ante un posible balotaje frente a Milei",
+  "texto": "El ex ministro de Economía se impondría ante el libertario en una hipotética segunda vuelta.",
+  "url": "https://mendozatoday.com.ar/nacionales/el-relevamiento-que-le-saca-una-sonrisa-a-massa-ante-un-posible-balotaje-frente-a-milei/",
+  "publicado": "2026-12-01T16:26:09+00:00",
+  "id": "ee6b0bf7e4f89014",
+  "titulo_norm": "el relevamiento que le saca una sonrisa a massa ante un posible balotaje frente a milei",
+  "resumen": "Un relevamiento de opinión proyecta que Sergio Massa, ex ministro de Economía, se impondría a Javier Milei en una hipotética segunda vuelta presidencial, con un resultado que lo favorece.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T17:20:56+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Bache3000",
   "autor": "Bache3000",
