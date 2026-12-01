@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Infoeme",
+  "autor": "Infoeme",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador realizó el plenario de cierre de año",
+  "texto": "Fue en la tarde del lunes en el Salón de Aoma con presencia de referentes, militantes y vecinos que participaron de una jornada de reflexión del trabajo realizado en el 2026. Sergio Massa, principal referente del Frente Renovador, envió su mensaje y llamó a “construir un proyecto de país alternativo”.",
+  "url": "https://www.infoeme.com/informacion-general/2026-12-1-20-25-51-frente-renovador-realizo-su-plenario-de-cierre-de-ano",
+  "publicado": "2026-12-01T23:27:49+00:00",
+  "id": "7acff67756304cf4",
+  "titulo_norm": "el frente renovador realizó el plenario de cierre de año",
+  "resumen": "El Frente Renovador realizó el plenario de cierre de año en el Salón de Aoma, con referentes, militantes y vecinos. Sergio Massa, su principal referente, envió un mensaje llamando a construir un proyecto de país alternativo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T23:36:19+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Argentino Diario",
   "autor": "El Argentino Diario",
