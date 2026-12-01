@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "AhoraMismo.com",
+  "autor": "AhoraMismo.com",
+  "tipo": "nota",
+  "titulo": "La muerte de Joe Massa, de 2 años, vuelve al foco",
+  "texto": "Un informe sobre la muerte de Joe Massa, de 2 años, señala fallas de seguridad y atención en un hospital de Australia. Su caso vuelve a captar la atención.",
+  "url": "https://ahoramismo.com/noticias/breaking-news/la-muerte-de-joe-massa-de-2-anos-vuelve-al-foco/",
+  "publicado": "2026-11-30T23:59:58+00:00",
+  "id": "afc127ce99cbdba2",
+  "titulo_norm": "la muerte de joe massa de 2 años vuelve al foco",
+  "resumen": "Una nota sobre la muerte de Joe Massa, un niño de 2 años, señala fallas de seguridad y atención en un hospital de Australia. El caso vuelve a captar atención. No se refiere a Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T00:18:33+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
   "tipo": "nota",
