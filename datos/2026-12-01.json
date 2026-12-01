@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Bache3000",
+  "autor": "Bache3000",
+  "tipo": "nota",
+  "titulo": "García Larraburu dijo que Massa le hace acordar a Kirchner y definió a Pesatti como \"el gobernador que Río Negro necesita\"",
+  "texto": "La ex senadora contó que trabaja desde hace meses con Pedro Pesatti en una alternativa para Río Negro y marcó distancia del sorismo, del que dijo d",
+  "url": "https://baribache3000.com.ar/nota/7146/garcia-larraburu-dijo-que-massa-le-hace-acordar-a-kirchner-y-definio-a-pesatti-como-el-gobernador-que-rio-negro-necesita/",
+  "publicado": "2026-12-01T16:12:35+00:00",
+  "id": "4e8e274d8fa87398",
+  "titulo_norm": "garcía larraburu dijo que massa le hace acordar a kirchner y definió a pesatti como el gobernador que río negro necesita",
+  "resumen": "La exsenadora García Larraburu dice que Sergio Massa le recuerda a Néstor Kirchner y define a Pedro Pesatti como el gobernador que Río Negro necesita. Cuenta que trabaja con Pesatti en una alternativa provincial y marca distancia del sorismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T16:35:53+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-01T16:20:49+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Diario El Norte - San Nicolás",
+  "autor": "Diario El Norte - San Nicolás",
+  "tipo": "nota",
+  "titulo": "Encuesta 2027: Massa supera a Milei en un eventual balotaje",
+  "texto": "",
+  "url": "https://diarioelnorte.com.ar/encuesta-2027-massa-supera-a-milei-en-un-eventual-balotaje/",
+  "publicado": "2026-12-01T16:10:14+00:00",
+  "id": "3158054f0ba92dff",
+  "titulo_norm": "encuesta 2027 massa supera a milei en un eventual balotaje",
+  "resumen": "Encuesta rumbo a 2027 en la que Sergio Massa aparece con más apoyo que Javier Milei en un eventual balotaje presidencial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T16:35:53+00:00"
  },
  {
   "plataforma": "interior",
