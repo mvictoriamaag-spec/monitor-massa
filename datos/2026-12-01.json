@@ -16,6 +16,22 @@
   "recolectado": "2026-12-01T15:42:49+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "» Cholila Online",
+  "autor": "» Cholila Online",
+  "tipo": "nota",
+  "titulo": "Sorpresa hacia 2027: Massa supera a Milei en un eventual balotaje",
+  "texto": "En un eventual balotaje entre Milei y Massa rumbo a 2027, la encuesta nacional de QSocial ubica al exministro con 45% frente al 41%.",
+  "url": "https://cholilaonline.ar/2026/12/sorpresa-hacia-2027-massa-supera-a-milei-en-un-eventual-balotaje.html",
+  "publicado": "2026-12-01T15:36:11+00:00",
+  "id": "c59785628ee8ab0e",
+  "titulo_norm": "sorpresa hacia 2027 massa supera a milei en un eventual balotaje",
+  "resumen": "Nota sobre una encuesta nacional de QSocial que, en un eventual balotaje rumbo a 2027, ubica a Sergio Massa con 45% frente al 41% de Javier Milei. Es un dato de encuesta, sin apoyo ni crítica explícitos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T15:50:41+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Argentino Diario",
   "autor": "El Argentino Diario",
