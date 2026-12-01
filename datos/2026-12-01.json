@@ -224,6 +224,22 @@
   "recolectado": "2026-12-01T17:05:51+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "La Letra Chica",
+  "autor": "La Letra Chica",
+  "tipo": "nota",
+  "titulo": "El massismo logró avanzar con el uso de pistolas de baja letalidad",
+  "texto": "El proyecto del Frente Renovador para habilitar las pistolas Taser en la Policía Bonaerense avanzó en Legislación General y quedó a un paso del re",
+  "url": "https://laletrachica.com.ar/nota/27041/el-massismo-logro-avanzar-con-el-uso-de-pistolas-de-baja-letalidad/",
+  "publicado": "2026-12-01T11:27:42+00:00",
+  "id": "783b0ef1abfe9cef",
+  "titulo_norm": "el massismo logró avanzar con el uso de pistolas de baja letalidad",
+  "resumen": "Nota que presenta como logro del massismo el avance del proyecto del Frente Renovador para habilitar pistolas Taser en la Policía Bonaerense, que pasó por la comisión de Legislación General.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T19:06:10+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Semanario de Junín",
   "autor": "Semanario de Junín",
