@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "MDZ Online",
+  "autor": "MDZ Online",
+  "tipo": "nota",
+  "titulo": "Una nueva encuesta pone a Sergio Massa por encima de Javier Milei en un eventual balotaje",
+  "texto": "",
+  "url": "https://www.mdzol.com/politica/2026/12/1/encuesta-massa-le-ganaria-a-milei-en-un-balotaje-y-crecen-los-votos-1999187.html",
+  "publicado": "2026-12-01T17:13:08+00:00",
+  "id": "a12d884a65792432",
+  "titulo_norm": "una nueva encuesta pone a sergio massa por encima de javier milei en un eventual balotaje",
+  "resumen": "MDZ Online informa sobre una nueva encuesta que ubica a Sergio Massa por encima de Javier Milei en un eventual balotaje. La nota presenta el dato como un resultado favorable a Massa en la competencia electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T17:33:06+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Diario Mendoza Today",
   "autor": "Diario Mendoza Today",
   "tipo": "nota",
