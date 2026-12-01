@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Corrientes Hoy",
+  "autor": "Corrientes Hoy",
+  "tipo": "nota",
+  "titulo": "Un eventual balotaje entre Milei y Massa: el dato que cambió desde julio",
+  "texto": "",
+  "url": "https://www.corrienteshoy.com/nacionales/un-eventual-balotaje-entre-milei-y-massa-el-dato-que-cambio-desde-julio.htm",
+  "publicado": "2026-12-01T14:56:31+00:00",
+  "id": "2b41191fb08be4a3",
+  "titulo_norm": "un eventual balotaje entre milei y massa el dato que cambió desde julio",
+  "resumen": "Analiza la posibilidad de un balotaje entre Javier Milei y Sergio Massa y señala un dato nuevo que modificó el escenario electoral desde julio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T15:05:38+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Aire de Santa Fe",
   "autor": "Aire de Santa Fe",
   "tipo": "nota",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-01T13:35:28+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Semanario de Junín",
+  "autor": "Semanario de Junín",
+  "tipo": "nota",
+  "titulo": "Ante la presión de La Cámpora y el massismo, Magario convocó al Senado para tratar la ley de ludopatía",
+  "texto": "",
+  "url": "https://semanariodejunin.com.ar/amp/77126/ante-la-presion-de-la-campora-y-el-massismo-magario-convoco-al-senado-para-tratar-la-ley-de-ludopatia/",
+  "publicado": "2026-12-01T10:34:00+00:00",
+  "id": "42c7b3ea109cf0ca",
+  "titulo_norm": "ante la presión de la cámpora y el massismo magario convocó al senado para tratar la ley de ludopatía",
+  "resumen": "Magario convocó al Senado para tratar la ley de ludopatía tras la presión de La Cámpora y el massismo, espacio liderado por Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T15:05:38+00:00"
  },
  {
   "plataforma": "interior",
