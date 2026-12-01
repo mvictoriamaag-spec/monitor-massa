@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "El Suburbano Digital",
+  "autor": "El Suburbano Digital",
+  "tipo": "nota",
+  "titulo": "Luca Bertolotto se reunió con Sergio Massa",
+  "texto": "El encuentro estuvo centrado en las oportunidades que puede encontrar el país en el nuevo escenario global, así como en cuestiones vinculadas con la economía, la política, la integración y la internacionalización. “En un mundo que está redefiniendo sus equilibrios de poder, nuestro país necesita construir una estrategia propia, defender sus intereses nacionales y desarrollar […]",
+  "url": "https://elsuburbanodigital.com.ar/luca-bertolotto-se-reunio-con-sergio-massa/",
+  "publicado": "2026-11-30T23:47:44+00:00",
+  "id": "aa100515e321376c",
+  "titulo_norm": "luca bertolotto se reunió con sergio massa",
+  "resumen": "Reunión entre Sergio Massa y Luca Bertolotto centrada en las oportunidades del país en el nuevo escenario global, con temas de economía, política, integración e internacionalización. Se cita la necesidad de una estrategia nacional propia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T21:51:36+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Política del Sur",
   "autor": "Política del Sur",
   "tipo": "nota",
