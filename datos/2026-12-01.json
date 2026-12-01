@@ -112,6 +112,22 @@
   "recolectado": "2026-12-01T16:35:53+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "FM del Lago Esquel",
+  "autor": "FM del Lago Esquel",
+  "tipo": "nota",
+  "titulo": "“Técnicamente podemos presentar un candidato a gobernador, pero como partido político nacional respondemos a Sergio Massa y él nos ha pedido la consolidación de la unidad”",
+  "texto": "",
+  "url": "https://fmdellagoesquel.com.ar/tecnicamente-podemos-presentar-un-candidato-a-gobernador-pero-como-partido-politico-nacional-respondemos-a-sergio-massa-y-el-nos-ha-pedido-la-consolidacion-de-la-unidad/",
+  "publicado": "2026-12-01T16:02:20+00:00",
+  "id": "33243a5df3ea04e2",
+  "titulo_norm": "técnicamente podemos presentar un candidato a gobernador pero como partido político nacional respondemos a sergio massa ",
+  "resumen": "Una dirigente o referente del Frente Renovador en Esquel afirma que, aunque el partido podría presentar candidato a gobernador, responden a Sergio Massa, quien les pidió consolidar la unidad. Muestra la subordinación a Massa en la estrategia electoral provincial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T18:36:06+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Tiempo de San Juan",
   "autor": "Tiempo de San Juan",
