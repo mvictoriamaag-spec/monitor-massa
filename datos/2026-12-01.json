@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Chaco Día por Día",
+  "autor": "Chaco Día por Día",
+  "tipo": "nota",
+  "titulo": "Diputados sesionará entre el 15 y 16 de diciembre por la suspensión de las PASO y proyectos de biocombustibles y soberanía",
+  "texto": "La Libertad Avanza y los bloques dialoguistas acordaron sesionar en la Cámara de Diputados el 15 ó 16 de diciembre con el objetivo de sancionar los proyectos de reforma electoral que tiene como eje central la suspensión de las PASO, y los proyectos de ley de Defensa de la Soberanía y de Biocombustibles. La agenda parlamentaria se definió en una reunión que mantuvo el presidente de la Cámara, Martín Menem, con los diputados de Provincias Unidas, Gisela Scaglia; del PRO, Cristian Ritondo y Javier Sanchez Wrba,; de Adelante Buenos Aires, Karina Banfi; de La Neuquinidad, Karina Maureira, de Producción y Trabajo, Nancy Picon, y de Por Santa Cruz Por la Libertad Avanza participaron el jefe del bloque Gabriel Bornoroni y la Secretaria Parlamentaria, Silvana Guidici, Castelnuovo , Nicolas Mayoraz, y Laura Rodriguez Machado. Durante la reunión también se barajó la posibilidad de poder sesionar el martes 22 para tratar otras iniciativas como Marina Mercante y Cabojate, y Super Rigi, que se tratará el 17 en el Senado pero se introducirán cambios al proyecto votado en el Senado. El encuentro se realizó un día antes de la sesión preparatoria que se efectuará este miércoles a las 11 donde se reelegirá como presidente a Martín Menem por tercer año consecutivo, quien será secundado por la massista Cecilia Moreau. Provincias Unidas reclama que se apruebe el texto sobre biocombustibles sancionado en el Senado, rechazado por el PRO porque sostiene que afecta a las pymes de biodiésel, por lo cua",
+  "url": "https://chacodiapordia.com/diputados-sesionara-entre-el-15-y-16-de-diciembre-por-la-suspension-de-las-paso-y-proyectos-de-biocombustibles-y-soberania/",
+  "publicado": "2026-12-01T22:03:45+00:00",
+  "id": "706d2ca121f6d9db",
+  "titulo_norm": "diputados sesionará entre el 15 y 16 de diciembre por la suspensión de las paso y proyectos de biocombustibles y soberan",
+  "resumen": "La Cámara de Diputados acordó sesionar el 15 o 16 de diciembre para tratar la suspensión de las PASO y proyectos de biocombustibles y soberanía. La massista Cecilia Moreau será secundada en la presidencia de la Cámara en la sesión preparatoria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T22:04:31+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel pidió una visión federal para el peronismo: \"Dejó de ser un partido nacional\"",
+  "texto": "El diputado sostuvo que el PJ pasó de tener 18 gobernadores en 2015 a contar con cinco o siete, y reclamó una mirada federal que incluya al interior.",
+  "url": "https://elintransigente.com/2026/12/01/guillermo-michel-pidio-vision-federal-peronismo-dejo-ser-partido-nacional/",
+  "publicado": "2026-12-01T21:50:18+00:00",
+  "id": "aaf94c70aec03fdb",
+  "titulo_norm": "guillermo michel pidió una visión federal para el peronismo dejó de ser un partido nacional",
+  "resumen": "El diputado Guillermo Michel reclamó una visión federal para el peronismo, señalando que el PJ pasó de tener 18 gobernadores en 2015 a contar con cinco o siete y dejó de ser un partido nacional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T22:04:31+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
   "tipo": "nota",
@@ -46,6 +78,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-01T21:21:31+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Pistolas Taser para la Policía bonaerense: el massismo avanza con un proyecto para habilitar su uso",
+  "texto": "La iniciativa impulsada por el diputado Carlos Puglelli obtuvo despacho en la Comisión de Legislación General, presidida por Rubén Eslaiman, y quedó a una sola instancia de comisión antes de llegar al…",
+  "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/pistolas-taser-para-la-policia-bonaerense-el-massismo-avanza-con-un-proyecto-para-habilitar-su-uso/",
+  "publicado": "2026-12-01T19:45:54+00:00",
+  "id": "2c2a3f3f5e457f6a",
+  "titulo_norm": "pistolas taser para la policía bonaerense el massismo avanza con un proyecto para habilitar su uso",
+  "resumen": "El massismo impulsa, a través del diputado Carlos Puglelli, un proyecto para habilitar el uso de pistolas Taser en la Policía bonaerense. La iniciativa obtuvo despacho en Legislación General y queda a una instancia de comisión de llegar al recinto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T22:04:31+00:00"
  },
  {
   "plataforma": "portal",
