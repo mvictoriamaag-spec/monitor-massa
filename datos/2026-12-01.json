@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "Según una encuesta, el 60% prefiere votar con Boleta Única en las elecciones del año próximo",
+  "texto": "El trabajo de Poliarquía se conoce cuando hay debates sobre su instrumentación en varias de las 15 provincias que aún no la utilizan; la diferencia entre votantes de Bullrich y Milei con los de Massa",
+  "url": "https://www.lanacion.com.ar/politica/segun-una-encuesta-el-60-prefiere-votar-con-boleta-unica-en-las-elecciones-del-ano-proximo-nid01122026/",
+  "publicado": "2026-12-01T16:11:08+00:00",
+  "id": "47eb9a6c1e8846b2",
+  "titulo_norm": "según una encuesta el 60 prefiere votar con boleta única en las elecciones del año próximo",
+  "resumen": "Encuesta de Poliarquía publicada por La Nación: el 60% prefiere votar con Boleta Única en las elecciones del año próximo. El texto, en el marco de debates sobre su implementación en provincias, compara el perfil de votantes de Bullrich y Milei con el de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T16:20:49+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Tiempo de San Juan",
   "autor": "Tiempo de San Juan",
