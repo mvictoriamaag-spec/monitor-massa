@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Tiempo de San Juan",
+  "autor": "Tiempo de San Juan",
+  "tipo": "nota",
+  "titulo": "Olga Riutort apuntó contra Cristina Kirchner y tiró una frase picante sobre las internas del PJ: \"Cuando un dedo se equivocó tres veces...\"",
+  "texto": "La dirigente peronista sanjuanina, radicada en Córdoba, cuestionó el peso de La Cámpora en la definición de candidaturas, reclamó una renovación de liderazgos y pidió discutir un programa de gobierno antes de elegir nombres. También habló de Axel Kicillof, Sergio Massa, el futuro del peronismo en San Juan y la gestión de Javier Milei. Reviví la entrevista completa.",
+  "url": "https://www.tiempodesanjuan.com/politica/olga-riutort-apunto-contra-cristina-kirchner-y-tiro-una-frase-picante-sobre-las-internas-del-pj-cuando-un-dedo-se-equivoco-tres-veces_1796139584",
+  "publicado": "2026-12-01T15:39:44+00:00",
+  "id": "e4dc075e5773afdc",
+  "titulo_norm": "olga riutort apuntó contra cristina kirchner y tiró una frase picante sobre las internas del pj cuando un dedo se equivo",
+  "resumen": "La dirigente peronista Olga Riutort cuestionó el peso de La Cámpora en la definición de candidaturas del PJ y pidió renovar liderazgos y discutir un programa de gobierno antes de elegir nombres. La nota también menciona a Sergio Massa, aunque como tema secundario, junto a Axel Kicillof y la gestión de Javier Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T15:42:49+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Argentino Diario",
+  "autor": "El Argentino Diario",
+  "tipo": "nota",
+  "titulo": "Encuesta: Massa le ganaría a Milei un balotaje por 45% a 41%",
+  "texto": "El relevamiento de QSocial muestra que el exministro creció siete puntos desde julio, sobre todo entre independientes. El Presidente se mantiene estable y crece entre votantes del PRO.",
+  "url": "https://elargentinodiario.com.ar/politica/01/12/2026/encuesta-massa-le-ganaria-a-milei-un-balotaje-por-45-a-41/",
+  "publicado": "2026-12-01T15:34:00+00:00",
+  "id": "868d34e6bef1a33a",
+  "titulo_norm": "encuesta massa le ganaría a milei un balotaje por 45 a 41",
+  "resumen": "Una encuesta de QSocial muestra a Sergio Massa ganándole a Javier Milei en un balotaje por 45% a 41%. Según el relevamiento, Massa creció siete puntos desde julio, sobre todo entre independientes, mientras Milei se mantiene estable y crece entre votantes del PRO.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T15:42:49+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Corrientes Hoy",
   "autor": "Corrientes Hoy",
   "tipo": "nota",
