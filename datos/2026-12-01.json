@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Argentino Diario",
+  "autor": "El Argentino Diario",
+  "tipo": "nota",
+  "titulo": "Encuesta: 60% prefiere la Boleta Única y el apoyo baja entre votantes de Massa",
+  "texto": "Un sondeo de Poliarquía ubica a la Boleta Única de Papel muy por encima de la boleta partidaria. El respaldo es de 84% entre votantes de Bullrich y 80% entre los de Milei, pero de 39% entre los de Massa.",
+  "url": "https://elargentinodiario.com.ar/politica/01/12/2026/encuesta-60-prefiere-la-boleta-unica-y-el-apoyo-baja-entre-votantes-de-massa/",
+  "publicado": "2026-12-01T22:34:00+00:00",
+  "id": "ac8ee6000c1013c3",
+  "titulo_norm": "encuesta 60 prefiere la boleta única y el apoyo baja entre votantes de massa",
+  "resumen": "Encuesta de Poliarquía sobre la Boleta Única de Papel: 60% la prefiere a la boleta partidaria, pero el apoyo cae a 39% entre votantes de Massa, frente a 84% de los de Bullrich y 80% de los de Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T22:36:44+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
