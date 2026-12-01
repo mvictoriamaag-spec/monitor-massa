@@ -32,6 +32,22 @@
   "recolectado": "2026-12-01T10:04:47+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "MDZ Online",
+  "autor": "MDZ Online",
+  "tipo": "nota",
+  "titulo": "Kicillof, Massa y Kirchner, en un rompecabezas con piezas redondas y cuadradas",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSXRYWjE1RlJ1eVhBdXhjNk43aWtzbEZmNEVtOURVZmdsTmlJQ29VRjV3THptNGk4X3Z2NklOLWRTVjZfV29FbHEtX2gtNmE2TEpYTkx4WmVROFhRR2c2c2lNY2pOODdOQXdCTTVrZDhuNlh5TXVtMjlySXhnMmZnMWJ1NlJoU0xRa2YwS3ZfakxCeU54TEp5WGJYUkxIeERYTnJleVlMdlFicWNvQzE3d2k2NXFwbFlfTWUtUUNqbThKS1RZcW1ETmc2OVZvVTFsUWFKRVVXS3VnMk5OcHpEYXJnOA?oc=5",
+  "publicado": "2026-12-01T09:49:37+00:00",
+  "id": "8cf0b1c614b02160",
+  "titulo_norm": "kicillof massa y kirchner en un rompecabezas con piezas redondas y cuadradas",
+  "resumen": "Nota que menciona a Sergio Massa junto a Axel Kicillof y Cristina Kirchner, usando la metáfora de un rompecabezas con piezas redondas y cuadradas para describir cómo encajan entre sí dentro del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T14:35:33+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
