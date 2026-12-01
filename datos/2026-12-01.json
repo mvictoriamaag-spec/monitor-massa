@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Aire de Santa Fe",
+  "autor": "Aire de Santa Fe",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano: \"Enfermarse nunca debió ser una falta, el dolor nunca debió castigarse\"",
+  "texto": "Diego Giuliano se refirió a la decisión del gobernador Maximiliano Pullaro de dar marcha atrás con las quitas del presentismo a docentes que atraviesan enfermedades graves, situaciones de maternidad o la enfermedad grave de un familiar.",
+  "url": "https://www.airedesantafe.com.ar/politica/diego-giuliano-enfermarse-nunca-debio-ser-una-falta-el-dolor-nunca-debio-castigarse-n678690",
+  "publicado": "2026-12-01T13:25:00+00:00",
+  "id": "90eb4c29c0b88c0c",
+  "titulo_norm": "diego giuliano enfermarse nunca debió ser una falta el dolor nunca debió castigarse",
+  "resumen": "Diego Giuliano se refirió a la decisión del gobernador Maximiliano Pullaro de dar marcha atrás con las quitas del presentismo a docentes con enfermedades graves, maternidad o familiares gravemente enfermos. Afirmó que enfermarse nunca debió ser una falta.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-01T13:35:28+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "MDZ Online",
   "autor": "MDZ Online",
   "tipo": "nota",
