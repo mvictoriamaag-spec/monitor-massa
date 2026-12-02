@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "0223 (Mar del Plata)",
+  "autor": "0223 (Mar del Plata)",
+  "tipo": "nota",
+  "titulo": "Cheppi dijo que Montenegro \"copia y pega\" los presupuestos: \"Ni siquiera son capaces de pedirle a la IA que corrija las faltas de ortografía\"",
+  "texto": "El edil del Frente Renovador apuntó contra el intendente y manifestó que es un ejemplo de \"la falta de planificación del Gobierno municipal\".",
+  "url": "https://www.0223.com.ar/nota/2026-12-2-20-26-0-cheppi-dijo-que-montenegro-copia-y-pega-los-presupuestos-desde-hace-7-anos-ni-siquiera-son-capaces-de-pedirle-a-la-ia-que-corrija-las-faltas-de-ortografia",
+  "publicado": "2026-12-02T23:26:00+00:00",
+  "id": "c649fec009afe30c",
+  "titulo_norm": "cheppi dijo que montenegro copia y pega los presupuestos ni siquiera son capaces de pedirle a la ia que corrija las falt",
+  "resumen": "El edil del Frente Renovador Cheppi criticó al intendente Montenegro por \"copiar y pegar\" los presupuestos municipales y sostuvo que refleja la falta de planificación del Gobierno municipal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T23:33:37+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Zona Norte Hoy",
   "autor": "Zona Norte Hoy",
