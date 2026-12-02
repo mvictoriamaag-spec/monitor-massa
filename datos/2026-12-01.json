@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Provincia Noticias",
+  "autor": "Provincia Noticias",
+  "tipo": "nota",
+  "titulo": "Los popes de las apuestas presionaron a Kicillof en un cónclave donde también apareció el nombre de Massa",
+  "texto": "",
+  "url": "https://provincianoticias.com.ar/nota/23057/los-popes-de-las-apuestas-presionaron-a-kicillof-en-un-conclave-donde-tambien-aparecio-el-nombre-de-massa/",
+  "publicado": "2026-12-02T00:22:30+00:00",
+  "id": "5c8dcd72a9167d06",
+  "titulo_norm": "los popes de las apuestas presionaron a kicillof en un cónclave donde también apareció el nombre de massa",
+  "resumen": "Operadores de las apuestas online habrían presionado al gobernador Axel Kicillof en un cónclave, en el que también surgió el nombre de Sergio Massa. La nota no detalla el papel que tuvo Massa en esa reunión.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T02:07:02+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario de Cuyo (San Juan)",
   "autor": "Diario de Cuyo (San Juan)",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-01T23:36:19+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "libertaddigital.com.ar",
+  "autor": "libertaddigital.com.ar",
+  "tipo": "nota",
+  "titulo": "El escrutinio definitivo dio vuelta el resultado en Chaco: ganó Massa por 2.602 votos",
+  "texto": "",
+  "url": "https://www.libertaddigital.com.ar/42692-el-escrutinio-definitivo-dio-vuelta-el-resultado-en-chaco-gano-massa-por-2602-votos",
+  "publicado": "2026-12-01T23:25:39+00:00",
+  "id": "fbbe2fe62d54143b",
+  "titulo_norm": "el escrutinio definitivo dio vuelta el resultado en chaco ganó massa por 2 602 votos",
+  "resumen": "El escrutinio definitivo en Chaco invirtió el resultado inicial y dio como ganador a Massa por 2.602 votos. La nota informa el resultado electoral y la diferencia final, sin desarrollar más detalles.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T02:07:02+00:00"
  },
  {
   "plataforma": "nacional",
