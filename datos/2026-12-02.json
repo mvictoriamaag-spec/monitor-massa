@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "interior",
+  "fuente": "Chaco Día por Día",
+  "autor": "Chaco Día por Día",
+  "tipo": "nota",
+  "titulo": "Diputados reeligió a Martín Menem como presidente, con críticas del peronismo y la izquierda",
+  "texto": "El presidente de la Cámara de Diputados, Martín Menem, fue reelecto por amplia mayoría por cuarta vez para conducir el cuerpo legislativo hasta la renovación parlamentaria que se producirá en los primeros días de diciembre de 2027, pero hubo críticas del peronismo y la izquierda. Menem fue respaldado por los bloques dialoguistas del PRO, la UCR, Argentina Federal, Provincias Unidas, Independencia, Elijo Catamarca y Producción y Trabajo, mientras que el peronismo, la Coalición Cívica, y la izquierda se abstuvieron. La elección de autoridades se realizó en una sesión preparatoria que fue conducida por el legislador de mayor edad, el radical Gerardo Cipolini. También fue reelecta como vicepresidenta primera la propuesta por Unión por la Patria, la dirigente massista, Cecilia Moreau, el libertario Luis Petri, como vicepresidente segundo, y el radical Guillermo Agüero, en la vicepresidencia tercera. Se ratificó en sus cargos a Adriana Pagan como secretario Parlamentario y a Laura Oriolo como secretaria Administrativa, y se designó a la exdiputada peronista Carolina Gaillard, en la prosecretaria de gestión operativa. Al abrir la sesión se armó un fuerte debate porque el diputado de la Coalición Cívica, Maximiliano Ferraro, denunció que el oficialismo y sus aliados se estaban quedando con dos de las tres vicepresidencias y sobre la elección del cuarto consejero del Consejo de la Magistratura. Señalo que se sienta un “precedente peligroso, que no está bueno, que se rompa lo que es la",
+  "url": "https://chacodiapordia.com/diputados-reeligio-a-martin-menem-como-presidente-con-criticas-del-peronismo-y-la-izquierda/",
+  "publicado": "2026-12-02T19:30:00+00:00",
+  "id": "cffaa5f67d8ae922",
+  "titulo_norm": "diputados reeligió a martín menem como presidente con críticas del peronismo y la izquierda",
+  "resumen": "Martín Menem fue reelecto presidente de Diputados con críticas del peronismo y la izquierda, que se abstuvieron. Cecilia Moreau, dirigente massista, fue reelecta vicepresidenta primera. Ferraro (CC) denunció que el oficialismo se quedaba con dos vicepresidencias.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T20:09:44+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Tiempo de San Juan",
   "autor": "Tiempo de San Juan",
   "tipo": "nota",
@@ -62,6 +78,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-02T19:24:42+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "CONFIRMADO NECOCHEA",
+  "autor": "CONFIRMADO NECOCHEA",
+  "tipo": "nota",
+  "titulo": "Rojas confirmó que el representante municipal en Puerto Quequén será del massismo",
+  "texto": "El intendente abordó los desafíos de infraestructura de cara al congreso Horizonte Portuario 2040 y respaldó la asunción de Ernesto Povilaitis Giovazzino al frente del Consorcio de Gestión.",
+  "url": "https://www.confirmadonecochea.com/rojas-proyecto-el-desarrollo-portuario-y-confirmo-acuerdos-politicos-en-la-conduccion-de-puerto-quequen",
+  "publicado": "2026-12-02T18:33:38+00:00",
+  "id": "855d230df530aff3",
+  "titulo_norm": "rojas confirmó que el representante municipal en puerto quequén será del massismo",
+  "resumen": "El intendente Rojas confirmó que el representante municipal en Puerto Quequén será del massismo y respaldó la asunción de Ernesto Povilaitis Giovazzino al frente del Consorcio de Gestión, en el marco del congreso Horizonte Portuario 2040.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T20:09:44+00:00"
  },
  {
   "plataforma": "interior",
