@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Legislatura: el radicalismo busca interpelar a un ministro de Kicillof por las apuestas online",
+  "texto": "La discusión por el Régimen integral de prevención y regulación de las apuestas en línea sumó en las últimas horas un nuevo foco de tensión política en la Legislatura. Mientras en el Senado crece el suspenso por la sesión extraordinaria convocada para este jueves —atravesada por los chispazos entre el kirchnerismo, el massismo y el […] La nota Legislatura: el radicalismo busca interpelar a un ministro de Kicillof por las apuestas online se publicó primero en Infocielo . Escrita por Gonzalo Seoane Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/legislatura-el-radicalismo-busca-interpelar-a-un-ministro-de-kicillof-por-las-apuestas-online",
+  "publicado": "2026-12-02T19:53:14+00:00",
+  "id": "ee73ec9be3a45408",
+  "titulo_norm": "legislatura el radicalismo busca interpelar a un ministro de kicillof por las apuestas online",
+  "resumen": "Nota sobre el debate en la Legislatura bonaerense por el régimen de regulación de apuestas en línea. Anticipa una sesión extraordinaria en el Senado con chispazos entre el kirchnerismo y el massismo, y un pedido del radicalismo para interpelar a un ministro de Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T20:03:40+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
   "tipo": "nota",
