@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Tiempo de San Juan",
+  "autor": "Tiempo de San Juan",
+  "tipo": "nota",
+  "titulo": "Con críticas de la oposición y apoyo de aliados, Menem fue reelecto como presidente de Diputados",
+  "texto": "El riojano dio un discurso en el que agradeció especialmente a los Milei y destacó las leyes aprobadas estos años. Cecilia Moreau, de UP, y Luis Petri, de LLA, ratificados como vice primera y segundo, respectivamente. El radical Guillermo Agüero ocupó la tercera.",
+  "url": "https://www.tiempodesanjuan.com/politica/con-criticas-de-la-oposicion-y-apoyo-de-aliados-menem-fue-reelecto-como-presidente-de-diputados_1796239668",
+  "publicado": "2026-12-02T19:27:48+00:00",
+  "id": "148bff34cfa72507",
+  "titulo_norm": "con críticas de la oposición y apoyo de aliados menem fue reelecto como presidente de diputados",
+  "resumen": "Nota sobre la reelección de Martín Menem como presidente de Diputados, con críticas de la oposición y apoyo de aliados. Cecilia Moreau, de Unión por la Patria, fue ratificada como vicepresidenta primera, junto a Luis Petri.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T19:33:11+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Ámbito",
   "autor": "Ámbito",
