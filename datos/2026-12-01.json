@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Los Andes (Mendoza)",
+  "autor": "Los Andes (Mendoza)",
+  "tipo": "nota",
+  "titulo": "Martín Menem seguirá como presidente de Diputados y Petri continuará como vicepresidente segundo",
+  "texto": "La Cámara de Diputados elegirá sus autoridades y Martín Menem continuará al frente del cuerpo legislativo hasta diciembre de 2027. Luis Petri seguirá como vicepresidente segundo, mientras que Cecilia Moreau será propuesta para la vicepresidencia primera.",
+  "url": "https://www.losandes.com.ar/politica/martin-menem-seguira-como-presidente-diputados-y-petri-continuara-como-vicepresidente-segundo-n6016363",
+  "publicado": "2026-12-02T02:22:00+00:00",
+  "id": "b660bd4215e41154",
+  "titulo_norm": "martín menem seguirá como presidente de diputados y petri continuará como vicepresidente segundo",
+  "resumen": "Anuncio sobre las autoridades de la Cámara de Diputados: Martín Menem seguirá como presidente hasta diciembre de 2027 y Luis Petri como vicepresidente segundo. Cecilia Moreau será propuesta para la vicepresidencia primera.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T02:52:06+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Provincia Noticias",
   "autor": "Provincia Noticias",
