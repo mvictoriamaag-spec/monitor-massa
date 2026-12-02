@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario Huarpe (San Juan)",
+  "autor": "Diario Huarpe (San Juan)",
+  "tipo": "nota",
+  "titulo": "Martín Menem seguirá al frente de Diputados: quiénes lo acompañarán",
+  "texto": "La Cámara baja ratificó a Martín Menem como presidente para un nuevo período. Cecilia Moreau, Luis Petri y Guillermo Agüero ocuparán las vicepresidencias.",
+  "url": "https://www.diariohuarpe.com/nota/martin-menem-fue-reelecto-en-diputados-y-se-definieron-las-vicepresidencias-202612217300",
+  "publicado": "2026-12-02T20:30:00+00:00",
+  "id": "f31cebfcc48aa34b",
+  "titulo_norm": "martín menem seguirá al frente de diputados quiénes lo acompañarán",
+  "resumen": "La Cámara de Diputados ratificó a Martín Menem como presidente para un nuevo período. Cecilia Moreau, junto a Luis Petri y Guillermo Agüero, ocupará las vicepresidencias del cuerpo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T20:39:35+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Radio Cataratas",
   "autor": "Radio Cataratas",
@@ -174,6 +190,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-02T17:33:50+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "MisionesOpina",
+  "autor": "MisionesOpina",
+  "tipo": "nota",
+  "titulo": "Massa llega a Misiones y tendrá varias reuniones con miras a 2027",
+  "texto": "Sergio Massa llegará este jueves a Misiones con una agenda que tendrá implicancias tanto en el escenario político provincial como en el proceso de construcción electoral del peronismo a nivel nacional. El exministro de Economía mantendrá reuniones con productores, con el gobernador Hugo Passalacqua y con referentes de distintos sectores políticos de la provincia. La",
+  "url": "https://www.misionesopina.com.ar/massa-llega-a-misiones-y-tendra-varias-reuniones-con-miras-a-2027/",
+  "publicado": "2026-12-02T16:41:05+00:00",
+  "id": "856eb426e824a603",
+  "titulo_norm": "massa llega a misiones y tendrá varias reuniones con miras a 2027",
+  "resumen": "Sergio Massa visitará Misiones el jueves para reunirse con productores, el gobernador Hugo Passalacqua y referentes políticos provinciales. La agenda se inscribe en la construcción electoral del peronismo rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T20:39:35+00:00"
  },
  {
   "plataforma": "portal",
