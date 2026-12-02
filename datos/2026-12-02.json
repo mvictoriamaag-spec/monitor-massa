@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Ámbito",
+  "autor": "Ámbito",
+  "tipo": "nota",
+  "titulo": "Martín Menem fue reelegido al frente de Diputados y hubo cruces por el reparto de las vicepresidencias",
+  "texto": "Cecilia Moreau, Luis Petri y Guillermo Agüero completarán las autoridades. La Coalición Cívica cuestionó el criterio de representación y se abstuvo.",
+  "url": "https://www.ambito.com/politica/martin-menem-fue-reelegido-al-frente-diputados-y-hubo-cruces-el-reparto-las-vicepresidencias-n6351844",
+  "publicado": "2026-12-02T19:07:00+00:00",
+  "id": "22f62dcd2ef93c1e",
+  "titulo_norm": "martín menem fue reelegido al frente de diputados y hubo cruces por el reparto de las vicepresidencias",
+  "resumen": "Martín Menem fue reelegido al frente de Diputados y hubo cruces por el reparto de las vicepresidencias. Cecilia Moreau integrará las autoridades junto a Luis Petri y Guillermo Agüero, mientras la Coalición Cívica cuestionó el criterio de representación y se abstuvo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T19:24:42+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
