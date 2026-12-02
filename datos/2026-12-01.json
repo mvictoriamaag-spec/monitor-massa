@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario de Cuyo (San Juan)",
+  "autor": "Diario de Cuyo (San Juan)",
+  "tipo": "nota",
+  "titulo": "Diputados define sus autoridades: Martín Menem será reelecto por cuarta vez al frente de la Cámara",
+  "texto": "El legislador riojano conducirá el cuerpo hasta diciembre de 2027, acompañado por Cecilia Moreau, Luis Petri y el radical Guillermo Agüero en las vicepresidencias.",
+  "url": "https://www.diariodecuyo.com.ar/politica/diputados-define-sus-autoridades-martin-menem-sera-reelecto-cuarta-vez-al-frente-la-camara-n6590136",
+  "publicado": "2026-12-02T00:15:01+00:00",
+  "id": "890aee1cd7d27a29",
+  "titulo_norm": "diputados define sus autoridades martín menem será reelecto por cuarta vez al frente de la cámara",
+  "resumen": "Diputados define sus autoridades: Martín Menem es reelecto presidente de la Cámara hasta diciembre de 2027. Cecilia Moreau aparece como una de las vicepresidencias del cuerpo, junto a Luis Petri y Guillermo Agüero.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T00:21:51+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Infoeme",
   "autor": "Infoeme",
