@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Alternativa en Papel",
+  "autor": "Alternativa en Papel",
+  "tipo": "nota",
+  "titulo": "Sofía Vannelli impulsó un encuentro para acercar créditos del Banco Provincia a pymes y emprendedores de Vicente López",
+  "texto": "La diputada provincial y vecina de Vicente López promovió una jornada de trabajo junto a",
+  "url": "https://alternativaenpapel.com.ar/2026/12/02/sofia-vannelli-impulso-un-encuentro-para-acercar-creditos-del-banco-provincia-a-pymes-y-emprendedores-de-vicente-lopez/",
+  "publicado": "2026-12-02T20:43:12+00:00",
+  "id": "83669eb84aa42316",
+  "titulo_norm": "sofía vannelli impulsó un encuentro para acercar créditos del banco provincia a pymes y emprendedores de vicente lópez",
+  "resumen": "Sofía Vannelli, diputada provincial de Vicente López, impulsó una jornada para acercar créditos del Banco Provincia a pymes y emprendedores locales. La nota es una iniciativa de gestión en el ámbito municipal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T21:24:44+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Huarpe (San Juan)",
   "autor": "Diario Huarpe (San Juan)",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-02T20:39:35+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diario Digital Conclusión",
+  "autor": "Diario Digital Conclusión",
+  "tipo": "nota",
+  "titulo": "Tras ser reelecta como vicepresidenta en Diputados, Cecilia Moreau sostuvo que «tratarán de cerrar el Parlamento»",
+  "texto": "La diputada de Unión por la Patria fue reelegida como vicepresidenta primera de la Cámara de Diputados y cuestionó el funcionamiento del Congreso Alertó sobre posibles negociaciones alrededor de proyectos como el de biocombustibles y reclamó que se respete la representación parlamentaria en el Consejo de la Magistratura",
+  "url": "https://www.conclusion.com.ar/politica/tras-ser-reelecta-como-vicepresidenta-en-diputados-cecilia-moreau-sostuvo-que-trataran-de-cerrar-el-parlamento/12/2026/",
+  "publicado": "2026-12-02T20:27:17+00:00",
+  "id": "40fad610b8a6d1c2",
+  "titulo_norm": "tras ser reelecta como vicepresidenta en diputados cecilia moreau sostuvo que tratarán de cerrar el parlamento",
+  "resumen": "Cecilia Moreau, diputada de Unión por la Patria, fue reelegida vicepresidenta primera de Diputados y cuestionó el funcionamiento del Congreso. Alertó sobre posibles negociaciones por el proyecto de biocombustibles y reclamó respetar la representación parlamentaria en el Consejo de la Magistratura.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T21:24:44+00:00"
  },
  {
   "plataforma": "portal",
