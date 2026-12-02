@@ -288,6 +288,22 @@
   "recolectado": "2026-12-02T16:24:19+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Visión Política",
+  "autor": "Visión Política",
+  "tipo": "nota",
+  "titulo": "Sin PASO, los gobernadores del PJ empujan una cumbre de Massa y Kicillof",
+  "texto": "Insfrán y Zamora arman el encuentro para definir candidatos y frenar el dedo de Cristina",
+  "url": "https://visionpolitica.com.ar/nacionales/sin-paso--los-gobernadores-del-pj-empujan-una-cumbre-de-massa-y-kicillof_a6b0f0f6359d8ba7b5a2012d7",
+  "publicado": "2026-12-02T12:30:00+00:00",
+  "id": "8dcb7405c6bbf64e",
+  "titulo_norm": "sin paso los gobernadores del pj empujan una cumbre de massa y kicillof",
+  "resumen": "Los gobernadores del PJ Insfrán y Zamora impulsan una cumbre de Sergio Massa y Kicillof para definir candidatos sin PASO y frenar el dedo de Cristina.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T21:09:53+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
