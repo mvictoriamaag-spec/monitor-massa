@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "HOY ROJAS",
+  "autor": "HOY ROJAS",
+  "tipo": "nota",
+  "titulo": "Marinucci propone registrar UTV y cuatriciclos ante maniobras riesgosas",
+  "texto": "El ministro de Transporte bonaerense planteó identificar esos vehículos y reforzar controles en la costa de cara al verano.",
+  "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52425",
+  "publicado": "2026-12-02T14:41:29+00:00",
+  "id": "93855f3cb16bba58",
+  "titulo_norm": "marinucci propone registrar utv y cuatriciclos ante maniobras riesgosas",
+  "resumen": "El ministro de Transporte bonaerense, Martín Marinucci, propone registrar UTV y cuatriciclos e identificar esos vehículos, y reforzar los controles en la costa de cara al verano por maniobras riesgosas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T15:03:45+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
   "tipo": "nota",
