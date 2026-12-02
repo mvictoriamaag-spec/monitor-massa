@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Radio Cataratas",
+  "autor": "Radio Cataratas",
+  "tipo": "nota",
+  "titulo": "Sergio Massa llega a Misiones con una agenda de reuniones de cara a 2027",
+  "texto": "",
+  "url": "https://radiocataratas.com/2026/12/02/sergio-massa-llega-a-misiones-con-una-agenda-de-reuniones-de-cara-a-2027/",
+  "publicado": "2026-12-02T20:12:11+00:00",
+  "id": "9c46b52868d88c4c",
+  "titulo_norm": "sergio massa llega a misiones con una agenda de reuniones de cara a 2027",
+  "resumen": "Sergio Massa visita Misiones y mantiene una agenda de reuniones con miras a las elecciones de 2027. La nota es una noticia sobre su actividad política en la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T20:24:35+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-02T20:03:40+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Cecilia Moreau cuestionó los acuerdos para las designaciones en el Consejo de la Magistratura",
+  "texto": "Durante la sesión preparatoria en la Cámara de Diputados de la Nación, la diputada Cecilia Moreau, perteneciente al bloque Unión por la Patria, intervino en el recinto para cuestionar los acuerdos legislativos orientados a la designación de integrantes en el Consejo de la Magistratura. A lo largo de su discurso, la legisladora expuso sus objeciones respecto a las decisiones adoptadas por distintos sectores parlamentarios.",
+  "url": "https://www.infobae.com/video/politica/cecilia-moreau-cuestiono-los-acuerdos-para-las-designaciones-en-el-consejo-de-la-magistratura/84rRzRSA/",
+  "publicado": "2026-12-02T19:44:05+00:00",
+  "id": "1a4129e634dacc36",
+  "titulo_norm": "cecilia moreau cuestionó los acuerdos para las designaciones en el consejo de la magistratura",
+  "resumen": "La diputada Cecilia Moreau, del bloque Unión por la Patria, cuestionó en el recinto de Diputados los acuerdos para designar integrantes del Consejo de la Magistratura durante la sesión preparatoria. Expuso objeciones a decisiones de distintos sectores parlamentarios.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T20:24:35+00:00"
  },
  {
   "plataforma": "interior",
