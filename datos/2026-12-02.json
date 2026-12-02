@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "Diputados: el oficialismo y sus aliados lograron colar un radical con peluca como autoridad de la Cámara",
+  "texto": "Martín Menem fue ratificado como presidente del cuerpo, mientras que Cecilia Moreau y Luis Petri continuarán como vicepresidentes primero y segundo, respectivamente. Sin embargo, La Libertad Avanza, el macrismo y sus socios lograron poner a un radical que responde a Milei. Fuertes quejas de la oposición.",
+  "url": "https://www.pagina12.com.ar/2026/12/02/diputados-el-oficialismo-y-sus-aliados-lograron-colar-un-radical-con-peluca-como-autoridad-de-la-camara/",
+  "publicado": "2026-12-02T17:24:58+00:00",
+  "id": "1eb01dc0bd40a08e",
+  "titulo_norm": "diputados el oficialismo y sus aliados lograron colar un radical con peluca como autoridad de la cámara",
+  "resumen": "Página/12 informa que Cecilia Moreau continuará como vicepresidenta primera de Diputados tras la ratificación de Martín Menem. Critica que el oficialismo y sus aliados colaron un radical \"con peluca\" que responde a Milei como autoridad de la Cámara, con fuertes quejas opositoras.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T17:33:50+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Actualidad Bonaerense",
   "autor": "Actualidad Bonaerense",
