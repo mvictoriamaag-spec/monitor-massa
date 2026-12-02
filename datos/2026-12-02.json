@@ -64,6 +64,22 @@
   "recolectado": "2026-12-02T17:09:09+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "KICILLOF O MASSA: ¿QUIÉN GANA? | El editorial de Roberto Navarro.",
+  "texto": "KICILLOF O MASSA: ¿QUIÉN GANA? | El editorial de Roberto Navarro.",
+  "url": "https://www.eldestapeweb.com/multimedia/QSdlkKO5UMs/kicillof-o-massa-quien-gana-el-editorial-de-roberto-navarro",
+  "publicado": "2026-12-02T15:30:12+00:00",
+  "id": "2992419f3f4645c5",
+  "titulo_norm": "kicillof o massa quién gana el editorial de roberto navarro",
+  "resumen": "Editorial de Roberto Navarro en El Destape que se pregunta quién gana entre Axel Kicillof y Sergio Massa, presentándolos como rivales en la disputa política.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T18:09:15+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "HOY ROJAS",
   "autor": "HOY ROJAS",
