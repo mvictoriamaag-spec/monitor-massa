@@ -16,6 +16,22 @@
   "recolectado": "2026-12-02T18:05:28+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Agencia NOVA",
+  "autor": "Agencia NOVA",
+  "tipo": "nota",
+  "titulo": "VIDEO | Cecilia Moreau advirtió que el Gobierno busca \"cerrar el Parlamento\"",
+  "texto": "En el marco de la sesión preparatoria de la Cámara de Diputados de la Nación, NOVA dialogó en exclusiva con Cecilia Moreau, quien continuará desempeñándose como vicepresidenta del cuerpo legislativo. La diputada de Unión por la Patria expresó su preocupación por el funcionamiento del Congreso, cuestionó las decisiones del oficialismo y denunció posibles negociaciones vinculadas con la designación de representantes en el Consejo de la Magistratura.",
+  "url": "https://www.agencianova.com/nota.asp?n=2026_12_2&id=176063&id_tiponota=22",
+  "publicado": "2026-12-02T17:54:37+00:00",
+  "id": "4aa0b070cd148444",
+  "titulo_norm": "video cecilia moreau advirtió que el gobierno busca cerrar el parlamento",
+  "resumen": "En una entrevista exclusiva con Agencia NOVA, en la sesión preparatoria de Diputados, Cecilia Moreau, que seguirá como vicepresidenta del cuerpo, advirtió que el Gobierno busca \"cerrar el Parlamento\". Cuestionó al oficialismo y denunció posibles negociaciones por la designación de representantes en el Consejo de la Magistratura.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T18:25:00+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
