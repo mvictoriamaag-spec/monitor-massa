@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Zona Norte Hoy",
+  "autor": "Zona Norte Hoy",
+  "tipo": "nota",
+  "titulo": "Sofía Vannelli acercó créditos del Banco Provincia a pymes de Vicente López",
+  "texto": "La diputada provincial y vecina de Vicente López promovió una jornada de trabajo junto a la Cámara Empresaria local y autoridades del Banco Provincia, con el objetivo de acercar herramientas de financiamiento a comerciantes, pymes, emprendedores y trabajadores independientes. Durante el encuentro se presentaron distintas líneas de créditos y microcréditos destinadas a impulsar proyectos productivos y acompañar al sector en un contexto económico complejo.",
+  "url": "https://www.zonanortehoy.com/vicente-lopez/sofia-vannelli-impulso-un-encuentro-para-acercar-creditos-del-banco-provincia-a-pymes-y-emprendedores-de-vicente-lopez/",
+  "publicado": "2026-12-02T21:26:28+00:00",
+  "id": "5ab86b2708891e5d",
+  "titulo_norm": "sofía vannelli acercó créditos del banco provincia a pymes de vicente lópez",
+  "resumen": "La diputada provincial Sofía Vannelli promovió una jornada en Vicente López con la Cámara Empresaria y el Banco Provincia para acercar créditos y microcréditos a pymes, comerciantes y emprendedores. Es una nota de gestión propia de la legisladora.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T22:25:01+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Alternativa en Papel",
   "autor": "Alternativa en Papel",
   "tipo": "nota",
