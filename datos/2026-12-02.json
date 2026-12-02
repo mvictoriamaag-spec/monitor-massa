@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Actualidad Bonaerense",
+  "autor": "Actualidad Bonaerense",
+  "tipo": "nota",
+  "titulo": "Marinucci encabezó la Asamblea del Consejo Federal de Seguridad Vial en Mar del Plata",
+  "texto": "El ministro de Transporte destacó la reducción de la tasa de alcoholemia en la provincia y la importancia de la colaboración entre jurisdicciones. El ministro de Transporte de la provincia de Buenos Aires, Martín Marinucci, lideró este miércoles la 107ª Asamblea del Consejo Federal de Seguridad Vial en Mar del Plata, donde se reunieron autoridades […]",
+  "url": "https://actualidadbonaerense.com/marinucci-encabezo-la-asamblea-del-consejo-federal-de-seguridad-vial-en-mar-del-plata/",
+  "publicado": "2026-12-02T16:22:48+00:00",
+  "id": "4fb81cc286072172",
+  "titulo_norm": "marinucci encabezó la asamblea del consejo federal de seguridad vial en mar del plata",
+  "resumen": "Martín Marinucci, ministro de Transporte bonaerense, lideró en Mar del Plata la 107ª Asamblea del Consejo Federal de Seguridad Vial. Destacó la reducción de la tasa de alcoholemia en la provincia y la colaboración entre jurisdicciones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T17:09:09+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Provincia de Buenos Aires |",
+  "autor": "Provincia de Buenos Aires |",
+  "tipo": "nota",
+  "titulo": "Marinucci: “No creemos en diferencias cuando se trata de cuidar la vida\"",
+  "texto": "Con la provincia de Buenos Aires como anfitriona, el ministro de Transporte bonaerense, Martín Marinucci, encabezó este miércoles en Mar del Plata la 107ª Asamblea del Consejo Federal de Seguridad Vial, que reunió a autoridades nacionales y representantes de distintas jurisdicciones del país para fortalecer políticas públicas destinadas a reducir la siniestralidad vial.",
+  "url": "https://www.gba.gob.ar/transporte/noticias/marinucci_%E2%80%9Cno_creemos_en_diferencias_cuando_se_trata_de_cuidar_la_vida",
+  "publicado": "2026-12-02T16:16:25+00:00",
+  "id": "c52f988a65dcdc21",
+  "titulo_norm": "marinucci no creemos en diferencias cuando se trata de cuidar la vida",
+  "resumen": "Martín Marinucci, ministro de Transporte bonaerense, encabezó en Mar del Plata la 107ª Asamblea del Consejo Federal de Seguridad Vial, con autoridades nacionales y de otras jurisdicciones. Declaró: \"No creemos en diferencias cuando se trata de cuidar la vida\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T17:09:09+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "HOY ROJAS",
   "autor": "HOY ROJAS",
