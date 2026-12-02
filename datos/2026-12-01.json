@@ -208,6 +208,22 @@
   "recolectado": "2026-12-01T17:50:59+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "El Argentino Diario",
+  "autor": "El Argentino Diario",
+  "tipo": "nota",
+  "titulo": "Nueva encuesta: ¿Massa le ganaría a Milei un balotaje?",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWJfUUgxT2F2eHRvT1JubEhnUkswRkhKQnNjTWlEUmNsY3pHUlFmQ0M1WnRhUDFUeHE5ZlhFZU1GY1A2M0VJUXJqMVVzZm1BN2tSSlNheVRoZ3BxeG5Va01HVzE1RnlRcEVXQkxWUkR5S3B2Rkx2VzlJY09Hdzkwemd6NnlNREtPZkppZVVTTzFFTHhwN0xLZy1LNE5Lb2dENVB4Z1BtdnJJcExxYWtTOA?oc=5",
+  "publicado": "2026-12-01T16:30:26+00:00",
+  "id": "9d6d0c5fbdb68181",
+  "titulo_norm": "nueva encuesta massa le ganaría a milei un balotaje",
+  "resumen": "El Argentino Diario publica una nueva encuesta que mide si Sergio Massa vencería a Javier Milei en un eventual balotaje. La nota ubica a Massa en una comparación electoral frente al presidente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-02T01:51:07+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Mendoza Today",
   "autor": "Diario Mendoza Today",
