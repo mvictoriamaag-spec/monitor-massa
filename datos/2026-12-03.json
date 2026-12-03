@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Bichos de Campo",
+  "autor": "Bichos de Campo",
+  "tipo": "nota",
+  "titulo": "Educando a Sergio Massa: Para hacer campaña con la crisis yerbatera, que es realmente grave, es necesario estudiar bien la situ",
+  "texto": "“Lo que antes hacían con un kilo de hoja, hoy necesitan 32 kilos de hoja para comprar un litro de",
+  "url": "https://bichosdecampo.com/educando-a-sergio-massa-para-hacer-campana-con-la-crisis-yerbatera-que-es-realmente-grave-es-necesario-estudiar-bien-la-situacion-y-no-tirar-cualquier-cifra-a-la-bartola/",
+  "publicado": "2026-12-03T23:27:17+00:00",
+  "id": "a5141ea420da4a1f",
+  "titulo_norm": "educando a sergio massa para hacer campaña con la crisis yerbatera que es realmente grave es necesario estudiar bien la ",
+  "resumen": "Nota de Bichos de Campo con tono crítico hacia Sergio Massa, a quien acusa de hacer campaña con la crisis yerbatera, que describe como realmente grave, y a quien le recomienda estudiar la situación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:33:37+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "dataene.com.ar",
   "autor": "dataene.com.ar",
   "tipo": "nota",
