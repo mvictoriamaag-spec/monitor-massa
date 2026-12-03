@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Primera Edición",
+  "autor": "Primera Edición",
+  "tipo": "nota",
+  "titulo": "Massa visitó una chacra en Misiones y analizó con productores la crisis de las economías regionales",
+  "texto": "En el marco de su visita a Misiones, el líder del Frente Renovador nacional y exministro de Economía, Sergio Massa, recorrió este jueves la chacra de la familia Novosak, ubicada en Colonia Yapeyú, municipio de Guaraní, donde mantuvo un encuentro con pequeños productores, empresarios y referentes del Partido Agrario y Social (PAyS). La reunión estuvo […]",
+  "url": "https://www.primeraedicion.com.ar/nota/101166166/massa-visito-una-chacra-en-misiones-y-analizo-con-productores-la-crisis-de-las-economias-regionales/",
+  "publicado": "2026-12-03T18:36:53+00:00",
+  "id": "65977468c2b7e522",
+  "titulo_norm": "massa visitó una chacra en misiones y analizó con productores la crisis de las economías regionales",
+  "resumen": "Sergio Massa, líder del Frente Renovador y exministro de Economía, visitó una chacra en Misiones y dialogó con pequeños productores, empresarios y referentes del Partido Agrario y Social sobre la crisis de las economías regionales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T18:42:52+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Misiones Online",
   "autor": "Misiones Online",
