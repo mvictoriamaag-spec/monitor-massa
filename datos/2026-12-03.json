@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Argentino Diario",
+  "autor": "El Argentino Diario",
+  "tipo": "nota",
+  "titulo": "Massa con yerbateros en Posadas: el precio de la hoja no cubre los costos",
+  "texto": "Productores le plantearon al líder del Frente Renovador que perdieron herramientas de protección con la desregulación y que el consumo cae. Massa cuestionó un modelo que, dijo, deja a los pequeños en mayor vulnerabilidad.",
+  "url": "https://elargentinodiario.com.ar/politica/03/12/2026/massa-con-yerbateros-en-posadas-el-precio-de-la-hoja-no-cubre-los-costos/",
+  "publicado": "2026-12-03T20:25:56+00:00",
+  "id": "3fe43ded90dde59c",
+  "titulo_norm": "massa con yerbateros en posadas el precio de la hoja no cubre los costos",
+  "resumen": "Productores yerbateros de Posadas le plantearon a Sergio Massa que perdieron herramientas de protección por la desregulación y que el consumo cae. Massa cuestionó un modelo que deja a los pequeños productores en mayor vulnerabilidad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T20:35:14+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Plan B Misiones",
   "autor": "Plan B Misiones",
