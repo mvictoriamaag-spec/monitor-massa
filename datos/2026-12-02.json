@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Sofía Vannelli acercó líneas de crédito del Banco Provincia a pymes y comerciantes de Vicente López",
+  "texto": "Política | La diputada provincial impulsó un encuentro entre autoridades de la banca pública bonaerense y representantes del sector productivo local. Según un",
+  "url": "https://www.infoban.com.ar/02/12/2026/sofia-vannelli-acerco-lineas-de-credito-del-banco-provincia-a-pymes-y-comerciantes-de-vicente-lopez/",
+  "publicado": "2026-12-03T01:07:37+00:00",
+  "id": "a2f12c9ad0e14db2",
+  "titulo_norm": "sofía vannelli acercó líneas de crédito del banco provincia a pymes y comerciantes de vicente lópez",
+  "resumen": "La diputada provincial Sofía Vannelli impulsó un encuentro entre autoridades del Banco Provincia y pymes y comerciantes de Vicente López para acercarles líneas de crédito. Es una nota de gestión y promoción de su labor.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T01:25:35+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "0223 (Mar del Plata)",
   "autor": "0223 (Mar del Plata)",
   "tipo": "nota",
