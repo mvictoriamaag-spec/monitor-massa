@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "El Territorio",
+  "autor": "El Territorio",
+  "tipo": "nota",
+  "titulo": "Massa llega este jueves a Misiones para reunirse con Passalacqua, productores y dirigentes del peronismo",
+  "texto": "El exministro de Economía mantendrá encuentros con familias agrícolas durante la mañana. Luego tiene previsto reunirse con el gobernador, entre el mediodía y la tarde, en medio de los reacomodamientos políticos de cara a 2027.",
+  "url": "https://www.elterritorio.com.ar/noticias/2026/12/03/930971-massa-llega-este-jueves-a-misiones-para-reunirse-con-passalacqua-productores-y-dirigentes-del-peronismo",
+  "publicado": "2026-12-03T11:55:18+00:00",
+  "id": "2676f4fe34a6f77a",
+  "titulo_norm": "massa llega este jueves a misiones para reunirse con passalacqua productores y dirigentes del peronismo",
+  "resumen": "Nota que anticipa la visita de Sergio Massa a Misiones este jueves, donde se reunirá con familias agrícolas y con el gobernador Passalacqua, en medio de reacomodamientos políticos de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T12:11:53+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Destape",
   "autor": "El Destape",
