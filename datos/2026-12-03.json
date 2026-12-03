@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "MisionesOpina",
+  "autor": "MisionesOpina",
+  "tipo": "nota",
+  "titulo": "Massa visitó una chacra y se reunió con colonos y dirigentes del PAyS en Guaraní",
+  "texto": "Sergio Massa desembarcó este jueves en Misiones con una agenda que combina encuentros con sectores productivos y conversaciones políticas en el marco de los movimientos que comienzan a registrarse a nivel nacional de cara a las elecciones de 2027. Acompañado por los diputados provinciales Héctor “Cacho” Bárbaro y Cristian Castro, y el dirigente Elvani Goring,",
+  "url": "https://www.misionesopina.com.ar/massa-visito-una-chacra-y-se-reunio-con-colonos-y-dirigentes-del-pays-en-guarani/",
+  "publicado": "2026-12-03T16:01:58+00:00",
+  "id": "6f42450e9c55abe6",
+  "titulo_norm": "massa visitó una chacra y se reunió con colonos y dirigentes del pays en guaraní",
+  "resumen": "Sergio Massa visitó Misiones, donde se reunió con colonos y dirigentes del PAyS en Guaraní y recorrió una chacra. Lo acompañaron los diputados provinciales Héctor «Cacho» Bárbaro y Cristian Castro, además de Elvani Goring. La nota ubica la agenda en los movimientos políticos previos a las elecciones de 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T16:03:53+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "noticiasd.com",
   "autor": "noticiasd.com",
   "tipo": "nota",

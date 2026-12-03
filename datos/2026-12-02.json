@@ -241,6 +241,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Marinucci: “No creemos en las diferencias políticas o ideológicas cuando se trata de cuidar la vida”",
+  "texto": "El ministro de Transporte bonaerense encabezó en Mar del Plata la 107ª Asamblea del Consejo Federal de Seguridad Vial, donde convocó a profundizar el trabajo conjunto entre las provincias y la Nación.",
+  "url": "https://flipr.com.ar/buenos-aires/conurbano/infoban/marinucci-no-creemos-en-las-diferencias-politicas-o-ideologicas-cuando-se-trata-de-cuidar-la-vida/",
+  "publicado": "2026-12-02T18:50:29+00:00",
+  "id": "959124348175ca11",
+  "titulo_norm": "marinucci no creemos en las diferencias políticas o ideológicas cuando se trata de cuidar la vida",
+  "resumen": "Martín Marinucci, ministro de Transporte bonaerense, encabezó en Mar del Plata la 107ª Asamblea del Consejo Federal de Seguridad Vial. Llamó a profundizar el trabajo conjunto entre provincias y Nación, sin diferencias políticas o ideológicas en el cuidado de la vida.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T16:03:53+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "CONFIRMADO NECOCHEA",
   "autor": "CONFIRMADO NECOCHEA",
   "tipo": "nota",
