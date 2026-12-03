@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "infocronos.com.ar",
+  "autor": "infocronos.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa sumó un nuevo destino rumbo a 2027: visita a Misiones y análisis del sector productivo",
+  "texto": "El excandidato a presidente se mostró en la provincia el noreste argentino encabezó un encuentro con productores yerbateros, cuestionó el impacto d",
+  "url": "https://infocronos.com.ar/nota/59189/massa-sumo-un-nuevo-destino-rumbo-a-2027-visita-a-misiones-y-analisis-del-sector-productivo/",
+  "publicado": "2026-12-03T19:05:38+00:00",
+  "id": "6e19f00a7ff7a8ab",
+  "titulo_norm": "massa sumó un nuevo destino rumbo a 2027 visita a misiones y análisis del sector productivo",
+  "resumen": "Massa aparece como excandidato a presidente que visitó Misiones, encabezó un encuentro con productores yerbateros y cuestionó el impacto en el sector productivo, en lo que se lee como una señal de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T19:12:57+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Massa visitó Misiones y advirtió que los productores yerbateros \"están trabajando a pérdida\"",
+  "texto": "Sergio Massa visitó Posadas, Misiones, y se reunió con productores yerbateros y jóvenes para debatir la crisis de la hoja verde, el empleo y el federalismo.",
+  "url": "https://www.eldestapeweb.com/politica/massa-recorrio-misiones-reuniones-yerbateros-jovenes-2026123154949",
+  "publicado": "2026-12-03T18:56:15+00:00",
+  "id": "2e48b99c6d002ee1",
+  "titulo_norm": "massa visitó misiones y advirtió que los productores yerbateros están trabajando a pérdida",
+  "resumen": "Massa visitó Posadas y se reunió con productores yerbateros y jóvenes, donde advirtió que los productores están trabajando a pérdida, en un debate sobre la crisis de la yerba, el empleo y el federalismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T19:12:57+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "C5N",
   "autor": "C5N",
@@ -62,6 +94,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T18:42:52+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores yerbateros en Misiones",
+  "texto": "",
+  "url": "https://diputadosbsas.com.ar/massa-llego-misiones-reunio-yerbateros/",
+  "publicado": "2026-12-03T18:35:00+00:00",
+  "id": "5100a528bf02f8aa",
+  "titulo_norm": "massa se reunió con productores yerbateros en misiones",
+  "resumen": "Nota breve que informa que Sergio Massa se reunió con productores yerbateros en Misiones. No tiene cuerpo de texto disponible, por lo que el resumen se basa solo en el título.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T19:12:57+00:00"
  },
  {
   "plataforma": "interior",
@@ -174,6 +222,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T17:33:33+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "HOY ROJAS",
+  "autor": "HOY ROJAS",
+  "tipo": "nota",
+  "titulo": "El peronismo coincidió en Luján: Axel Kicillof, Máximo Kirchner y Sergio Massa asistieron a la misa de León XIV",
+  "texto": "Los principales referentes de los distintos sectores del Partido Justicialista se mostraron en la Basílica de Luján durante la histórica Eucaristía de cierre de la gira papal en la Argentina. La jornada contó además con la presencia de gobernadores y legisladores nacionales, mientras se aguarda la despedida oficial del Santo Padre a cargo del presidente Javier Milei en el aeropuerto de Ezeiza.",
+  "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52207",
+  "publicado": "2026-12-03T17:18:19+00:00",
+  "id": "29c0e69878726f8d",
+  "titulo_norm": "el peronismo coincidió en luján axel kicillof máximo kirchner y sergio massa asistieron a la misa de león xiv",
+  "resumen": "Nota sobre la misa de León XIV en la Basílica de Luján, al cierre de la gira papal, a la que asistieron Axel Kicillof, Máximo Kirchner y Sergio Massa como referentes del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T19:12:57+00:00"
  },
  {
   "plataforma": "nacional",
