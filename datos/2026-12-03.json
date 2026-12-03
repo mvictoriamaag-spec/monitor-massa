@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "MDZ Online",
+  "autor": "MDZ Online",
+  "tipo": "nota",
+  "titulo": "Sergio Massa salió a respaldar a Hugo Passalacqua en su pelea política con Rovira",
+  "texto": "",
+  "url": "https://www.mdzol.com/politica/2026/12/3/sergio-massa-salio-a-respaldar-a-hugo-passalacqua-en-su-pelea-politica-con-rovira-1999844.html",
+  "publicado": "2026-12-03T21:35:15+00:00",
+  "id": "a2d443cf8ed376ac",
+  "titulo_norm": "sergio massa salió a respaldar a hugo passalacqua en su pelea política con rovira",
+  "resumen": "Sergio Massa salió a respaldar a Hugo Passalacqua en su disputa política con Rovira. La nota muestra a Massa en un sentido de apoyo a un aliado en un conflicto interno.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T21:43:21+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Voz de Misiones",
   "autor": "La Voz de Misiones",
