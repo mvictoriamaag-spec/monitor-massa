@@ -65,6 +65,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Medios Provincia",
+  "autor": "Medios Provincia",
+  "tipo": "nota",
+  "titulo": "Cecilia Moreau cuestionó el Presupuesto nacional y denunció recortes de fondos para La Rioja",
+  "texto": "En comunicación telefónica con el equipo de Aquí & Ahora, la diputada nacional de Unión por la Patria analizó la actualidad política y parlamentaria, cuestionó el impacto del ajuste del Gobierno de Javier Milei en las provincias y advirtió sobre la situación económica de La Rioja. Además, habló sobre el futuro del peronismo de cara […] More",
+  "url": "https://www.tiempopopular.com.ar/2026/12/03/cecilia-moreau-cuestiono-el-presupuesto-nacional-y-denuncio-recortes-de-fondos-para-la-rioja/",
+  "publicado": "2026-12-03T22:45:54+00:00",
+  "id": "df53d9dadb83675a",
+  "titulo_norm": "cecilia moreau cuestionó el presupuesto nacional y denunció recortes de fondos para la rioja",
+  "resumen": "La diputada nacional de Unión por la Patria Cecilia Moreau cuestionó el Presupuesto nacional y el ajuste del Gobierno de Javier Milei en las provincias. Denunció recortes de fondos para La Rioja y habló del futuro del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:28:35+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Revista Códigos",
   "autor": "Revista Códigos",
   "tipo": "nota",
@@ -926,6 +942,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T14:57:18+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "Vicente López: Vannelli reunió al Banco Provincia con comerciantes y pymes para presentar líneas de crédito",
+  "texto": "Vannelli reunió al Banco Provincia con comerciantes y pymes de Vicente López para presentar créditos y microcréditos ante la caída de ventas en el distrito.",
+  "url": "https://norteonline.com.ar/vicente-lopez-creditos-bapro-pymes/",
+  "publicado": "2026-12-03T14:33:32+00:00",
+  "id": "99de37f1eab5b305",
+  "titulo_norm": "vicente lópez vannelli reunió al banco provincia con comerciantes y pymes para presentar líneas de crédito",
+  "resumen": "Vannelli reunió al Banco Provincia con comerciantes y pymes de Vicente López para presentar créditos y microcréditos. La iniciativa responde a la caída de ventas en el distrito.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:28:35+00:00"
  },
  {
   "plataforma": "portal",
