@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Canal Doce Misiones",
+  "autor": "Canal Doce Misiones",
+  "tipo": "nota",
+  "titulo": "Massa en Misiones: se reunió con Passalacqua, referentes de las economías regionales y defendió el reclamo yerbatero",
+  "texto": "El exministro de Economía mantuvo una agenda de encuentros con productores, jóvenes y representantes de distintos sectores de la provincia. Durante la reunión con referentes yerbateros, escuchó los planteos por los bajos precios de la hoja verde, los costos de producción y el impacto de la desregulación nacional.",
+  "url": "https://www.canal12misiones.com/noticias-de-misiones/politica-politica/massa-misiones-passalacqua",
+  "publicado": "2026-12-03T23:35:06+00:00",
+  "id": "49902e958d1bef18",
+  "titulo_norm": "massa en misiones se reunió con passalacqua referentes de las economías regionales y defendió el reclamo yerbatero",
+  "resumen": "Massa visitó Misiones, se reunió con el gobernador Passalacqua y con referentes yerbateros y de economías regionales, escuchando reclamos por bajos precios de la hoja verde y costos de producción. Se mencionan también jóvenes y otros sectores.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:43:37+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Bichos de Campo",
   "autor": "Bichos de Campo",
   "tipo": "nota",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T23:33:37+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "La Tecla",
+  "autor": "La Tecla",
+  "tipo": "nota",
+  "titulo": "Mate amargo: Massa habló con yerbateros en Misiones y le contaron que está todo mal",
+  "texto": "El excandidato viajó a la provincia del Norte y compartió una ronda con productores locales, que le explicaron las dificultades que atraviesa el sector. Luego se reunió con jóvenes.",
+  "url": "https://www.latecla.info/171633-mate-amargo-massa-hablo-con-yerbateros-en-misiones-y-le-contaron-que-esta-todo-mal",
+  "publicado": "2026-12-03T23:15:39+00:00",
+  "id": "d85d7f82676b2d0e",
+  "titulo_norm": "mate amargo massa habló con yerbateros en misiones y le contaron que está todo mal",
+  "resumen": "El excandidato Sergio Massa viajó a Misiones y compartió una ronda con productores yerbateros, que le explicaron las dificultades del sector. Después se reunió con jóvenes de la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:43:37+00:00"
  },
  {
   "plataforma": "portal",
@@ -656,6 +688,22 @@
   "recolectado": "2026-12-03T18:33:53+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "MisionesOnline",
+  "autor": "MisionesOnline",
+  "tipo": "nota",
+  "titulo": "SERGIO MASSA RESPALDÓ EN MISIONES LA GESTIÓN DE HUGO PASSALACQUA",
+  "texto": "🗣️🇦🇷 SERGIO MASSA RESPALDÓ EN MISIONES LA GESTIÓN DE HUGO PASSALACQUA Y APUNTÓ CONTRA CARLOS ROVIRA 🌿⚖️ El presidente del Frente Renovador nacional dejó fuertes definiciones sobre el escenario político provincial y la crisis de las economías regionales.📊 Las frases y ejes clave de su visita: • Posicionamiento político: Massa respaldó a Hugo Passalacqua y cuestionó el esquema anterior vinculado a Carlos Rovira: \"Lo que dejó de haber es un fantasma atrás, en las sombras, que pretendía manejar como si fueran todos títeres a quienes tenían responsabilidades de gobierno\". • Relación con Nación: Elogió la formación política del gobernador y le recomendó combinar negociación con firmeza frente a la Casa Rosada en defensa de los intereses misioneros. • Crisis productiva: Tras reunirse con sectores yerbateros, tealeros, tabacaleros y madereros, advirtió sobre el impacto de la desregulación: \"Hoy necesitan 32 kilos de hoja para comprar un litro de nafta\". 🧉🚜",
+  "url": "https://misionesonline.net/2026/12/03/sergio-massa-en-misiones-cuestiono-el-poder-en-las-sombras-de-rovira-y-respaldo-la-autonomia-politica-de-passalacqua/",
+  "publicado": "2026-12-03T18:27:44+00:00",
+  "id": "8d73fd79ec51cd19",
+  "titulo_norm": "sergio massa respaldó en misiones la gestión de hugo passalacqua",
+  "resumen": "Massa, presidente del Frente Renovador, respaldó en Misiones la gestión del gobernador Hugo Passalacqua y criticó el esquema anterior vinculado a Carlos Rovira. También advirtió sobre el impacto de la desregulación en las economías regionales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:43:37+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
@@ -750,6 +798,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T19:12:57+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "Massa en Misiones cuestionó la desregulación yerbatera y pidió recuperar reglas para los productores",
+  "texto": "Sergio Massa se reunió con productores en Posadas, cuestionó la desregulación yerbatera y pidió recuperar reglas que den previsibilidad a quienes producen.",
+  "url": "https://norteonline.com.ar/massa-desregulacion-yerbatera-misiones/",
+  "publicado": "2026-12-03T17:13:58+00:00",
+  "id": "e4c1a1bb24bcf60b",
+  "titulo_norm": "massa en misiones cuestionó la desregulación yerbatera y pidió recuperar reglas para los productores",
+  "resumen": "Sergio Massa se reunió con productores en Posadas y cuestionó la desregulación yerbatera. Pidió recuperar reglas que den previsibilidad a quienes producen.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:43:37+00:00"
  },
  {
   "plataforma": "nacional",
