@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "larazon.pe",
+  "autor": "larazon.pe",
+  "tipo": "nota",
+  "titulo": "Juez Carlos Arias Lazarte niega haber trabajado con José Dellepiane Massa %",
+  "texto": "",
+  "url": "https://larazon.pe/juez-carlos-arias-lazarte-niega-haber-trabajado-con-jose-dellepiane-massa/",
+  "publicado": "2026-12-03T12:34:39+00:00",
+  "id": "66911d30829d5ac7",
+  "titulo_norm": "juez carlos arias lazarte niega haber trabajado con josé dellepiane massa",
+  "resumen": "El juez Carlos Arias Lazarte niega haber trabajado con José Dellepiane Massa. Se trata de una persona distinta de Sergio Massa, que comparte el apellido.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T12:41:57+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "El Territorio",
   "autor": "El Territorio",
