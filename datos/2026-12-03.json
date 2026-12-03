@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Radio Cataratas",
+  "autor": "Radio Cataratas",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con Passalacqua y visitó una chacra con colonos y dirigentes del PAyS en Guaraní",
+  "texto": "",
+  "url": "https://radiocataratas.com/2026/12/03/massa-se-reunio-con-passalacqua-y-visito-una-chacra-con-colonos-y-dirigentes-del-pays-en-guarani/",
+  "publicado": "2026-12-03T23:00:45+00:00",
+  "id": "36d571a3759f8334",
+  "titulo_norm": "massa se reunió con passalacqua y visitó una chacra con colonos y dirigentes del pays en guaraní",
+  "resumen": "Sergio Massa se reunió con Hugo Passalacqua y visitó una chacra en Guaraní con colonos y dirigentes del PAyS, en una recorrida con productores de la zona.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:03:57+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Sergio Massa respaldó la reelección de Hugo Passalacqua y cuestionó la desregulación",
+  "texto": "En una chacra de Guaraní, el dirigente se reunió con productores yerbateros, quienes advirtieron que el precio de la hoja verde no cubre los costos.",
+  "url": "https://elintransigente.com/2026/12/03/sergio-massa-respaldo-reeleccion-hugo-passalacqua-cuestiono-desregulacion/",
+  "publicado": "2026-12-03T22:55:39+00:00",
+  "id": "3eff3f8243f2f224",
+  "titulo_norm": "sergio massa respaldó la reelección de hugo passalacqua y cuestionó la desregulación",
+  "resumen": "Sergio Massa respaldó la reelección de Hugo Passalacqua y cuestionó la desregulación. En una chacra de Guaraní se reunió con productores yerbateros, que advirtieron que el precio de la hoja verde no cubre los costos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:03:57+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Noticiasdel6.com",
   "autor": "Noticiasdel6.com",
   "tipo": "nota",
