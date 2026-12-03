@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Revista Códigos",
+  "autor": "Revista Códigos",
+  "tipo": "nota",
+  "titulo": "Passalacqua recibió a Sergio Massa: \"Pensando el país desde Misiones con mirada federal\"",
+  "texto": "El gobernador de Misiones, Hugo Passalacqua, recibió este jueves a Sergio Massa, en el marco de la visita del dirigente del Frente Renovador a la provincia.",
+  "url": "https://revistacodigos.com/passalacqua-recibio-a-sergio-massa-pensando-el-pais-desde-misiones-con-mirada-federal/",
+  "publicado": "2026-12-03T22:39:38+00:00",
+  "id": "eaa991576314e28f",
+  "titulo_norm": "passalacqua recibió a sergio massa pensando el país desde misiones con mirada federal",
+  "resumen": "El gobernador de Misiones, Hugo Passalacqua, recibió a Sergio Massa durante una visita del dirigente del Frente Renovador a la provincia. Massa planteó pensar el país desde Misiones con mirada federal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:43:28+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
