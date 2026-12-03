@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Diario Lo Nuestro",
+  "autor": "Diario Lo Nuestro",
+  "tipo": "nota",
+  "titulo": "Marinucci ante la seguridad vial: “la tasa de positividad de alcoholemia se redujo al 0,8% durante el último mes”.",
+  "texto": "Lo explicó al momento de participar en Mar del Plata la 107ª Asamblea del Consejo Federal de Seguridad Vial.“La única manera de buscar la siniestralidad cero es articulando y poniendo el esfuerzo de todos para cuidar la vida de los argentinos”, sostuvo el ministro de Transporte de la provincia de Buenos Aires que encabezó en Mar del Plata la 107ª Asamblea del Consejo Federal de Seguridad Vial. Además, destacó que la tasa de positividad de alcoholemia en territorio bonaerense se redujo al 0,8% du",
+  "url": "https://www.diariolonuestro.com.ar/single-post/marinucci-ante-la-seguridad-vial-la-tasa-de-positividad-de-alcoholemia-se-redujo-al-0-8-durante-e",
+  "publicado": "2026-12-03T14:30:32+00:00",
+  "id": "360b480d62680307",
+  "titulo_norm": "marinucci ante la seguridad vial la tasa de positividad de alcoholemia se redujo al 0 8 durante el último mes",
+  "resumen": "Martín Marinucci, ministro de Transporte bonaerense, encabezó en Mar del Plata la 107ª Asamblea del Consejo Federal de Seguridad Vial. Informó que la positividad de alcoholemia bajó al 0,8% en el último mes y llamó a articular esfuerzos para lograr siniestralidad cero.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T15:04:10+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Elintra.com.ar",
   "autor": "Elintra.com.ar",
   "tipo": "nota",
