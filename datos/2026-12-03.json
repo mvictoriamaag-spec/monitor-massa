@@ -64,6 +64,22 @@
   "recolectado": "2026-12-03T17:12:42+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "Massa sobre la eliminación de las PASO: \"El Gobierno se apura en celebrar, falta Diputados\"",
+  "texto": "BAjada Massa sobre la eliminaciĂłn de las PASO: \"El Gobierno se apura en celebrar, falta Diputados\"",
+  "url": "https://www.lapoliticaonline.com/pruebas/massa-sobre-la-eliminacion-de-las-paso-el-gobierno-se-apura-en-celebrar-falta-diputados/",
+  "publicado": "2026-12-03T17:07:29+00:00",
+  "id": "52dd1207d0652492",
+  "titulo_norm": "massa sobre la eliminación de las paso el gobierno se apura en celebrar falta diputados",
+  "resumen": "Sergio Massa critica al Gobierno por celebrar la eliminación de las PASO cuando todavía falta que la aprueba Diputados. La nota reproduce su declaración sobre el tema.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T18:13:11+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoBAN",
   "autor": "InfoBAN",
