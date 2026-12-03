@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "En medio de la interna peronista, Massa se reunió con Passalacqua",
+  "texto": "El dirigente cuestionó la situación del sector yerbatero y planteó la necesidad de generar empleo y oportunidades en el interior.",
+  "url": "https://www.perfil.com/politica/en-medio-de-la-interna-peronista-massa-se-reunio-con-passalacqua-aUrs83q1Ix84",
+  "publicado": "2026-12-03T21:51:00+00:00",
+  "id": "229f7afa7df266fd",
+  "titulo_norm": "en medio de la interna peronista massa se reunió con passalacqua",
+  "resumen": "Perfil informa que Sergio Massa se reunió con Passalacqua en medio de la interna peronista. Massa cuestionó la situación del sector yerbatero y planteó la necesidad de generar empleo y oportunidades en el interior.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T21:58:34+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "MDZ Online",
   "autor": "MDZ Online",
