@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Misiones Online",
+  "autor": "Misiones Online",
+  "tipo": "nota",
+  "titulo": "Sergio Massa recorrió Misiones: escuchó a productores yerbateros y se reunió con jóvenes de la provincia",
+  "texto": "El líder del Frente Renovador, Sergio Massa, visitó la ciudad de Posadas, Misiones, y compartió una ronda de mates con productores yerbateros, quienes le transmitieron la complicada situación que atraviesa hoy el sector: el precio de la hoja verde no alcanza para cubrir los costos de producción, la pérdida de herramientas de protección tras la […]",
+  "url": "https://misionesonline.net/2026/12/03/sergio-massa-recorrio-misiones-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-de-la-provincia/",
+  "publicado": "2026-12-03T17:11:14+00:00",
+  "id": "127cbf034ae5889a",
+  "titulo_norm": "sergio massa recorrió misiones escuchó a productores yerbateros y se reunió con jóvenes de la provincia",
+  "resumen": "Sergio Massa, líder del Frente Renovador, visitó Posadas (Misiones), compartió mates con productores yerbateros que expusieron la crisis del sector por precios de la hoja verde que no cubren costos, y se reunió con jóvenes de la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T17:12:42+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Massa escuchó a productores yerbateros y se reunió con jóvenes en Misiones",
+  "texto": "Política | El líder del Frente Renovador, Sergio Massa, visitó la ciudad de Posadas, Misiones, y compartió una ronda de mates con productores yerbateros,",
+  "url": "https://www.infoban.com.ar/03/12/2026/massa-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-en-misiones/",
+  "publicado": "2026-12-03T17:01:11+00:00",
+  "id": "8e963ec8f3665710",
+  "titulo_norm": "massa escuchó a productores yerbateros y se reunió con jóvenes en misiones",
+  "resumen": "Sergio Massa visitó Posadas, Misiones, donde compartió una ronda de mates con productores yerbateros y se reunió con jóvenes de la provincia. Nota de la sección de política de InfoBAN.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T17:12:42+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Todo Provincial",
   "autor": "Todo Provincial",
