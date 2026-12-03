@@ -112,6 +112,22 @@
   "recolectado": "2026-12-03T21:43:21+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Info del Estero",
+  "autor": "Info del Estero",
+  "tipo": "nota",
+  "titulo": "Massa respaldó a Passalacqua y dijo que la “desregulación” de Milei impacta en sectores productivos",
+  "texto": "“Hay un gobernador que quiere gobernar y algunos que desde las sombras pretendían condicionar el poder\", dijo el exministro de Economía de la Nación, en apoyo al misionero.",
+  "url": "https://infodelestero.com/2026/12/03/massa-respaldo-a-passalacqua-y-dijo-que-la-desregulacion-de-milei-impacta-en-sectores",
+  "publicado": "2026-12-03T21:25:05+00:00",
+  "id": "674fcfde564b7ed8",
+  "titulo_norm": "massa respaldó a passalacqua y dijo que la desregulación de milei impacta en sectores productivos",
+  "resumen": "Sergio Massa respaldó al gobernador misionero Passalacqua y cuestionó la desregulación de Milei por su impacto en sectores productivos. Afirmó que hay un gobernador que quiere gobernar y criticó a quienes desde las sombras pretendían condicionar el poder.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:28:30+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Voz de Misiones",
   "autor": "La Voz de Misiones",
