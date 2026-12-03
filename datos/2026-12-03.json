@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Revista Códigos",
+  "autor": "Revista Códigos",
+  "tipo": "nota",
+  "titulo": "Massa llega hoy a Misiones y se reunirá con Passalacqua en medio de su proyección hacia 2027",
+  "texto": "El exministro de Economía y excandidato presidencial Sergio Massa visitará Misiones este jueves para reunirse con el gobernador Hugo",
+  "url": "https://revistacodigos.com/massa-llega-hoy-a-misiones-y-se-reunira/",
+  "publicado": "2026-12-03T12:53:38+00:00",
+  "id": "2c292d456437f06d",
+  "titulo_norm": "massa llega hoy a misiones y se reunirá con passalacqua en medio de su proyección hacia 2027",
+  "resumen": "Sergio Massa, descrito como exministro de Economía y excandidato presidencial, visitará Misiones para reunirse con el gobernador Hugo Passalacqua. La nota la enmarca en su proyección hacia 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T12:57:08+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "larazon.pe",
   "autor": "larazon.pe",
   "tipo": "nota",
