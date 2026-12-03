@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Corrientes Hoy",
+  "autor": "Corrientes Hoy",
+  "tipo": "nota",
+  "titulo": "Massa escuchó a productores yerbateros en Misiones y cuestionó la desregulación del sector",
+  "texto": "",
+  "url": "https://www.corrienteshoy.com/nacionales/massa-escucho-a-productores-yerbateros-en-misiones-y-cuestiono-la-desregulacion-del-sector.htm",
+  "publicado": "2026-12-03T19:27:53+00:00",
+  "id": "c1723485a23759cd",
+  "titulo_norm": "massa escuchó a productores yerbateros en misiones y cuestionó la desregulación del sector",
+  "resumen": "Massa escuchó a productores yerbateros de Misiones y cuestionó la desregulación del sector. La nota solo tiene título, por lo que el contenido se limita a esa referencia crítica del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T19:34:02+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "infocronos.com.ar",
   "autor": "infocronos.com.ar",
