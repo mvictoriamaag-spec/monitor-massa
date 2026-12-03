@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Sergio Massa escuchó los reclamos de productores yerbateros y dialogó con jóvenes en Misiones",
+  "texto": "El dirigente cuestionó la situación del sector yerbatero y planteó la necesidad de generar empleo y oportunidades en el interior. Leer más",
+  "url": "https://www.perfil.com/politica/sergio-massa-escucho-los-reclamos-de-productores-yerbateros-y-dialogo-con-jovenes-en-misiones-aUrs83q1Ix84",
+  "publicado": "2026-12-03T18:25:43+00:00",
+  "id": "871c13838ef10e50",
+  "titulo_norm": "sergio massa escuchó los reclamos de productores yerbateros y dialogó con jóvenes en misiones",
+  "resumen": "Sergio Massa escuchó reclamos de productores yerbateros y dialogó con jóvenes en Misiones. Cuestionó la situación del sector y planteó la necesidad de generar empleo y oportunidades en el interior.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T18:27:54+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Caso AFA en RDI: diez jueces, millones de dólares investigados y por qué es una causa que nadie quiere",
+  "texto": "El periodista, Nicolás Pizzi, en Ronda de Investigación, afirmó que “la AFA, durante los últimos años, ha construido relaciones políticas que atraviesan al Gobierno, al peronismo, al Frente Renovador”. Leer más",
+  "url": "https://www.perfil.com/mas-perfil/caso-afa-en-rdi-diez-jueces-millones-de-dolares-investigados-y-por-que-es-una-causa-que-nadie-quiere-aJu5z5V08aVh",
+  "publicado": "2026-12-03T18:17:36+00:00",
+  "id": "d095dea8f6b2ccdd",
+  "titulo_norm": "caso afa en rdi diez jueces millones de dólares investigados y por qué es una causa que nadie quiere",
+  "resumen": "Nota sobre la causa AFA en Ronda de Investigación. El periodista Nicolás Pizzi sostuvo que la AFA construyó relaciones políticas que atraviesan al Gobierno, al peronismo y al Frente Renovador.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T18:27:54+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Nueva Verdad de Rauch",
   "autor": "La Nueva Verdad de Rauch",
@@ -14,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T18:03:40+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "andigital.com.ar",
+  "autor": "andigital.com.ar",
+  "tipo": "nota",
+  "titulo": "Sergio Massa visitó Misiones y escuchó los reclamos de los productores yerbateros",
+  "texto": "El dirigente del Frente Renovador estuvo en Posadas, donde recibió planteos sobre el precio de la hoja verde, la desregulación del sector y la caíd",
+  "url": "https://andigital.com.ar/nota/145368/sergio-massa-visito-misiones-y-escucho-los-reclamos-de-los-productores-yerbateros/",
+  "publicado": "2026-12-03T17:44:14+00:00",
+  "id": "088ed56f89417391",
+  "titulo_norm": "sergio massa visitó misiones y escuchó los reclamos de los productores yerbateros",
+  "resumen": "Sergio Massa visitó Posadas, Misiones, y recibió planteos de productores yerbateros sobre el precio de la hoja verde, la desregulación del sector y su caída productiva.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T18:27:54+00:00"
  },
  {
   "plataforma": "interior",
@@ -190,6 +238,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T15:42:14+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Radiofonica 100.7",
+  "autor": "Radiofonica 100.7",
+  "tipo": "nota",
+  "titulo": "«Voy a ser gobernador»: Diego Giuliano confirmó su candidatura en Santa Fe para 2027",
+  "texto": "El diputado nacional Diego Giuliano pasó por Escenario Mercenario y puso el foco en el sistema ferroviario del área metropolitana de Rosario. Para el legislador del Frente Renovador…",
+  "url": "https://radiofonica.com/voy-a-ser-gobernador-diego-giuliano-confirmo-su-candidatura-en-santa-fe-para-2027/",
+  "publicado": "2026-12-03T15:17:31+00:00",
+  "id": "04026b6614e841da",
+  "titulo_norm": "voy a ser gobernador diego giuliano confirmó su candidatura en santa fe para 2027",
+  "resumen": "El diputado nacional del Frente Renovador Diego Giuliano confirmó su candidatura a gobernador de Santa Fe para 2027. En una entrevista habló del sistema ferroviario del área metropolitana de Rosario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T18:27:54+00:00"
  },
  {
   "plataforma": "portal",
