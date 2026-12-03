@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Noticiasdel6.com",
+  "autor": "Noticiasdel6.com",
+  "tipo": "nota",
+  "titulo": "Según “Cacho” Bárbaro, la visita de Sergio Massa representó un valioso respaldo para los productores misioneros",
+  "texto": "El diputado provincial por el Partido Agrario y Social (PAyS), Héctor “Cacho” Bárbaro, destacó la relevancia del encuentro mantenido con el dirigente nacional",
+  "url": "https://noticiasdel6.com/segun-cacho-barbaro-la-visita-de-sergio-massa-represento-un-valioso-respaldo-para-los-productores-misioneros/",
+  "publicado": "2026-12-03T22:48:38+00:00",
+  "id": "c6239c7fff3ad0f8",
+  "titulo_norm": "según cacho bárbaro la visita de sergio massa representó un valioso respaldo para los productores misioneros",
+  "resumen": "El diputado provincial Héctor “Cacho” Bárbaro (PAyS) destacó que la visita de Sergio Massa fue un valioso respaldo para los productores misioneros. Es una declaración de apoyo al encuentro con el dirigente nacional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:58:43+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Revista Códigos",
   "autor": "Revista Códigos",
   "tipo": "nota",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T22:43:28+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Revista Códigos",
+  "autor": "Revista Códigos",
+  "tipo": "nota",
+  "titulo": "Passalacqua recibió a Sergio Massa con una agenda de diálogo federal",
+  "texto": "El gobernador de Misiones, Hugo Passalacqua, recibió este jueves a Sergio Massa, en el marco de la visita del dirigente del Frente Renovador a la provincia.",
+  "url": "https://revistacodigos.com/passalacqua-recibio-a-sergio-massa-con-una-agenda-de-dialogo-federal/",
+  "publicado": "2026-12-03T22:39:38+00:00",
+  "id": "1c47bd69bfda552f",
+  "titulo_norm": "passalacqua recibió a sergio massa con una agenda de diálogo federal",
+  "resumen": "El gobernador de Misiones, Hugo Passalacqua, recibió a Sergio Massa, dirigente del Frente Renovador, en el marco de su visita a la provincia. La nota presenta el encuentro como parte de una agenda de diálogo federal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:58:43+00:00"
  },
  {
   "plataforma": "nacional",
@@ -78,6 +110,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T22:19:26+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "Sergio Massa visitó Misiones con traje de candidato: reunión con yerbateros y jóvenes",
+  "texto": "Apuntó contra Milei y respaldó a Passalacqua. Tras su paso por Córdoba, amplía su recorrido federal para disputar con Kicillof la candidatura de 2027.",
+  "url": "https://www.letrap.com.ar/politica/sergio-massa-visito-misiones-traje-candidato-reunion-yerbateros-y-jovenes-n5428745",
+  "publicado": "2026-12-03T22:13:00+00:00",
+  "id": "fd22195c70ca5c0f",
+  "titulo_norm": "sergio massa visitó misiones con traje de candidato reunión con yerbateros y jóvenes",
+  "resumen": "Massa visitó Misiones con perfil de candidato: se reunió con yerbateros y jóvenes, apuntó contra Milei y respaldó al gobernador Passalacqua. La nota vincula la gira federal con la disputa por la candidatura de 2027 frente a Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:58:43+00:00"
  },
  {
   "plataforma": "portal",
