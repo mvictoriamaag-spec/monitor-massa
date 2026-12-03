@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Elintra.com.ar",
+  "autor": "Elintra.com.ar",
+  "tipo": "nota",
+  "titulo": "\"Estábamos tomando un café\": Yolanda Vega explicó su presencia en el evento de Sergio Massa",
+  "texto": "La diputada nacional aseguró no haber sido invitada formalmente, sino que acudió en calidad de acompañante. Aún así, reconoció que mantiene una relación de amistad desde 2015.",
+  "url": "https://elintra.com.ar/2026/12/03/estabamos-tomando-un-cafe-yolanda-vega-explico-su-presencia-en-el-evento-de-sergio-massa/",
+  "publicado": "2026-12-03T14:15:19+00:00",
+  "id": "b1d4d3328db2e329",
+  "titulo_norm": "estábamos tomando un café yolanda vega explicó su presencia en el evento de sergio massa",
+  "resumen": "La diputada Yolanda Vega explica su presencia en un evento de Sergio Massa: dice que no fue invitada formalmente y que asistió como acompañante. Reconoce una amistad desde 2015 y afirma que estaban tomando un café.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T14:27:09+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Canal Doce Misiones",
   "autor": "Canal Doce Misiones",
   "tipo": "nota",
