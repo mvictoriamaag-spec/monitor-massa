@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "ECO MEDIOS",
+  "autor": "ECO MEDIOS",
+  "tipo": "nota",
+  "titulo": "Sergio Massa",
+  "texto": "",
+  "url": "https://ecomedios.com/sergio-massa-recorrio-misiones-escucho-a-productores-yerbateros-y-se-reunio-con-jovenes-de-la-provincia/sergio-massa-30/",
+  "publicado": "2026-12-03T20:06:22+00:00",
+  "id": "87f821289a8d5cbc",
+  "titulo_norm": "sergio massa",
+  "resumen": "Nota de ECO Medios que tiene a Sergio Massa como protagonista. El sentido de la mención no puede precisarse a partir del titular.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T20:58:05+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Novedades del Sur",
   "autor": "Novedades del Sur",
   "tipo": "nota",
