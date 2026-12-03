@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "dataene.com.ar",
+  "autor": "dataene.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa respaldó a Passalacqua en Misiones y cuestionó la desregulación",
+  "texto": "El exministro se reunió con yerbateros en Guaraní, criticó el modelo de Milei y marcó el fin del ciclo de Carlos Rovira en la provincia.",
+  "url": "https://dataene.com.ar/nota/17365/massa-respaldo-a-passalacqua-en-misiones-y-cuestiono-la-desregulacion",
+  "publicado": "2026-12-03T23:01:17+00:00",
+  "id": "19d7094b9d27f739",
+  "titulo_norm": "massa respaldó a passalacqua en misiones y cuestionó la desregulación",
+  "resumen": "Massa respaldó a Passalacqua en Misiones durante una reunión con yerbateros en Guaraní, criticó la desregulación del modelo de Milei y señaló el fin del ciclo de Carlos Rovira en la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:13:28+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Radio Cataratas",
   "autor": "Radio Cataratas",
   "tipo": "nota",
@@ -526,6 +542,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T18:57:53+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Codigo Baires",
+  "autor": "Codigo Baires",
+  "tipo": "nota",
+  "titulo": "Massa salió a jugar en Misiones: respaldó a Passalacqua y apuntó contra el poder de Rovira",
+  "texto": "El líder del Frente Renovador desplegó una agenda política y productiva en Posadas, con encuentros con empresarios, pequeños productores y dirigentes provinciales.",
+  "url": "https://www.codigobaires.com.ar/2026-12-03/massa-salio-a-jugar-en-misiones-respaldo-a-passalacqua-y-apunto-contra-el-poder-de-rovira-252220/amp",
+  "publicado": "2026-12-03T18:37:00+00:00",
+  "id": "4431b718a81d17e9",
+  "titulo_norm": "massa salió a jugar en misiones respaldó a passalacqua y apuntó contra el poder de rovira",
+  "resumen": "Massa recorrió Posadas con una agenda política y productiva: respaldó a Passalacqua, se reunió con empresarios y pequeños productores, y apuntó contra el poder de Carlos Rovira en Misiones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:13:28+00:00"
  },
  {
   "plataforma": "portal",
