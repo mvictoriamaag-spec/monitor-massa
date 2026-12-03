@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Que Pasa Web",
+  "autor": "Que Pasa Web",
+  "tipo": "nota",
+  "titulo": "Sofía Vannelli estuvo junto a la Cámara Empresaria de Vicente López para acercar créditos en el marco de la caída de ventas",
+  "texto": "La diputada provincial impulsó un encuentro entre comerciantes, empresarios y autoridades del Banco Provincia para dar a conocer distintas alternativas de financiamiento. Según un relevamiento realizado en el distrito, el 69% de los comerciantes consultados manifestó haber registrado una caída en sus ventas.",
+  "url": "https://www.quepasaweb.com.ar/sofia-vannelli-estuvo-junto-a-la-camara-empresaria-de-vicente-lopez-para-acercar-creditos-en-el-marco-de-la-caida-de-ventas-szn1/",
+  "publicado": "2026-12-03T14:49:16+00:00",
+  "id": "abad7b83708800ef",
+  "titulo_norm": "sofía vannelli estuvo junto a la cámara empresaria de vicente lópez para acercar créditos en el marco de la caída de ven",
+  "resumen": "La diputada provincial Sofía Vannelli impulsó un encuentro con la Cámara Empresaria de Vicente López y el Banco Provincia para presentar opciones de financiamiento. Lo motiva una caída de ventas: el 69% de los comerciantes consultados la registró.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T15:27:14+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
