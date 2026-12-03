@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Canal Doce Misiones",
+  "autor": "Canal Doce Misiones",
+  "tipo": "nota",
+  "titulo": "Sergio Massa llega a Misiones para reunirse con Passalacqua y sectores productivos",
+  "texto": "El exministro de Economía de la Nación y excandidato presidencial Sergio Massa llega este jueves a la provincia para reunirse con el gobernador Hugo Passalacqua, con productores y dirigentes de espacios afines al peronismo.",
+  "url": "https://www.canal12misiones.com/noticias-de-misiones/politica-politica/sergio-massa-en-misiones-2026",
+  "publicado": "2026-12-03T13:08:44+00:00",
+  "id": "c7d4a9095a7cea34",
+  "titulo_norm": "sergio massa llega a misiones para reunirse con passalacqua y sectores productivos",
+  "resumen": "Nota que anuncia la llegada de Sergio Massa a Misiones para reunirse con el gobernador Hugo Passalacqua, productores y dirigentes afines al peronismo. Es una noticia sobre su agenda política, sin posicionamiento explícito.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T13:12:01+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Revista Códigos",
   "autor": "Revista Códigos",
   "tipo": "nota",
