@@ -368,6 +368,22 @@
   "recolectado": "2026-12-03T21:28:20+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "PBA: Milei va a Pilar con Santilli y Pareja en carpeta y Massa busca ampliar la convocatoria en Chascomús",
+  "texto": "Milei cerrará el congreso libertario en Pilar con Santilli y Pareja en carpeta. Massa buscará ampliar la convocatoria política en Chascomús el 10 de diciembre.",
+  "url": "https://norteonline.com.ar/milei-pilar-massa-chascomus-10-diciembre/",
+  "publicado": "2026-12-03T21:15:48+00:00",
+  "id": "1fa333f7ab0f589c",
+  "titulo_norm": "pba milei va a pilar con santilli y pareja en carpeta y massa busca ampliar la convocatoria en chascomús",
+  "resumen": "Nota sobre la agenda política bonaerense: Milei cerrará el congreso libertario en Pilar con Santilli y Pareja en carpeta, mientras Massa buscará ampliar la convocatoria política en Chascomús el 10 de diciembre.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T23:58:36+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "El Territorio",
   "autor": "El Territorio",
