@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "Massa viajó a Misiones, respaldó a Passalacqua y dijo que la “desregulación” de Milei impacta en sectores productivos",
+  "texto": "Visitó a yerbateros y con tono de precandidato dijo que estaba para “aprender y mejorar lo que se hizo mal”; tomó distancia de Rovira y dejó un mensaje a la Rosada",
+  "url": "https://www.lanacion.com.ar/politica/massa-viajo-a-misiones-respaldo-a-passalacqua-y-dijo-que-la-desregulacion-de-milei-impacta-en-nid03122026/",
+  "publicado": "2026-12-03T21:06:05+00:00",
+  "id": "c54df4c4329e0bc7",
+  "titulo_norm": "massa viajó a misiones respaldó a passalacqua y dijo que la desregulación de milei impacta en sectores productivos",
+  "resumen": "Sergio Massa visitó a yerbateros en Misiones, respaldó a Passalacqua y señaló que la desregulación de Milei impacta en sectores productivos. Con tono de precandidato, tomó distancia de Rovira y dejó un mensaje para la Casa Rosada.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T21:13:10+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "El Argentino Diario",
   "autor": "El Argentino Diario",
   "tipo": "nota",
