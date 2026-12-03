@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "Ambito",
+  "autor": "Ambito",
+  "tipo": "nota",
+  "titulo": "Sergio Massa desembarcó en Misiones: reunión con Hugo Passalacqua y encuentro con yerbateros",
+  "texto": "El líder del Frente Renovador continúa dando pasos con miras a un armado electoral para 2027. Además de las charlas con sectores productivos y con el gobernador, participó de una charla con jóvenes.",
+  "url": "https://www.ambito.com/sergio-massa-desembarco-misiones-reunion-hugo-passalacqua-y-encuentro-yerbateros-n6352266",
+  "publicado": "2026-12-03T19:03:00+00:00",
+  "id": "d548473f2ff103db",
+  "titulo_norm": "sergio massa desembarcó en misiones reunión con hugo passalacqua y encuentro con yerbateros",
+  "resumen": "Sergio Massa, líder del Frente Renovador, visitó Misiones para reunirse con el gobernador Hugo Passalacqua y con productores yerbateros. También participó de una charla con jóvenes. La nota lo vincula a un armado electoral de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T19:27:55+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "El Destape",
   "autor": "El Destape",
   "tipo": "nota",
