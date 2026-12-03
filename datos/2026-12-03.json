@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Plan B Misiones",
+  "autor": "Plan B Misiones",
+  "tipo": "nota",
+  "titulo": "Massa respaldó a Passalacqua rumbo a 2027: \"Acá dejó de haber un fantasma que pretendía manejar a todos como títeres\"",
+  "texto": "Sergio Massa visitó hoy Misiones para respaldar a Hugo Passalacqua en su nuevo liderazgo del oficialismo, ya distanciado de Carlos Rovira, y que tiene por objetivo principal la reelección en 2027. “Acá dejó de haber un fantasma que pretendía manejar a todos como títeres”, dijo Massa, en relación a Rovira,…",
+  "url": "https://planbmisiones.com/2026/12/03/nota/massa-respaldo-a-passalacqua-rumbo-a-2027-aca-dejo-de-haber-un-fantasma-que-pretendia-manejar-a-todos-como-titeres/",
+  "publicado": "2026-12-03T20:11:14+00:00",
+  "id": "7610fb24ee06ba87",
+  "titulo_norm": "massa respaldó a passalacqua rumbo a 2027 acá dejó de haber un fantasma que pretendía manejar a todos como títeres",
+  "resumen": "Sergio Massa visitó Misiones para respaldar a Hugo Passalacqua en su nuevo liderazgo del oficialismo, distanciado de Carlos Rovira, con miras a la reelección en 2027. Massa criticó al “fantasma” que pretendía manejar a otros como títeres, en referencia a Rovira.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T20:28:03+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Novedades del Sur",
+  "autor": "Novedades del Sur",
+  "tipo": "nota",
+  "titulo": "Massa cuestionó la desregulación y la crisis de productores yerbateros",
+  "texto": "",
+  "url": "https://novedadesdelsur.com.ar/contenido/96100/massa-cuestiono-la-desregulacion-y-la-crisis-de-productores-yerbateros",
+  "publicado": "2026-12-03T20:03:00+00:00",
+  "id": "0a34662c51022e43",
+  "titulo_norm": "massa cuestionó la desregulación y la crisis de productores yerbateros",
+  "resumen": "Sergio Massa cuestionó la desregulación y la crisis que atraviesan los productores yerbateros. La nota es breve y no incluye más detalles del pronunciamiento.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T20:28:03+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Corrientes Hoy",
   "autor": "Corrientes Hoy",
