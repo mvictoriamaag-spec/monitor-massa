@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Todo Provincial",
+  "autor": "Todo Provincial",
+  "tipo": "nota",
+  "titulo": "Massa en modo candidato: Recorrió Misiones y dialogó con productores yerbateros",
+  "texto": "El líder del Frente Renovador mantuvo encuentros en Posadas con representantes del sector yerbatero y jóvenes misioneros. Durante las reuniones, abordó la",
+  "url": "https://www.todoprovincial.com/massa-en-modo-candidato-recorrio-misiones-y-dialogo-con-productores-yerbateros/",
+  "publicado": "2026-12-03T16:59:25+00:00",
+  "id": "bb27bb9fb38314e0",
+  "titulo_norm": "massa en modo candidato recorrió misiones y dialogó con productores yerbateros",
+  "resumen": "Sergio Massa, líder del Frente Renovador, recorrió Misiones y se reunió en Posadas con productores yerbateros y jóvenes, en una agenda que lo muestra con perfil de candidato.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T17:03:35+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Destape",
   "autor": "El Destape",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T16:57:53+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Radio LV11",
+  "autor": "Radio LV11",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel cuestionó el Presupuesto 2027 y apuntó a los fondos discrecionales",
+  "texto": "El diputado nacional Guillermo Michel cuestionó el Presupuesto, alertó sobre fondos discrecionales y pidió que el peronismo priorice los problemas sociales.",
+  "url": "https://www.radiolv11.com.ar/noticia/guillermo-michel-cuestiono-el-presupuesto-2027-y-apunto-a-los-fondos-discrecionales",
+  "publicado": "2026-12-03T16:44:00+00:00",
+  "id": "9e620edb744ef5bf",
+  "titulo_norm": "guillermo michel cuestionó el presupuesto 2027 y apuntó a los fondos discrecionales",
+  "resumen": "El diputado Guillermo Michel cuestionó el Presupuesto 2027, alertó sobre fondos discrecionales y pidió que el peronismo priorice los problemas sociales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T17:03:35+00:00"
  },
  {
   "plataforma": "interior",
