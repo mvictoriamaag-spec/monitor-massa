@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Nueva encuesta rumbo a 2027: de dónde salen los votos a Massa para ganarle un balotaje a Milei",
+  "texto": "Encuestas balotaje La Libertad Avanza Sergio Massa Javier Milei. Por qué los indecisos se vuelcan contra Javier Milei según una nueva encuesta.",
+  "url": "https://www.eldestapeweb.com/politica/nueva-encuesta-rumbo-2027-donde-salen-votos-massa-ganarle-balotaje-milei-2026123135024",
+  "publicado": "2026-12-03T16:50:53+00:00",
+  "id": "8ca4deea9d64153c",
+  "titulo_norm": "nueva encuesta rumbo a 2027 de dónde salen los votos a massa para ganarle un balotaje a milei",
+  "resumen": "Encuesta rumbo a 2027 que analiza de dónde saldrían los votos para que Sergio Massa gane un balotaje contra Javier Milei. Según el sondeo, los indecisos se volcarían contra Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T16:57:53+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
