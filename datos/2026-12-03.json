@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "noticiasd.com",
+  "autor": "noticiasd.com",
+  "tipo": "nota",
+  "titulo": "Sergio Massa visita Misiones y se reunirá con Passalacqua y productores",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFJwR3d3Q1R5dEZOcHQ0alZHRDJ2SmR0YjFmTGN2M0xnSXZ1Sk9NcDRXbGJKbk0xZFlKc2NRaGpZQzlZVkNhd2VkSmRuZDF4UUI2Z09sUEFFMm02Nlo2Yk5qUjFPeWNYM1gwbVpGbFBFVXpvQjZIN1IyRzhPUUtGQkxrVWU2akswLWFaTTYzeUlxWVNUdFk4dDZKQjN6UDN5VzNZdlVXall4bW9SSWg2c3dPZWJhaXFQbmp5RFcyRQ?oc=5",
+  "publicado": "2026-12-03T15:34:24+00:00",
+  "id": "e6c6dbbab36da99d",
+  "titulo_norm": "sergio massa visita misiones y se reunirá con passalacqua y productores",
+  "resumen": "Nota de noticiasd.com que informa que Sergio Massa visitará Misiones para reunirse con el gobernador Passalacqua y con productores. Aparece como noticia de agenda política del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T15:42:14+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Que Pasa Web",
   "autor": "Que Pasa Web",
   "tipo": "nota",
