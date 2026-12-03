@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Economis",
+  "autor": "Economis",
+  "tipo": "nota",
+  "titulo": "Massa respaldó a Passalacqua y apuntó contra Rovira: “Esto de querer manejar de atrás no va más”",
+  "texto": "Durante su visita a Misiones, Sergio Massa respaldó la decisión de Hugo Passalacqua de asumir la conducción política de la provincia y cuestionó con dureza el poder que ejercía Carlos Rovira",
+  "url": "https://economis.com.ar/massa-respaldo-a-passalacqua-y-apunto-contra-rovira-esto-de-querer-manejar-de-atras-no-va-mas/",
+  "publicado": "2026-12-03T22:18:27+00:00",
+  "id": "4f51c3e214c632e6",
+  "titulo_norm": "massa respaldó a passalacqua y apuntó contra rovira esto de querer manejar de atrás no va más",
+  "resumen": "Durante una visita a Misiones, Sergio Massa respaldó a Hugo Passalacqua en su decisión de asumir la conducción política provincial y criticó con dureza el poder que ejercía Carlos Rovira, al que acusó de querer manejar desde atrás.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:19:26+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diario Digital Conclusión",
+  "autor": "Diario Digital Conclusión",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores yerbateros en Misiones para escuchar los reclamos del sector",
+  "texto": "En Posadas el líder del Frente Renovador recibió planteos por el bajo precio de la hoja verde la caída del consumo y la pérdida de herramientas de protección tras la desregulación Luego conversó con jóvenes sobre empleo educación y oportunidades para desarrollarse en la provincia",
+  "url": "https://www.conclusion.com.ar/politica/massa-se-reunio-con-productores-yerbateros-en-misiones-para-escuchar-los-reclamos-del-sector/12/2026/",
+  "publicado": "2026-12-03T22:15:27+00:00",
+  "id": "e678fa4409a2c4ac",
+  "titulo_norm": "massa se reunió con productores yerbateros en misiones para escuchar los reclamos del sector",
+  "resumen": "En Posadas, Sergio Massa, líder del Frente Renovador, recibió reclamos de productores yerbateros por el bajo precio de la hoja verde, la caída del consumo y la pérdida de herramientas de protección tras la desregulación. Luego dialogó con jóvenes sobre empleo y educación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:19:26+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Primera Edición",
   "autor": "Primera Edición",
   "tipo": "nota",
