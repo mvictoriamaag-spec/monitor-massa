@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Diagonales",
+  "autor": "Diagonales",
+  "tipo": "nota",
+  "titulo": "Sergio Massa visitó la provincia de Misiones en modo candidato",
+  "texto": "Durante su recorrida, se reunió con productores de yerba mate y encabezó un encuentro con jóvenes",
+  "url": "https://www.diagonales.com/nacion/sergio-massa-visito-la-provincia-de-misiones-en-modo-candidato_a6b11a06759d8ba7b5a4a5436",
+  "publicado": "2026-12-03T17:11:26+00:00",
+  "id": "6e97baa13b58e22c",
+  "titulo_norm": "sergio massa visitó la provincia de misiones en modo candidato",
+  "resumen": "Nota de Diagonales que relata la visita de Sergio Massa a la provincia de Misiones, presentada como una gira de tono candidatural. Durante la recorrida se reunió con productores de yerba mate y encabezó un encuentro con jóvenes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T17:27:47+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Misiones Online",
   "autor": "Misiones Online",
