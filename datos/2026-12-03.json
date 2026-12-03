@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Massa demolió a Rovira: “Un fantasma en las sombras que manejaba a todos como títeres”",
+  "texto": "El líder del Frente Renovador nacional respaldó a Hugo Passalacqua en su ruptura política con el jefe de la Renovación misionera y cuestionó con dureza el esquema de poder que le atribuyó al exgobernador. “Misiones tiene un gobernador que quiere gobernar”, afirmó.",
+  "url": "https://www.perfil.com/nea/massa-demolio-a-rovira-un-fantasma-en-las-sombras-que-manejaba-a-todos-como-titeres-aP4rQ2o8ooSz",
+  "publicado": "2026-12-03T22:30:00+00:00",
+  "id": "645a2d8871f2e681",
+  "titulo_norm": "massa demolió a rovira un fantasma en las sombras que manejaba a todos como títeres",
+  "resumen": "Sergio Massa respalda a Hugo Passalacqua en su ruptura con Rovira, jefe de la Renovación misionera, y critica con dureza al exgobernador por el esquema de poder que le atribuye. Afirma que Misiones tiene un gobernador que quiere gobernar.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:33:53+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "NewsDigitales",
+  "autor": "NewsDigitales",
+  "tipo": "nota",
+  "titulo": "Massa almorzó con Passalacqua en Misiones y habló de \"fantasmas\": a quién le apuntó",
+  "texto": "El líder del Frente Renovador respaldó la reelección del gobernador, visitó yerbateros y le dejó un mensaje a la Casa Rosada.",
+  "url": "https://www.newsdigitales.com/politica/351661-massa-almorzo-con-passalacqua-en-misiones-y-hablo-de-fantasmas-a-quien-le-apunto/",
+  "publicado": "2026-12-03T22:30:00+00:00",
+  "id": "51a537704ba1c6fa",
+  "titulo_norm": "massa almorzó con passalacqua en misiones y habló de fantasmas a quién le apuntó",
+  "resumen": "Sergio Massa almorzó con Passalacqua en Misiones, respaldó la reelección del gobernador, visitó yerbateros y habló de \"fantasmas\" en alusión a un nuevo cuestionamiento al poder del pasado. Le envió un mensaje a la Casa Rosada.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T22:33:53+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Economis",
   "autor": "Economis",
