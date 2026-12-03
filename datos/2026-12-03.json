@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió con productores yerbateros y jóvenes en Misiones",
+  "texto": "El líder del Frente Renovador escuchó los reclamos del sector por los precios y la desregulación de la actividad. La nota Sergio Massa se reunió con productores yerbateros y jóvenes en Misiones se publicó primero en Infocielo . Escrita por Redacción Infocielo Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/sergio-massa-se-reunio-con-productores-yerbateros-y-jovenes-en-misiones",
+  "publicado": "2026-12-03T17:27:18+00:00",
+  "id": "2283dd230ac140b8",
+  "titulo_norm": "sergio massa se reunió con productores yerbateros y jóvenes en misiones",
+  "resumen": "Sergio Massa, líder del Frente Renovador, se reunió con productores yerbateros y jóvenes en Misiones. Escuchó los reclamos del sector por los precios y la desregulación de la actividad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T17:33:33+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Diagonales",
   "autor": "Diagonales",
