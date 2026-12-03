@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Nueva Verdad de Rauch",
+  "autor": "La Nueva Verdad de Rauch",
+  "tipo": "nota",
+  "titulo": "Suescun eligió a Axel Kicillof por sobre Massa y a Patricia Bullrich antes que a Vidal: las definiciones políticas del intendente de Rauch",
+  "texto": "El intendente Maximiliano Suescun participó de La Grieta, el segmento de preguntas y respuestas del streaming Estamos a la Vuelta, conducido por el periodista Fernando Carnota, y dejó varias definiciones políticas que llamaron la atención, especialmente por algunas de sus elecciones entre dirigentes de distintos espacios. En un formato de ping pong, Suescun tuvo que […]",
+  "url": "https://lanuevaverdadderauch.ar/suescun-eligio-a-axel-kicillof-por-sobre-massa-y-a-patricia-bullrich-antes-que-a-vidal-las-definiciones-politicas-del-intendente-de-rauch/",
+  "publicado": "2026-12-03T17:58:30+00:00",
+  "id": "e708bec2345fec84",
+  "titulo_norm": "suescun eligió a axel kicillof por sobre massa y a patricia bullrich antes que a vidal las definiciones políticas del in",
+  "resumen": "El intendente de Rauch, Maximiliano Suescun, habló en el segmento La Grieta del streaming Estamos a la Vuelta y, en un ping pong de preguntas, eligió a Axel Kicillof por sobre Sergio Massa, y a Patricia Bullrich antes que a Vidal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T18:03:40+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
