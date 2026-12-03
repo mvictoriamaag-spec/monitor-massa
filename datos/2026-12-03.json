@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "La provincia de Buenos Aires bajó al 0,8% la positividad en los controles de alcoholemia",
+  "texto": "El ministro de Transporte Martín Marinucci destacó el resultado en un encuentro federal realizado en Mar del Plata. La nota La provincia de Buenos Aires bajó al 0,8% la positividad en los controles de alcoholemia se publicó primero en Infocielo . Escrita por Redacción Infocielo Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/la-provincia-de-buenos-aires-bajo-al-08-la-positividad-en-los-controles-de-alcoholemia",
+  "publicado": "2026-12-03T16:24:25+00:00",
+  "id": "c74fd35ff9e66d9c",
+  "titulo_norm": "la provincia de buenos aires bajó al 0 8 la positividad en los controles de alcoholemia",
+  "resumen": "La nota informa que la provincia de Buenos Aires bajó al 0,8% la positividad en los controles de alcoholemia. El ministro de Transporte Martín Marinucci destacó el resultado en un encuentro federal realizado en Mar del Plata.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-03T16:27:31+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "MisionesOpina",
   "autor": "MisionesOpina",
