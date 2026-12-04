@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Border Periodismo",
+  "autor": "Border Periodismo",
+  "tipo": "nota",
+  "titulo": "Massa le marca la cancha al PJ: unidad contra Milei, pero sin candidatos elegidos a dedo",
+  "texto": "El líder del Frente Renovador aseguró que el peronismo llegará unido a las elecciones de 2027, con o sin PASO.",
+  "url": "https://borderperiodismo.com/actualidad/massa-le-marca-la-cancha-al-pj-unidad-contra-milei-pero-sin-candidatos-elegidos-a-dedo/",
+  "publicado": "2026-12-04T18:06:55+00:00",
+  "id": "e6651dbaa5ff5ea8",
+  "titulo_norm": "massa le marca la cancha al pj unidad contra milei pero sin candidatos elegidos a dedo",
+  "resumen": "Sergio Massa, líder del Frente Renovador, afirma que el peronismo llegará unido a las elecciones de 2027, con o sin PASO, y descarta candidatos elegidos a dedo. Es una declaración propia sobre la estrategia electoral del PJ.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T18:46:07+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Identidad Correntina",
   "autor": "Identidad Correntina",
   "tipo": "nota",
