@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Stop en línea",
+  "autor": "Stop en línea",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con Passalacqua y escuchó los reclamos de los productores misioneros",
+  "texto": "El exministro de Economía visitó Misiones este jueves, donde mantuvo encuentros con productores, empresarios, jóvenes y dirigentes políticos. La situación de las economías regionales, el empleo y la defensa de los intereses provinciales fueron los principales ejes de su agenda.",
+  "url": "https://www.stopenlinea.com.ar/noticias/2026/12/04/102713-massa-se-reunio-con-passalacqua-y-escucho-los-reclamos-de-los-productores-misioneros",
+  "publicado": "2026-12-04T09:49:53+00:00",
+  "id": "7f26aaeeba1f94bb",
+  "titulo_norm": "massa se reunió con passalacqua y escuchó los reclamos de los productores misioneros",
+  "resumen": "Sergio Massa visitó Misiones y se reunió con el gobernador Passalacqua, productores, empresarios, jóvenes y dirigentes. Escuchó reclamos sobre economías regionales, empleo y defensa de intereses provinciales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T09:59:57+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarín",
   "autor": "Clarín",
