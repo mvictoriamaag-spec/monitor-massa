@@ -64,6 +64,22 @@
   "recolectado": "2026-12-04T20:46:31+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini visitó un emprendimiento familiar de Villa Adelina",
+  "texto": "SAN ISIDRO | El diputado nacional Sebastián Galmarini recorrió la panificadora junto a concejales que integran el bloque del Frente Renovador San Isidro. Se",
+  "url": "https://www.infoban.com.ar/04/12/2026/sebastian-galmarini-visito-un-emprendimiento-familiar-de-villa-adelina/",
+  "publicado": "2026-12-04T20:03:53+00:00",
+  "id": "116b6c83a02b81ef",
+  "titulo_norm": "sebastián galmarini visitó un emprendimiento familiar de villa adelina",
+  "resumen": "El diputado nacional Sebastián Galmarini visitó una panificadora familiar de Villa Adelina, San Isidro, junto a concejales del bloque del Frente Renovador local. Nota de recorrida institucional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T21:01:32+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
@@ -670,6 +686,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T13:45:27+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Grabois, Massa y Kicillof: ¿quién suma y quién resta?. El ajedrez peronista de cara al 2027",
+  "texto": "https://www.youtube.com/watch?v=a-Ae_0oQ3XU Analizan la imagen y estrategia de Juan Grabois, Sergio Massa y Axel Kicillof en el panorama político argentino. Se discute la dificultad de contener a…",
+  "url": "https://flipr.com.ar/nacionales/streaming/lnmas/grabois-massa-y-kicillof-quien-suma-y-quien-resta-el-ajedrez-peronista-de-cara-al-2027/",
+  "publicado": "2026-12-04T13:28:07+00:00",
+  "id": "a90ad340657e6269",
+  "titulo_norm": "grabois massa y kicillof quién suma y quién resta el ajedrez peronista de cara al 2027",
+  "resumen": "Video de Flipr.news que analiza la imagen y la estrategia de Juan Grabois, Sergio Massa y Axel Kicillof en el panorama político, con foco en quién suma y quién resta dentro del peronismo de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T21:01:32+00:00"
  },
  {
   "plataforma": "portal",
