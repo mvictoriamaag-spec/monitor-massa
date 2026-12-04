@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Info Blanco Sobre Negro",
+  "autor": "Info Blanco Sobre Negro",
+  "tipo": "nota",
+  "titulo": "Milei, Kicillof y Massa ya pelean en las últimas encuestas por la Presidencia en 2027",
+  "texto": "Los últimos sondeos muestran escenarios muy parejos, mientras crece la cantidad de votantes que todavía no definieron su posición.",
+  "url": "https://www.infoblancosobrenegro.com/nota/115849/milei-kicillof-y-massa-ya-pelean-en-las-ultimas-encuestas-por-la-presidencia-en-2027",
+  "publicado": "2026-12-04T00:11:38+00:00",
+  "id": "e3b9b36d714ee731",
+  "titulo_norm": "milei kicillof y massa ya pelean en las últimas encuestas por la presidencia en 2027",
+  "resumen": "Nota sobre encuestas que muestran escenarios muy parejos entre Milei, Kicillof y Massa rumbo a la Presidencia en 2027. Señala que crece la cantidad de votantes que todavía no definieron su voto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T00:13:38+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Canal Doce Misiones",
   "autor": "Canal Doce Misiones",
   "tipo": "nota",
