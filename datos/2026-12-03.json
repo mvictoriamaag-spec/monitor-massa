@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Voz de Misiones",
+  "autor": "La Voz de Misiones",
+  "tipo": "nota",
+  "titulo": "Massa en Misiones: “Con o sin PASO, va a haber unidad en el peronismo\"",
+  "texto": "El líder del Frente Renovador, Sergio Massa, cerró su visita a Misiones y garantizó la unidad del peronismo para 2027.",
+  "url": "https://lavozdemisiones.com/politica/massa-en-misiones-con-o-sin-paso-va-a-haber-unidad-en-el-peronismo",
+  "publicado": "2026-12-04T00:14:48+00:00",
+  "id": "7667d274251db79c",
+  "titulo_norm": "massa en misiones con o sin paso va a haber unidad en el peronismo",
+  "resumen": "Sergio Massa cerró su visita a Misiones y garantizó que habrá unidad en el peronismo para 2027, con o sin PASO.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T00:33:47+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Info Blanco Sobre Negro",
   "autor": "Info Blanco Sobre Negro",
   "tipo": "nota",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T00:13:38+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "MisionesOpina",
+  "autor": "MisionesOpina",
+  "tipo": "nota",
+  "titulo": "Massa: \"hay un gobernador que quiere gobernar y dejó de haber un fantasma atrás\"",
+  "texto": "Con una agenda que combinó definiciones políticas y encuentros con sectores productivos, el presidente nacional del Frente Renovador, Sergio Massa, visitó Misiones y dejó un pronunciamiento sin matices sobre el nuevo escenario institucional de la provincia. Respaldó la gestión de Hugo Passalacqua, cuestionó al esquema de poder de la etapa anterior y apuntó contra Carlos",
+  "url": "https://www.misionesopina.com.ar/massa-hay-un-gobernador-que-quiere-gobernar-y-dejo-de-haber-un-fantasma-atras/",
+  "publicado": "2026-12-04T00:00:00+00:00",
+  "id": "f156e8f86733cd6e",
+  "titulo_norm": "massa hay un gobernador que quiere gobernar y dejó de haber un fantasma atrás",
+  "resumen": "Sergio Massa, presidente del Frente Renovador, visitó Misiones, respaldó la gestión de Hugo Passalacqua y cuestionó el esquema de poder de la etapa anterior. Apuntó también contra un referente de ese esquema.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T00:33:47+00:00"
  },
  {
   "plataforma": "portal",
