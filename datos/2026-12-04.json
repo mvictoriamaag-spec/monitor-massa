@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "InfoPlatense",
+  "autor": "InfoPlatense",
+  "tipo": "nota",
+  "titulo": "El exarmador de Milei dijo que en 2023 «cerraron la elección con Massa»",
+  "texto": "Kikuchi, exarmador de Milei, dijo que en 2023 \"cerramos la elección con Massa\" y que sin el peronismo no ganaban. En 2025 contaba que los Milei le prohibieron verlo.",
+  "url": "https://www.infoplatense.com.ar/el-exarmador-de-milei-dijo-que-en-2023-cerraron-la-eleccion-con-massa/",
+  "publicado": "2026-12-04T20:27:33+00:00",
+  "id": "45d590b18b2a4b4a",
+  "titulo_norm": "el exarmador de milei dijo que en 2023 cerraron la elección con massa",
+  "resumen": "Kikuchi, exarmador de Milei, afirma que en 2023 Milei cerró la elección con Massa y que sin el peronismo no habrían ganado. Es una crítica indirecta al oficialismo que reconoce el peso de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T20:31:29+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "QZ | Noticias",
+  "autor": "QZ | Noticias",
+  "tipo": "nota",
+  "titulo": "Sergio Massa, de gira en Misiones: \"Con PASO o sin PASO el peronismo va ir unido\"",
+  "texto": "Portal de noticias de Mar del Plata con cobertura local, actualidad, política y cultura. Información confiable y actualizadas.",
+  "url": "https://www.qznoticias.com/el-pais/sergio-massa-de-gira-en-misiones-con-paso-o-sin-paso-el-peronismo-va-ir-unido",
+  "publicado": "2026-12-04T20:15:00+00:00",
+  "id": "79dc6835922e9b97",
+  "titulo_norm": "sergio massa de gira en misiones con paso o sin paso el peronismo va ir unido",
+  "resumen": "Sergio Massa, en gira por Misiones, sostiene que el peronismo irá unido con o sin PASO. Es una declaración propia del dirigente sobre la estrategia electoral del espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T20:31:29+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
   "tipo": "nota",
@@ -30,6 +62,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T20:01:24+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Sergio Massa desde Misiones: «Con PASO o sin PASO el peronismo va ir unido»",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1Uta29zTzNDb1dyODkxUHhqVXAyZWxJb01vZ3BCdGo0SkVLeTk4UnFIN1VmMldVZVdzTkRaSlVIeDAya0tobWx1cTM3Q01wTFhFZkxnc2w0RHJEb2l2VE10YmpNd09ZX0xUNlF1RU1menJLLXRJRzUwb2RZTF9TRkp0eldocXNaQ05takE0QUxtZG9ZMF81ZWJEN0VaVS0tWjN3RGE1WUJaaWY4SE16VURfT2huRzEy?oc=5",
+  "publicado": "2026-12-04T18:48:16+00:00",
+  "id": "867d0da43b25b56a",
+  "titulo_norm": "sergio massa desde misiones con paso o sin paso el peronismo va ir unido",
+  "resumen": "Sergio Massa, desde Misiones, afirma que el peronismo irá unido con PASO o sin PASO. Es una declaración propia del dirigente sobre la unidad del espacio de cara a las elecciones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T20:31:29+00:00"
  },
  {
   "plataforma": "portal",
