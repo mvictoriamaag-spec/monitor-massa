@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Enfoque Misiones",
+  "autor": "Enfoque Misiones",
+  "tipo": "nota",
+  "titulo": "Massa respaldó a Passalacqua y cuestionó a quienes pretendían manejar el poder «desde las sombras",
+  "texto": "El presidente del Frente Renovador a nivel nacional visitó Misiones, se reunió con productores de las economías regionales y mantuvo",
+  "url": "https://enfoquemisiones.com/massa-respaldo-a-passalacqua-y-cuestiono-a-quienes-pretendian-manejar-el-poder-desde-las-sombras/",
+  "publicado": "2026-12-04T10:27:29+00:00",
+  "id": "508c2ad6d01edb32",
+  "titulo_norm": "massa respaldó a passalacqua y cuestionó a quienes pretendían manejar el poder desde las sombras",
+  "resumen": "Sergio Massa, presidente del Frente Renovador a nivel nacional, visitó Misiones y respaldó a Passalacqua. Se reunió con productores de economías regionales y cuestionó a quienes pretendían manejar el poder «desde las sombras».",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T10:30:10+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Radio Cataratas",
   "autor": "Radio Cataratas",
   "tipo": "nota",
