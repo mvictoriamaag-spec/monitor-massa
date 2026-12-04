@@ -16,6 +16,22 @@
   "recolectado": "2026-12-04T20:31:29+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Cómo será el homenaje en la casa de Alfonsín en Chascomús al que irá Massa y no Kicillof",
+  "texto": "El intendente de Chascomús recibirá este 10 de diciembre las llaves de la vivienda familiar del expresidente radical para convertirla en un museo. Explicó por qué el gobernador bonaerense no asistirá al acto y destacó el respaldo transversal al proyecto. Leer más",
+  "url": "https://www.perfil.com/modo-fontevecchia/como-sera-el-homenaje-en-la-casa-de-alfonsin-en-chascomus-al-que-ira-massa-y-no-kicillof-a5dHG0r9JRcY",
+  "publicado": "2026-12-04T20:26:29+00:00",
+  "id": "f5b97a945f59d8e6",
+  "titulo_norm": "cómo será el homenaje en la casa de alfonsín en chascomús al que irá massa y no kicillof",
+  "resumen": "El intendente de Chascomús recibirá el 10 de diciembre las llaves de la casa familiar de Raúl Alfonsín para convertirla en museo. Massa asistirá al acto y Kicillof no; el intendente explicó la ausencia del gobernador y destacó el respaldo transversal al proyecto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T20:46:31+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "QZ | Noticias",
   "autor": "QZ | Noticias",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T20:31:29+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Bardeo.news",
+  "autor": "Bardeo.news",
+  "tipo": "nota",
+  "titulo": "Sergio Massa promete peronismo unido “con PASO o sin PASO”",
+  "texto": "Mientras el oficialismo avanza con la suspensión de las primarias, el excandidato presidencial promete que el Partido Justicialista mantendrá la unidad para 2027",
+  "url": "https://bardeo.news/politica/sergio-massa-promete-peronismo-unido--con-paso-o-sin-paso-_a6b13112121b373160b53c6a2",
+  "publicado": "2026-12-04T20:11:05+00:00",
+  "id": "49ab72d979e79d27",
+  "titulo_norm": "sergio massa promete peronismo unido con paso o sin paso",
+  "resumen": "Sergio Massa, excandidato presidencial, promete que el Partido Justicialista mantendrá la unidad rumbo a 2027, con PASO o sin PASO, mientras el oficialismo avanza con la suspensión de las primarias.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T20:46:31+00:00"
  },
  {
   "plataforma": "portal",
