@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Massa negó ser \"candidato a dedo\" y habló de la interna: \"Con PASO o sin PASO, el peronismo va a estar unido\"",
+  "texto": "El líder del Frente Renovador se reunió con el gobernador Passalacqua, cuyos diputados pueden definir la suspensión de las primarias que busca el Gobierno. Leer más",
+  "url": "https://www.perfil.com/politica/massa-nego-ser-candidato-a-dedo-y-hablo-de-la-interna-con-paso-o-sin-paso-el-peronismo-va-a-estar-unido-arAIW6G3zZJI",
+  "publicado": "2026-12-04T13:56:47+00:00",
+  "id": "a184f2ae739cfa46",
+  "titulo_norm": "massa negó ser candidato a dedo y habló de la interna con paso o sin paso el peronismo va a estar unido",
+  "resumen": "Massa niega ser \"candidato a dedo\" y habla de la interna peronista: afirma que el peronismo estará unido con o sin PASO. Se reunió con el gobernador Passalacqua, cuyos diputados podrían definir la suspensión de las primarias que impulsa el Gobierno.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T14:00:43+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "El imperio Manzano: la construcción de un poder sin fronteras",
+  "texto": "Después de la compra de Edenor, sumó Shell, Burger King y Supermercados Dia a su conglomerado de empresas. Sociedad histórica con Vila. Milei, Kicillof y Massa. Leer más",
+  "url": "https://www.perfil.com/politica/el-imperio-manzano-la-construccion-de-un-poder-sin-fronteras-a305q1H36egX",
+  "publicado": "2026-12-04T13:54:45+00:00",
+  "id": "45bb5f4fa1084482",
+  "titulo_norm": "el imperio manzano la construcción de un poder sin fronteras",
+  "resumen": "Perfil del conglomerado empresarial de Manzano, que sumó Edenor, Shell, Burger King y Supermercados Dia, y tiene una sociedad histórica con Vila. Nombra a Massa junto a Milei y Kicillof en el marco de su poder político y empresarial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T14:00:43+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
   "tipo": "nota",
