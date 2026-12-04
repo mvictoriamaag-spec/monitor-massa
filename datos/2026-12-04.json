@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Revista Códigos",
+  "autor": "Revista Códigos",
+  "tipo": "nota",
+  "titulo": "Massa respaldó a Passalacqua en su ruptura con Rovira y cuestionó al “fantasma” que manejaba el poder desde las sombras",
+  "texto": "El exministro de Economía de la Nación mantuvo un encuentro con el gobernador de Misiones en la Residencia, durante su visita a la provincia",
+  "url": "https://revistacodigos.com/massa-respaldo-a-passalacqua-en-su-ruptura/",
+  "publicado": "2026-12-04T03:30:41+00:00",
+  "id": "5dbd26188b85a428",
+  "titulo_norm": "massa respaldó a passalacqua en su ruptura con rovira y cuestionó al fantasma que manejaba el poder desde las sombras",
+  "resumen": "Massa, exministro de Economía, se reunió en la Residencia con el gobernador de Misiones, Passalacqua, a quien respaldó en su ruptura con Rovira. También cuestionó al \"fantasma\" que, según la nota, manejaba el poder desde las sombras.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T03:44:12+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Destape",
   "autor": "El Destape",
