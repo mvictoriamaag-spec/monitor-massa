@@ -417,6 +417,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "Elecciones 2027| Un PERONISMO sin PASO: la hipótesis de MASSA, la estrategia de Kicillof y los nombres en disputa",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTzRPOVp3NTlnbGxvbEEwZFg4cFpEdExSbC1fYzFDN2xSVXRzRlZlY1BrMDhrdDlpRGZsTXU5cTFJMkRrNnlQSG5HTnYwblNpRmlTSExiNkttSkFXTWMxa05Sa0ZHdzJ6ekRkZVd5ZGI1WDBzMWRaNXdYeXlzcm1FdkRGWWp1LVU1clNlbjFUQk9Bb3ZqeThiWHR2SXNINTFzOHgxXzd5U19IZkxHV0NJbTEyMXBibC1WcVo3aEFraWQwbVdxWnFFdEhYUFhZRGFlYjlBT05OWXd4cUN6dGpGaV9B0gH8AUFVX3lxTFBnNHhFbHd4Q3J5Y25EUE9JVVdqY29JTklHRzZ2V2pyWVRzaVZiRzNpTkpQVU5vSWg4VW5NcGFGc1pHcXE3NUY4cGc0dmVRVFR6Z0hDVXhiREFCZklvZE43VU5rWndBc0hhalB0QTJlUU5lQktEWWR1XzdVZGpmcXVaZjVYYlZ5MDd4NWVrczUxeF8tbVM2V3p6S2llWTZBVW1yUVAzM2JHbEE5U1Npd3FjbFM1NWJ1cGtkOURxMnpMaGFCZTB3ZGVyLVhqbkJtR0F6alJfcGFzbURsZklCeE5mZkJROEZJcTNFc2lzN2dST3E4STg1ekQtTU9Eeg?oc=5",
+  "publicado": "2026-12-04T16:20:55+00:00",
+  "id": "9a092e875cc157b6",
+  "titulo_norm": "elecciones 2027 un peronismo sin paso la hipótesis de massa la estrategia de kicillof y los nombres en disputa",
+  "resumen": "El Cronista analiza la hipótesis de Sergio Massa de un peronismo sin PASO de cara a las elecciones de 2027, junto con la estrategia de Axel Kicillof y los nombres que están en disputa dentro del espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T23:01:51+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diputados Bonaerenses",
   "autor": "Diputados Bonaerenses",
   "tipo": "nota",
