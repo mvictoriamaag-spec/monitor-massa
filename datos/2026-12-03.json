@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Impacto Castex",
+  "autor": "Impacto Castex",
+  "tipo": "nota",
+  "titulo": "Massa respaldó la reelección de Passalacqua y criticó a Rovira",
+  "texto": "El dirigente del Frente Renovador acompañó al gobernador en su lanzamiento rumbo a 2027 y cuestionó el poder que, según afirmó, se ejercía desde las sombras. También advirtió sobre el impacto de la desregulación en los pequeños productores yerbateros.",
+  "url": "https://impactocastex.com.ar/politica/20983/massa-respaldo-la-reeleccion-de-passalacqua-y-critico-a-rovira",
+  "publicado": "2026-12-04T02:00:00+00:00",
+  "id": "8647c777917951aa",
+  "titulo_norm": "massa respaldó la reelección de passalacqua y criticó a rovira",
+  "resumen": "Massa acompañó al gobernador Passalacqua en su lanzamiento rumbo a 2027 y respaldó su reelección. También criticó a Rovira por un poder que, según dijo, se ejercía desde las sombras, y advirtió sobre el impacto de la desregulación en los pequeños productores yerbateros.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T02:13:50+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Noticias de acá",
   "autor": "Noticias de acá",
   "tipo": "nota",
