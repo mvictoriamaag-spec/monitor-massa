@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "LV16.com.ar",
+  "autor": "LV16.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa aseguró en Misiones que el peronismo irá unido “con PASO o sin PASO” para 2027",
+  "texto": "Durante una visita a Misiones, el l&iacute;der del Frente Renovador, Sergio Massa, sostuvo que el peronismo competir&aacute; unido y convocar&aacute; a un frente amplio de cara a las elecciones de 2027, pese a las discusiones sobre el r&eacute;gimen electoral.",
+  "url": "https://www.lv16.com.ar/sg/nota-222209/massa-aseguro-en-misiones-que-el-peronismo-ira-unido-con-paso-o-sin-paso-para-2027",
+  "publicado": "2026-12-04T16:58:00+00:00",
+  "id": "60d6f365bfed753c",
+  "titulo_norm": "massa aseguró en misiones que el peronismo irá unido con paso o sin paso para 2027",
+  "resumen": "Sergio Massa, líder del Frente Renovador, afirmó durante una visita a Misiones que el peronismo competirá unido y convocará a un frente amplio para 2027, con o sin PASO. La nota es una declaración propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T17:31:02+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
