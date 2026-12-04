@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Diario Neuquino",
+  "autor": "Diario Neuquino",
+  "tipo": "nota",
+  "titulo": "Milei busca retener a Bullrich para la fórmula de 2027 mientras el peronismo sigue dividido entre Cristina, Kicillof y Massa",
+  "texto": "El Presidente habría transmitido a su círculo íntimo que quiere a la senadora como compañera de fórmula para buscar la reelección, pese a las diferencias de las últimas semanas. En el PJ, Cristina Kirchner espera un acercamiento del gobernador bonaerense, mientras Sergio Massa intensifica sus recorridas por el interior y su entorno mantiene abierta la […]",
+  "url": "https://diarioneuquino.com.ar/milei-busca-retener-a-bullrich-para-la-formula-de-2027-mientras-el-peronismo-sigue-dividido-entre-cristina-kicillof-y-massa/",
+  "publicado": "2026-12-04T11:06:18+00:00",
+  "id": "2af4fb605c6d2fd1",
+  "titulo_norm": "milei busca retener a bullrich para la fórmula de 2027 mientras el peronismo sigue dividido entre cristina kicillof y ma",
+  "resumen": "Nota sobre la interna peronista: Milei querría a Patricia Bullrich como compañera de fórmula en 2027, mientras Cristina Kirchner espera un acercamiento de Kicillof y Sergio Massa intensifica sus recorridas por el interior.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T11:09:45+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Agencia Hoy",
+  "autor": "Agencia Hoy",
+  "tipo": "nota",
+  "titulo": "Massa visitó Misiones se reunió con Passalacqua y productores yerbateros",
+  "texto": "El líder del Frente Renovador mantuvo una reunión con el mandatario provincial, cuestionó la desregulación del sector ye...",
+  "url": "https://www.agenciahoy.com/noticia/massa-visito-misiones-se-reunio-con-passalacqua-y-productores",
+  "publicado": "2026-12-04T11:03:48+00:00",
+  "id": "ae2de32c7ea25d2c",
+  "titulo_norm": "massa visitó misiones se reunió con passalacqua y productores yerbateros",
+  "resumen": "El líder del Frente Renovador, Sergio Massa, se reunió con el gobernador de Misiones, Passalacqua, y con productores yerbateros. Cuestionó la desregulación del sector yerbatero.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T11:09:45+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Agencia Hoy",
   "autor": "Agencia Hoy",
   "tipo": "nota",
