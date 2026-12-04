@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Enfoque Misiones",
+  "autor": "Enfoque Misiones",
+  "tipo": "nota",
+  "titulo": "Sergio Massa respaldó a Passalacqua y cuestionó a quienes pretendían manejar el poder «desde las sombras",
+  "texto": "El presidente del Frente Renovador a nivel nacional visitó Misiones, se reunió con productores de las economías regionales y mantuvo",
+  "url": "https://enfoquemisiones.com/sergio-massa-respaldo-a-passalacqua-y-cuestiono-a-quienes-pretendian-manejar-el-poder-desde-las-sombras/",
+  "publicado": "2026-12-04T12:05:29+00:00",
+  "id": "21598b6f02411300",
+  "titulo_norm": "sergio massa respaldó a passalacqua y cuestionó a quienes pretendían manejar el poder desde las sombras",
+  "resumen": "Sergio Massa, presidente del Frente Renovador a nivel nacional, visitó Misiones y respaldó a Passalacqua. Cuestionó a quienes pretendían manejar el poder «desde las sombras» y se reunió con productores de economías regionales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T12:15:18+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Impacto Castex",
+  "autor": "Impacto Castex",
+  "tipo": "nota",
+  "titulo": "Kicillof y Massa aceleran sus movimientos rumbo a 2027",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0FSWGEyYmZuZGRUTnBDRkJQcnF5NE1ENGtTQjZCdWpyNTdwdWFJd1JyWnk4LUFxdjJFc013bUxPNWM3MXVvR2lzOWJ4MmVuNDgxYUw2Q3A3bWl6ajEwNFBNYk5TSlMzUTNxS3NiSUQ4Ump0emo4QjlKRkYxX3FRbHBwRFFtdWZMSkhkNFFINmhOMFNJeWRoVVhYWk8xNWM?oc=5",
+  "publicado": "2026-12-04T12:00:16+00:00",
+  "id": "b6822bf8d068b155",
+  "titulo_norm": "kicillof y massa aceleran sus movimientos rumbo a 2027",
+  "resumen": "Nota que anticipa que Kicillof y Sergio Massa intensifican sus movimientos políticos de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T12:15:18+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diario Neuquino",
   "autor": "Diario Neuquino",
   "tipo": "nota",
