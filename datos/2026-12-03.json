@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "Massa recorrió Misiones",
+  "texto": "El líder del Frente Renovador escuchó a productores yerbateros y se reunió con jóvenes de la provincia. También estuvo con el gobernador Passalacqua.",
+  "url": "https://www.lapoliticaonline.com/politica/massa-recorrio-misiones/",
+  "publicado": "2026-12-04T01:25:56+00:00",
+  "id": "67d322a4f3a28864",
+  "titulo_norm": "massa recorrió misiones",
+  "resumen": "Sergio Massa, líder del Frente Renovador, recorrió Misiones: escuchó a productores yerbateros, se reunió con jóvenes de la provincia y estuvo con el gobernador Passalacqua.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T01:33:12+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Voz de Misiones",
   "autor": "La Voz de Misiones",
