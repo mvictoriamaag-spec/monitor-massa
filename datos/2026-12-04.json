@@ -288,6 +288,22 @@
   "recolectado": "2026-12-04T19:01:17+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Primera Página",
+  "autor": "Primera Página",
+  "tipo": "nota",
+  "titulo": "Kikuchi reveló un acuerdo con Massa para el triunfo electoral de Milei en 2023",
+  "texto": "Lo dijo el exarmador libertario Carlos Kikuchi, quien reconoció acuerdos de fiscalización, logística y protección de boletas con gobernadores e intendentes peronistas, y la atribución de un entendimiento directo con Massa que todavía no pudo corroborarse.",
+  "url": "https://primerapagina.info/kikuchi-revelo-un-acuerdo-con-massa-para-el-triunfo-electoral-de-milei-en-2023_a6b12ded221b373160b4f4667",
+  "publicado": "2026-12-04T18:41:03+00:00",
+  "id": "2fe9190bc946b89e",
+  "titulo_norm": "kikuchi reveló un acuerdo con massa para el triunfo electoral de milei en 2023",
+  "resumen": "El exarmador libertario Carlos Kikuchi afirma que el triunfo de Milei en 2023 se apoyó en acuerdos de fiscalización, logística y protección de boletas con gobernadores e intendentes peronistas. Le atribuye a Massa un entendimiento directo que todavía no pudo corroborarse.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T23:46:47+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
