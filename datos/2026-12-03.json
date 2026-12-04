@@ -417,6 +417,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Noticias Tornquist",
+  "autor": "Noticias Tornquist",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores yerbateros y cuestionó la desregulación",
+  "texto": "Advirtieron sobre las dificultades económicas que atraviesa el sector.",
+  "url": "https://www.noticiastornquist.com.ar/2026/12/03/massa-se-reunio-con-productores-yerbateros-y-cuestiono-la-desregulacion-1/",
+  "publicado": "2026-12-03T22:09:16+00:00",
+  "id": "df2acb6ad6fee17f",
+  "titulo_norm": "massa se reunió con productores yerbateros y cuestionó la desregulación",
+  "resumen": "Sergio Massa se reunió con productores yerbateros y cuestionó la desregulación del sector. Los productores advirtieron sobre las dificultades económicas que atraviesa la actividad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T19:43:15+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Primera Edición",
   "autor": "Primera Edición",
   "tipo": "nota",

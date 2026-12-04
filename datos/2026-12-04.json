@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Luca Bertolotto en Urbana BA: \"Con Massa hablamos de que la Argentina tiene que hacer una inserción inteligente con China\"",
+  "texto": "El concejal de Avellaneda por el Frente Renovador (FR), Luca Bertolotto, dialogó con Conurbano en Urbana BA para dialogar acerca de su encuentro con Sergio Massa, la actualidad del distrito y la relación argentino- china. En ese sentido, dijo: «Con Massa hablamos de que la Argentina tiene que hacer una inserción inteligente con China». Además, habló … Continuar leyendo \"Luca Bertolotto en Urbana BA: «Con Massa hablamos de que la Argentina tiene que hacer una inserción inteligente con China»\"",
+  "url": "https://www.lanoticiaweb.com.ar/luca-bertolotto-en-urbana-ba-con-massa-hablamos-de-que-la-argentina-tiene-que-hacer-una-insercion-inteligente-con-china/",
+  "publicado": "2026-12-04T19:40:04+00:00",
+  "id": "c83f0d69bb5db8d3",
+  "titulo_norm": "luca bertolotto en urbana ba con massa hablamos de que la argentina tiene que hacer una inserción inteligente con china",
+  "resumen": "El concejal de Avellaneda Luca Bertolotto (Frente Renovador) relata en Urbana BA su encuentro con Sergio Massa y habla de una inserción inteligente de Argentina con China. Es una declaración propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T19:43:15+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Zona Norte Diario Online",
   "autor": "Zona Norte Diario Online",
   "tipo": "nota",
