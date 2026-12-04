@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Kicillof se mueve despacio",
+  "texto": "Puertas adentro vislumbran que sin PASO es necesaria más que nunca abrir una mesa de acuerdos electorales, pero hasta el momento el trío Cristina-Massa-Máximo rechaza la candidatura del gobernador. Leer más",
+  "url": "https://www.perfil.com/politica/kicillof-se-mueve-despacio-aBl580h7tWNv",
+  "publicado": "2026-12-04T15:00:00+00:00",
+  "id": "05aef3eeb0e74201",
+  "titulo_norm": "kicillof se mueve despacio",
+  "resumen": "Nota sobre la búsqueda de acuerdos electorales ante la posibilidad de no haber PASO. Señala que el trío Cristina Kirchner, Sergio Massa y Máximo Kirchner rechaza la candidatura de Axel Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T15:15:51+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Cronos noticias",
+  "autor": "Cronos noticias",
+  "tipo": "nota",
+  "titulo": "En modo “arquitecto de la unidad”: Massa adelantó que “con o sin PASO”, el peronismo irá unido al 2027",
+  "texto": "El líder del Frente Renovador se refirió al armado opositor de cara a 2027, cuestionó los cambios en las reglas electorales y planteó la necesidad",
+  "url": "https://infocronos.com.ar/nota/59209/en-modo-arquitecto-de-la-unidad-massa-adelanto-que-con-o-sin-paso-el-peronismo-ira-unido-al-2027/",
+  "publicado": "2026-12-04T14:36:06+00:00",
+  "id": "0a601eee57b24d42",
+  "titulo_norm": "en modo arquitecto de la unidad massa adelantó que con o sin paso el peronismo irá unido al 2027",
+  "resumen": "Sergio Massa, líder del Frente Renovador, afirma que el peronismo irá unido en 2027 «con o sin PASO». Cuestiona los cambios en las reglas electorales y plantea la necesidad de un armado de unidad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T15:15:51+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Tecla",
   "autor": "La Tecla",
