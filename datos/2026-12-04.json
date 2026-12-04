@@ -80,6 +80,22 @@
   "recolectado": "2026-12-04T15:31:01+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Urgente24",
+  "autor": "Urgente24",
+  "tipo": "nota",
+  "titulo": "En Misiones, Sergio Massa convocó a un frente con peronistas, radicales sin peluca y otros",
+  "texto": "Sergio Massa coincidió con el gobernador Hugo Passalacqua: ganará la unidad. En Misiones también convocó a un frente multisectorial y pluripartidario.",
+  "url": "https://urgente24.com/actualidad/en-misiones-sergio-massa-convoco-un-frente-peronistas-radicales-peluca-y-otros-n638077/amp",
+  "publicado": "2026-12-04T15:03:03+00:00",
+  "id": "3c5a5c649932d518",
+  "titulo_norm": "en misiones sergio massa convocó a un frente con peronistas radicales sin peluca y otros",
+  "resumen": "Sergio Massa coincidió con el gobernador de Misiones, Hugo Passalacqua, en que la unidad será clave para ganar. Durante su visita a la provincia también convocó a un frente multisectorial y pluripartidario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T17:16:07+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
@@ -320,6 +336,22 @@
   "recolectado": "2026-12-04T13:50:36+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Medios AZ",
+  "autor": "Medios AZ",
+  "tipo": "nota",
+  "titulo": "Massa aseguró que el peronismo competirá unido en 2027: \"El único dedo que vale es el de los votantes\"",
+  "texto": "Durante una visita a Misiones, el líder del Frente Renovador rechazó las candidaturas a dedo y pidió construir un frente amplio con legitimidad.",
+  "url": "https://www.mediosaz.com/articles/con-paso-o-sin-paso-sergio-massa-aseguro-que-el-pj-llegara-unido-y-rechazo-las-candidaturas-a-dedo",
+  "publicado": "2026-12-04T13:46:16+00:00",
+  "id": "66e5dd7093311fb1",
+  "titulo_norm": "massa aseguró que el peronismo competirá unido en 2027 el único dedo que vale es el de los votantes",
+  "resumen": "Durante una visita a Misiones, Massa aseguró que el peronismo competirá unido en 2027 y rechazó las candidaturas a dedo. Pidió construir un frente amplio con legitimidad, basado en la decisión de los votantes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T17:16:07+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Argentino Diario",
   "autor": "El Argentino Diario",
@@ -382,6 +414,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T13:30:25+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "La INDEMNIZACIÓN que NETFLIX debe PAGAR, el VIAJE de SERGIO MASSA y ENTREVISTA a AGUZ TANA | 4/12",
+  "texto": "https://www.youtube.com/watch?v=eCqmGkQfP_g 🌅 Infobae al Amanecer Con Nacho Girón, Luciana Rubinska y Belén Escobar De lunes a viernes, a partir de las 7 AM te acompañaremos durante todo el día.",
+  "url": "https://flipr.com.ar/nacionales/streaming/infobae/la-indemnizacion-que-netflix-debe-pagar-el-viaje-de-sergio-massa-y-entrevista-a-aguz-tana-4-12/",
+  "publicado": "2026-12-04T13:06:43+00:00",
+  "id": "097c74b607689261",
+  "titulo_norm": "la indemnización que netflix debe pagar el viaje de sergio massa y entrevista a aguz tana 4 12",
+  "resumen": "Segmento de video de Flipr.news que menciona el viaje de Sergio Massa, junto a una indemnización que Netflix debe pagar y una entrevista a Aguz Tana.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T17:16:07+00:00"
  },
  {
   "plataforma": "interior",
