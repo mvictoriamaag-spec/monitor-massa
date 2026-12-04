@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Radio Cataratas",
+  "autor": "Radio Cataratas",
+  "tipo": "nota",
+  "titulo": "Massa en Misiones: se reunió con Passalacqua y defendió el reclamo yerbatero",
+  "texto": "",
+  "url": "https://radiocataratas.com/2026/12/04/massa-se-reunio-con-passalacqua-y-visito-una-chacra-con-colonos-y-dirigentes-del-pays-en-guarani/",
+  "publicado": "2026-12-04T10:02:37+00:00",
+  "id": "d8495d37e3f17e8d",
+  "titulo_norm": "massa en misiones se reunió con passalacqua y defendió el reclamo yerbatero",
+  "resumen": "Sergio Massa visitó Misiones, donde se reunió con el gobernador Passalacqua. En la visita defendió el reclamo del sector yerbatero provincial. La nota es una cobertura de su agenda territorial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T10:15:04+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Stop en línea",
   "autor": "Stop en línea",
   "tipo": "nota",
