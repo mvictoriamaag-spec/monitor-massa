@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Minuto Uno",
+  "autor": "Minuto Uno",
+  "tipo": "nota",
+  "titulo": "Sergio Massa en Misiones: \"Con PASO o sin PASO, el peronismo va a estar unido\"",
+  "texto": "El exministro de Economía criticó la intención del oficialismo de cambiar las reglas electorales con el objetivo dividir a la oposición.",
+  "url": "https://www.minutouno.com/politica/sergio-massa-misiones-con-paso-o-paso-el-peronismo-va-estar-unido-n6352829",
+  "publicado": "2026-12-04T22:04:00+00:00",
+  "id": "68b27bb236340a9b",
+  "titulo_norm": "sergio massa en misiones con paso o sin paso el peronismo va a estar unido",
+  "resumen": "Sergio Massa, en Misiones, afirma que el peronismo irá unido con o sin PASO. Critica la intención del oficialismo de cambiar las reglas electorales para dividir a la oposición.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T22:16:45+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T21:46:34+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Aire de Santa Fe",
+  "autor": "Aire de Santa Fe",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano ratificó la unidad del peronismo hacia 2027 y lanzó: \"Voy a ser candidato a gobernador\"",
+  "texto": "El diputado nacional del Frente Renovador dialogó con AIRE sobre el armado electoral de 2027, la unidad del justicialismo y sus críticas a Maximiliano Pullaro y Javier Milei.",
+  "url": "https://www.airedesantafe.com.ar/politica/diego-giuliano-ratifico-la-unidad-del-peronismo-2027-y-lanzo-voy-ser-candidato-gobernador-n679114",
+  "publicado": "2026-12-04T21:27:00+00:00",
+  "id": "55f4bb6cced8e2a9",
+  "titulo_norm": "diego giuliano ratificó la unidad del peronismo hacia 2027 y lanzó voy a ser candidato a gobernador",
+  "resumen": "El diputado del Frente Renovador Diego Giuliano respalda la unidad del peronismo rumbo a 2027 y anuncia que será candidato a gobernador de Santa Fe. Además critica a Maximiliano Pullaro y Javier Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T22:16:45+00:00"
  },
  {
   "plataforma": "interior",
@@ -398,6 +430,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T15:45:49+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Mundo Azulgrana",
+  "autor": "Mundo Azulgrana",
+  "tipo": "nota",
+  "titulo": "Premios Lorenzo Massa 2026: todos los ganadores",
+  "texto": "San Lorenzo entregó los Premios Lorenzo Massa 2026. Mateo Santis ganó el Oro y el club reconoció a sus deportistas más destacados.",
+  "url": "https://mundoazulgrana.com.ar/premios-lorenzo-massa-2026-todos-los-ganadores-de-san-lorenzo/",
+  "publicado": "2026-12-04T15:27:51+00:00",
+  "id": "867eb28f08b72054",
+  "titulo_norm": "premios lorenzo massa 2026 todos los ganadores",
+  "resumen": "San Lorenzo entregó los Premios Lorenzo Massa 2026, donde Mateo Santis ganó el Oro y el club reconoció a sus deportistas destacados. El apellido Massa aquí refiere al premio deportivo, no al dirigente.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T22:16:45+00:00"
  },
  {
   "plataforma": "nacional",
@@ -1054,6 +1102,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T09:15:01+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Tucuman24",
+  "autor": "Tucuman24",
+  "tipo": "nota",
+  "titulo": "Massa visitó Misiones con traje de presidenciable: reunión con yerbateros y jóvenes",
+  "texto": "Sergio Massa llevó este jueves a Misiones su construcción presidencial para 2027, con una agenda que combinó encuentros con productores",
+  "url": "https://tucuman24.com/nota/228920/massa-visito-misiones-con-traje-de-presidenciable-reunion-con-yerbateros-y-jovenes.html",
+  "publicado": "2026-12-04T05:23:15+00:00",
+  "id": "5f87ad31604015fe",
+  "titulo_norm": "massa visitó misiones con traje de presidenciable reunión con yerbateros y jóvenes",
+  "resumen": "Sergio Massa visitó Misiones con una agenda de encuentros con productores yerbateros y jóvenes, en el marco de su construcción presidencial para 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T22:16:45+00:00"
  },
  {
   "plataforma": "portal",

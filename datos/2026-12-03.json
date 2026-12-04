@@ -353,6 +353,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Banda Diario",
+  "autor": "La Banda Diario",
+  "tipo": "nota",
+  "titulo": "Massa cuestionó la desregulación del sector yerbatero",
+  "texto": "El líder del Frente Renovador, Sergio Massa, visitó la ciudad de Posadas, Misiones, donde compartió una ronda de mates con productores yerbateros que le transmitieron la complicada situación que atraviesa el sector. Durante el encuentro, los productores señalaron que el precio de la hoja verde no alcanza para cubrir los costos de producción, advirtieron por […]",
+  "url": "https://labandadiario.com/massa-cuestiono-la-desregulacion-del-sector-yerbatero/",
+  "publicado": "2026-12-03T22:25:44+00:00",
+  "id": "93d6c27e885121ee",
+  "titulo_norm": "massa cuestionó la desregulación del sector yerbatero",
+  "resumen": "Sergio Massa visitó Posadas, Misiones, y compartió mates con productores yerbateros. Cuestionó la desregulación del sector, ante el precio de la hoja verde que no cubre los costos de producción.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T22:16:45+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Economis",
   "autor": "Economis",
   "tipo": "nota",
