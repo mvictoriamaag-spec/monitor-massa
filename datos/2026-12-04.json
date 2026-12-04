@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "INFOBER",
+  "autor": "INFOBER",
+  "tipo": "nota",
+  "titulo": "Massa en Guaraní compartió mates con productores y subrayó «la importancia de pensar la Argentina de manera federal",
+  "texto": "El líder del Frente Renovador, Sergio Massa estuvo en Posadas y compartió una ronda de mates con productores yerbateros, que le describieron el momento crítico que atraviesa el sector.Los pro…",
+  "url": "https://infoberdigital.com/2026/12/04/massa-en-guarani-compartio-mates-con-productores-y-subrayo-la-importancia-de-pensar-la-argentina-de-manera-federal/",
+  "publicado": "2026-12-04T15:38:55+00:00",
+  "id": "c8b75c33d78028e7",
+  "titulo_norm": "massa en guaraní compartió mates con productores y subrayó la importancia de pensar la argentina de manera federal",
+  "resumen": "Sergio Massa, líder del Frente Renovador, visitó Posadas y compartió mates con productores yerbateros, que le describieron el momento crítico del sector. Massa subrayó la importancia de pensar la Argentina de manera federal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T15:45:49+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Ambito",
   "autor": "Ambito",
