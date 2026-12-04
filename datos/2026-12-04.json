@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Tiempo de San Juan",
+  "autor": "Tiempo de San Juan",
+  "tipo": "nota",
+  "titulo": "“Con PASO o sin PASO”: Massa aseguró que el PJ llegará unido y rechazó las candidaturas “a dedo”",
+  "texto": "El líder del Frente Renovador visitó Misiones, se reunió con el gobernador Hugo Passalacqua y planteó la necesidad de construir una coalición opositora más amplia para enfrentar a Javier Milei en 2027",
+  "url": "https://www.tiempodesanjuan.com/politica/con-paso-o-sin-paso-massa-aseguro-que-el-pj-llegara-unido-y-rechazo-las-candidaturas-a-dedo_1796393392",
+  "publicado": "2026-12-04T14:12:49+00:00",
+  "id": "f593ccf7f9766dad",
+  "titulo_norm": "con paso o sin paso massa aseguró que el pj llegará unido y rechazó las candidaturas a dedo",
+  "resumen": "Sergio Massa, líder del Frente Renovador, visitó Misiones y se reunió con el gobernador Hugo Passalacqua. Planteó construir una coalición opositora más amplia para enfrentar a Javier Milei en 2027 y aseguró que el PJ llegará unido, rechazando las candidaturas \"a dedo\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T14:30:42+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "San Lorenzo Website",
   "autor": "San Lorenzo Website",
