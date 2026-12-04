@@ -752,6 +752,22 @@
   "recolectado": "2026-12-03T19:27:55+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Ambito",
+  "autor": "Ambito",
+  "tipo": "nota",
+  "titulo": "Sergio Massa viajó a Misiones: reunión con Hugo Passalacqua y encuentro con yerbateros",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRll3QnZWUXBFX3llRmJIc3BZSG1OWk4tZmFrMVFwVHlKeWM3M0tZM2dmYUVpa2dfRU4tZDhRUzJRWW84UWZZTU1RLWdMaTNoWVAxQWREWnFneEVFN3F3bVI2R21mWi15c2Q4MUVZOUNxTXpWRUk1OFQ5OEFhTFpjWFBkX0FKMWN0VmZ1T2RHSllLdG85Tm52N2FmVEZFSTBZV3RwYmFGVnVKLXUwalJKSTBB0gG3AUFVX3lxTE0wTV8wRVZiSTM1aGxDVUctX2pkTFdESmFCUFp5VlVPY2pQbTRfTU1iNGxmdmMyejBSS0U2QVFzM2YzbmhWUWdsWHZSeFZZWWNzTnFUVVVfVkprMXVtT0hkdTJDLVJoRlJRdlN2bEp4dmFTM0ZoMjhWdjRweW1hMHJlWkZ1TjJoMXYzbWc2ZmIzTmxaWVhPUmVQZG5UUnRiOVhxMnV2dHpfN1djYlRUZDVWRGV4MXRWcw?oc=5",
+  "publicado": "2026-12-03T19:03:00+00:00",
+  "id": "d637c07998881db0",
+  "titulo_norm": "sergio massa viajó a misiones reunión con hugo passalacqua y encuentro con yerbateros",
+  "resumen": "Ámbito informa que Sergio Massa viajó a Misiones para reunirse con el gobernador Hugo Passalacqua y con productores yerbateros. Se trata de una noticia sobre su agenda territorial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T11:45:21+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Destape",
   "autor": "El Destape",
@@ -894,6 +910,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T18:57:53+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Con traje de candidato, Massa desembarcó en Misiones para reunirse con yerbateros",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43a2twNThhcURQSUo5NWhPLU5Cd2g4Y21WUndvLUtaQmItTVcxZkNyZmNZX2p0VklNRDVTdExSa1dGZXFnZ0JYWWhXWE92aGg2UnRfMXJKeEV3YTJud1FsUUdHVU5KX2hHenZobTNNVXNhdkpzeTZv?oc=5",
+  "publicado": "2026-12-03T18:30:00+00:00",
+  "id": "7b6b506b62f6e887",
+  "titulo_norm": "con traje de candidato massa desembarcó en misiones para reunirse con yerbateros",
+  "resumen": "Nota de Diputados Bonaerenses que informa que Sergio Massa llegó a Misiones con traje de candidato para reunirse con yerbateros. Aparece como noticia de su agenda de campaña en la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T11:45:21+00:00"
  },
  {
   "plataforma": "interior",
