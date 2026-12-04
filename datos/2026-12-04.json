@@ -417,6 +417,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Noticia 1",
+  "autor": "La Noticia 1",
+  "tipo": "nota",
+  "titulo": "Massa habló sobre el armado opositor para 2027 y anticipó una coalición amplia contra Milei",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVdDMnZCa0YtNm5sMDQyM1E3RF8tbUtCeEpCTUdEUDNrYWVaS0xpVzFyTlRaOExlTkpEZWlEYmFHdExJZWVvSUx3TzFicXRObl9EWXBmQ29mSVExaWxiNUNPSDRYSXhyWVhURkxiZmpoOUhQWGJPRk5ScUktS0RycG1iMGE5RWNjN3BrcFFweS02OEQxamRHRURDMHl2aVlxMV9NSTk0aWhnQ0x3aVplWE9weDB4N0hVYlFlbVFUVjFVZFJO?oc=5",
+  "publicado": "2026-12-04T16:13:55+00:00",
+  "id": "6ce9caaea43d6b7d",
+  "titulo_norm": "massa habló sobre el armado opositor para 2027 y anticipó una coalición amplia contra milei",
+  "resumen": "Sergio Massa habla sobre la organización de la oposición de cara a 2027 y anticipa una coalición amplia para enfrentar a Javier Milei. Es una declaración propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T22:31:41+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "INFOBER",
   "autor": "INFOBER",
   "tipo": "nota",
