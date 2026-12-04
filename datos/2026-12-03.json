@@ -49,6 +49,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "De la Tribuna TV",
+  "autor": "De la Tribuna TV",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con Passalacqua y defendió el reclamo yerbatero",
+  "texto": "Además del encuentro con el gobernador, el exministro de Economía mantuvo una agenda de encuentros con productores, jóvenes y representantes de distintos sectores de la provincia.",
+  "url": "https://delatribunatv.com/politica/politica-en-misiones/massa-se-reunio-con-passalacqua-y-defendio-el-reclamo-yerbatero/",
+  "publicado": "2026-12-04T00:53:09+00:00",
+  "id": "771a8d9f5e503c99",
+  "titulo_norm": "massa se reunió con passalacqua y defendió el reclamo yerbatero",
+  "resumen": "Sergio Massa se reunió con el gobernador Passalacqua y defendió el reclamo del sector yerbatero. Además, mantuvo encuentros con productores, jóvenes y representantes de distintos sectores de la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T06:59:31+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Voz de Misiones",
   "autor": "La Voz de Misiones",
   "tipo": "nota",
