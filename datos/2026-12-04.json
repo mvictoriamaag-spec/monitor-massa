@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Telefe Rosario",
+  "autor": "Telefe Rosario",
+  "tipo": "nota",
+  "titulo": "Massa apuntó contra el cambio de reglas electorales y llamó a organizar una coalición para enfrentar a Milei",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNczItaFNTVzNtQ3ZmVU5POUxBb0JjaXZyWkhTTGVORVZSc0xySHdtdldDQ1pSdFdsd1dNdENRZ2hJU01kSWdENU5rS1dFM1kwY3paSnN2eEdmaHdHQkxPZ09fTmlaTEdFX0I2anBrS1JnUm55Z3RtNEpIQ1F6Ym91Yk5QN05jX3FHZl9FdElTUUtEZGFIT3ItVTVuTzRfUHpSRzNSYXZjTXZUbHhERlZQby0wbmV1UlM2NDFZeENhbnJCQkFWcW5rVUhidDNmdnJOVHdGVzN5TlJNWnZaY0ZOblYwRTdsRG5JM2k0WjZxa0dubFJDX3d6SWN2SDM?oc=5",
+  "publicado": "2026-12-04T19:37:23+00:00",
+  "id": "3fdb2cf2f3b142a0",
+  "titulo_norm": "massa apuntó contra el cambio de reglas electorales y llamó a organizar una coalición para enfrentar a milei",
+  "resumen": "Massa criticó el cambio de las reglas electorales y llamó a organizar una coalición para enfrentar a Javier Milei. La nota expone su posición opositora frente al Gobierno nacional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T20:01:24+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Zona Norte Diario Online",
   "autor": "Zona Norte Diario Online",
   "tipo": "nota",
@@ -160,6 +176,22 @@
   "recolectado": "2026-12-04T16:31:06+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "Un peronismo sin PASO: la hipótesis de Massa, la estrategia de Kicillof para 2027 y los nombres en disputa",
+  "texto": "Mientras el líder del Frente Renovador amplía sus contactos políticos y empresariales, el gobernador bonaerense busca evitar una definición anticipada de las candidaturas. La preocupación de los intendentes y qué hará el peronismo sin primarias en el horizonte",
+  "url": "https://www.cronista.com/economia-politica/un-peronismo-sin-paso-la-hipotesis-de-massa-la-estrategia-de-kicillof-para-2027-y-los-nombres-en-disputa/?outputType=amp-type",
+  "publicado": "2026-12-04T16:20:55+00:00",
+  "id": "d907debe870c35f7",
+  "titulo_norm": "un peronismo sin paso la hipótesis de massa la estrategia de kicillof para 2027 y los nombres en disputa",
+  "resumen": "Análisis sobre un peronismo sin PASO: describe la hipótesis de Massa, que amplía contactos políticos y empresariales, y la estrategia de Axel Kicillof para evitar definir candidaturas anticipadas. Señala la preocupación de los intendentes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T20:01:24+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diputados Bonaerenses",
   "autor": "Diputados Bonaerenses",
@@ -254,6 +286,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T15:15:51+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diagonales",
+  "autor": "Diagonales",
+  "tipo": "nota",
+  "titulo": "Massa prometió la unión del peronismo “con o sin PASO”",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnVLeEFnS2luNXNaLXBkbmpfYXhTanNNNnJLTjFyLW9Tb3JCVVFjRWlMaTNmcTB1aDhRMF83TkxpY0V5a2VoSDFQNzZDU3B5Yy1PaGV0azBaTURFYlpld2piV1ZHdVgtU0V1N0thN3l0aE1IckdESzhvNUxxYldLbHJNTUw5WXNlbWNFZHo3NjNfd2w3UDJUNHJlMjhkOUpUMDNOejA5UWtOSllaTS1LamJEWWbSAcMBQVVfeXFMT21xMG1sMy1CQm9HaTNuTm10R3RzMXlVZnZCdEpDWlNyOFRVR2IwMWZNMXliMjFOeGUzYlNLRjIyUzNJQWc5a0J2SmZRY00yeHVWT1hNTmFWRlpPUDhjNXRGbjdlN3Bjb2dlQlpMUzBTdWdMbnYwQlFYWTlTLXFqdVQ1VXZJNS1QOENpdmZ6bUdoRzlvdGpJNlNta1ZuZWUtZ20ySXJabE42UE5HejRtdHMwcVA0U1N3VU5QSEh1ci0tUExN?oc=5",
+  "publicado": "2026-12-04T14:45:38+00:00",
+  "id": "8258a76f2baf3875",
+  "titulo_norm": "massa prometió la unión del peronismo con o sin paso",
+  "resumen": "Sergio Massa prometió impulsar la unidad del peronismo con o sin elecciones primarias (PASO). La nota recoge su postura sobre la construcción política de cara a la competencia interna del espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T20:01:24+00:00"
  },
  {
   "plataforma": "portal",
