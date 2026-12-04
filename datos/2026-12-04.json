@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Sin Mordaza",
+  "autor": "Sin Mordaza",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano: \"Voy a ser gobernador de Santa Fe\"",
+  "texto": "El diputado nacional Diego Giuliano manifestó su intención de competir por la gobernación de Santa Fe en 2027. “Voy a ser gobernador. Voy a postularme para eso”, afirmó al ser consultado sobre sus planes políticos para el próximo año electoral. El dirigente, referente del Frente Renovador en Santa Fe e integrante de Unión por la […]",
+  "url": "https://sinmordaza.com/noticia/527686-diego-giuliano-voy-a-ser-gobernador-de-santa-fe.html",
+  "publicado": "2026-12-04T12:00:40+00:00",
+  "id": "60d633bed010f55c",
+  "titulo_norm": "diego giuliano voy a ser gobernador de santa fe",
+  "resumen": "El diputado nacional Diego Giuliano, referente del Frente Renovador en Santa Fe, anunció que buscará la gobernación de esa provincia en 2027. Afirmó: \"Voy a ser gobernador. Voy a postularme para eso\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T12:30:17+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
   "tipo": "nota",
