@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Norte Misionero",
+  "autor": "Norte Misionero",
+  "tipo": "nota",
+  "titulo": "Sergio Massa visitó Misiones y marcó un fuerte respaldo a Passalacqua: \"lo que hay es un gobernador que quiere gobernar\"",
+  "texto": "En el marco de su visita a Misiones para mantener reuniones políticas, el dirigente y armador político Sergio Massa respaldó con firmeza la postulación de Hugo Passalacqua y trazó un diagnóstico sobre el escenario de poder provincial y el vínculo con la Nación, al sostener que en la provincia se impone la conducción directa del […]",
+  "url": "https://nortemisionero.com.ar/actualidad/sergio-massa-visito-misiones-y-marco-un-fuerte-respaldo-a-passalacqua-lo-que-hay-es-un-gobernador-que-quiere-gobernar/",
+  "publicado": "2026-12-04T12:48:45+00:00",
+  "id": "37ca363ccde31bd4",
+  "titulo_norm": "sergio massa visitó misiones y marcó un fuerte respaldo a passalacqua lo que hay es un gobernador que quiere gobernar",
+  "resumen": "Sergio Massa visitó Misiones para reuniones políticas y respaldó firmemente la postulación de Hugo Passalacqua. Afirmó que en la provincia se impone la conducción directa de un gobernador que quiere gobernar, y comentó el vínculo con la Nación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T13:00:23+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Enfoque Misiones",
   "autor": "Enfoque Misiones",
   "tipo": "nota",
