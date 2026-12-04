@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Ambito",
+  "autor": "Ambito",
+  "tipo": "nota",
+  "titulo": "Sergio Massa tendrá una foto política transversal en la casa de Raúl Alfonsín en Chascomús",
+  "texto": "El líder del Frente Renovador será la principal figura política del acto por la apertura de la casa de Raúl Alfonsín como museo, el 10 de diciembre. Kicillof no estará por compromisos de agenda y todavía no está confirmada la presencia de Máximo Kirchner. Movimientos PJ rumbo a 2027.",
+  "url": "https://www.ambito.com/sergio-massa-tendra-una-foto-politica-transversal-la-casa-raul-alfonsin-chascomus-n6352572",
+  "publicado": "2026-12-04T15:24:22+00:00",
+  "id": "452c5ae2c200f80a",
+  "titulo_norm": "sergio massa tendrá una foto política transversal en la casa de raúl alfonsín en chascomús",
+  "resumen": "Nota de Ámbito que anticipa que Sergio Massa será la figura política central en la apertura de la casa de Raúl Alfonsín como museo en Chascomús, el 10 de diciembre. Se menciona la ausencia de Kicillof y la posible presencia de Máximo Kirchner, en el marco de movimientos del PJ rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T15:31:01+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "NoticiaBAIRES",
+  "autor": "NoticiaBAIRES",
+  "tipo": "nota",
+  "titulo": "Massa les habló a Cristina y Kicillof: unidad, PASO y nada de candidatos a dedo",
+  "texto": "",
+  "url": "https://noticiabaires.com.ar/massa-les-hablo-a-cristina-y-kicillof-unidad-paso-y-nada-de-candidatos-a-dedo/",
+  "publicado": "2026-12-04T15:15:13+00:00",
+  "id": "2f2b720094a70b30",
+  "titulo_norm": "massa les habló a cristina y kicillof unidad paso y nada de candidatos a dedo",
+  "resumen": "Massa habló sobre el espacio peronista con Cristina Fernández y Axel Kicillof, reclamando unidad, elecciones primarias (PASO) y rechazando la designación de candidatos a dedo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T15:31:01+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
