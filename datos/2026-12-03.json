@@ -97,6 +97,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "revistaenterate.com.ar",
+  "autor": "revistaenterate.com.ar",
+  "tipo": "nota",
+  "titulo": "Reaparición política: Massa en Misiones junto a Cacho Bárbaro, críticas a Rovira y respaldo a Passalacqua",
+  "texto": "El desembarco de Massa en Misiones incluyó una reunión con Cacho Bárbaro y productores en Guaraní, críticas a Carlos Rovira y apoyo a Passalacqua.",
+  "url": "https://revistaenterate.com.ar/massa-en-misiones/",
+  "publicado": "2026-12-03T23:07:00+00:00",
+  "id": "518660e54ec76012",
+  "titulo_norm": "reaparición política massa en misiones junto a cacho bárbaro críticas a rovira y respaldo a passalacqua",
+  "resumen": "Massa aparece en una nota sobre su visita a Misiones, donde se reunió con Cacho Bárbaro y productores en Guaraní. Allí criticó a Carlos Rovira y dio su respaldo a Passalacqua.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T00:58:41+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "dataene.com.ar",
   "autor": "dataene.com.ar",
   "tipo": "nota",
