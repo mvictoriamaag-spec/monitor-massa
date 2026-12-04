@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Zona Norte Diario Online",
+  "autor": "Zona Norte Diario Online",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini recorrió una pyme familiar de Villa Adelina junto a concejales del Frente Renovador",
+  "texto": "El diputado nacional Sebastián Galmarini visitó las instalaciones de Choolf, una panificadora familiar de Villa Adelina reconocida por la creación del pan de",
+  "url": "https://www.zonanortediario.com.ar/04/12/2026/sebastian-galmarini-recorrio-una-pyme-familiar-de-villa-adelina-junto-a-concejales-del-frente-renovador/",
+  "publicado": "2026-12-04T18:44:00+00:00",
+  "id": "38a813bf622d185e",
+  "titulo_norm": "sebastián galmarini recorrió una pyme familiar de villa adelina junto a concejales del frente renovador",
+  "resumen": "Sebastián Galmarini, diputado nacional del Frente Renovador, visitó la panificadora familiar Choolf en Villa Adelina junto a concejales de su espacio. La nota destaca la visita a esta pyme, reconocida por la creación del pan de.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T19:01:17+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
