@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Tecla",
+  "autor": "La Tecla",
+  "tipo": "nota",
+  "titulo": "El tablero presidencial del peronismo empieza a moverse entre Kicillof y Massa",
+  "texto": "El Gobernador bonaerense y el líder del Frente Renovador intensifican sus recorridas y empiezan a mostrar sus cartas de cara a 2027. Con la interna todavía sin resolver y la posibilidad de que no haya PASO nacionales, ambos deben definir cómo construir una alternativa a Milei y de qué manera se elegirá su representación electoral.",
+  "url": "https://www.latecla.info/171651-el-tablero-presidencial-del-peronismo-empieza-a-moverse-entre-kicillof-y-massa",
+  "publicado": "2026-12-04T14:27:35+00:00",
+  "id": "ab42087214b5b64e",
+  "titulo_norm": "el tablero presidencial del peronismo empieza a moverse entre kicillof y massa",
+  "resumen": "La Tecla analiza el posicionamiento de Axel Kicillof y Sergio Massa de cara a 2027, con recorridas de ambos y la definición pendiente de la interna peronista ante la posible ausencia de PASO nacionales. Ambos buscan una alternativa a Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T14:45:42+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Tiempo de San Juan",
   "autor": "Tiempo de San Juan",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T14:30:42+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Diario El Norte - San Nicolás",
+  "autor": "Diario El Norte - San Nicolás",
+  "tipo": "nota",
+  "titulo": "Massa pidió un peronismo unido para enfrentar a Milei en 2027",
+  "texto": "",
+  "url": "https://diarioelnorte.com.ar/massa-pidio-un-peronismo-unido-para-enfrentar-a-milei-en-2027/",
+  "publicado": "2026-12-04T14:12:13+00:00",
+  "id": "fc7507d91cc974db",
+  "titulo_norm": "massa pidió un peronismo unido para enfrentar a milei en 2027",
+  "resumen": "Massa reclamó un peronismo unido para enfrentar a Milei en 2027. Es una declaración política del líder del Frente Renovador.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T14:45:42+00:00"
  },
  {
   "plataforma": "portal",
