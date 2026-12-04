@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Agenda Salta",
+  "autor": "Agenda Salta",
+  "tipo": "nota",
+  "titulo": "Massa aseguró que el peronismo estará unido para enfrentar a Milei en 2027",
+  "texto": "El líder del Frente Renovador defendió la unidad del peronismo y propuso ampliar la coalición opositora de cara a 2027.",
+  "url": "https://www.agendasalta.com.ar/noticias/politica-1/massa-aseguro-que-el-peronismo-estara-unido-para-enfrentar-a-milei-en-2027-73591",
+  "publicado": "2026-12-04T21:02:20+00:00",
+  "id": "5d89edf392a5623e",
+  "titulo_norm": "massa aseguró que el peronismo estará unido para enfrentar a milei en 2027",
+  "resumen": "Massa, líder del Frente Renovador, defendió la unidad del peronismo para enfrentar a Milei en 2027 y propuso ampliar la coalición opositora de cara a esa elección.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T21:16:39+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Política y Medios",
+  "autor": "Política y Medios",
+  "tipo": "nota",
+  "titulo": "Despliegue federal y ventaja en los sondeos: Kicillof y Massa aceleran sus recorridas rumbo a 2027",
+  "texto": "Con el cierre del año legislativo y la discusión sobre la eventual suspensión de las PASO como telón de fondo, los dos principales referentes del",
+  "url": "http://politicaymedios.com.ar/nota/25062/despliegue-federal-y-ventaja-en-los-sondeos-kicillof-y-massa-aceleran-sus-recorridas-rumbo-a-2027/",
+  "publicado": "2026-12-04T21:01:12+00:00",
+  "id": "8ef34b2164696081",
+  "titulo_norm": "despliegue federal y ventaja en los sondeos kicillof y massa aceleran sus recorridas rumbo a 2027",
+  "resumen": "Nota sobre las recorridas federales de Kicillof y Massa rumbo a 2027, con ventaja en los sondeos, en el marco del cierre del año legislativo y la discusión sobre suspender las PASO.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T21:16:39+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "InfoPlatense",
   "autor": "InfoPlatense",
@@ -30,6 +62,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T20:46:31+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Cecilia Moreau repudió el condicionamiento a la prensa y expresó su solidaridad",
+  "texto": "En un mensaje publicado en X, la diputada expresó solidaridad con los periodistas agredidos y cuestionó los intentos de condicionar y silenciar a la prensa.",
+  "url": "https://elintransigente.com/2026/12/04/cecilia-moreau-repudio-condicionamiento-prensa-expreso-solidaridad/",
+  "publicado": "2026-12-04T20:19:22+00:00",
+  "id": "21abcfd133b59e43",
+  "titulo_norm": "cecilia moreau repudió el condicionamiento a la prensa y expresó su solidaridad",
+  "resumen": "La diputada Cecilia Moreau, en un mensaje en X, expresó solidaridad con periodistas agredidos y cuestionó los intentos de condicionar y silenciar a la prensa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T21:16:39+00:00"
  },
  {
   "plataforma": "portal",
@@ -110,6 +158,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T20:01:24+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "www.gazetanorte.com.ar",
+  "autor": "www.gazetanorte.com.ar",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini visitó Choolf, la pyme familiar de Villa Adelina creadora del pan de pancho doble",
+  "texto": "El diputado nacional Sebastián Galmarini y concejales del Frente Renovador visitaron Choolf, la pyme de Villa Adelina creadora del pan de pancho doble.",
+  "url": "https://www.gazetanorte.com.ar/2026/12/san-isidro-sebastian-galmarini-visito-choolf-emprendimiento-villa-adelina/?amp=1",
+  "publicado": "2026-12-04T18:59:30+00:00",
+  "id": "597f9dd55f6a0889",
+  "titulo_norm": "sebastián galmarini visitó choolf la pyme familiar de villa adelina creadora del pan de pancho doble",
+  "resumen": "El diputado nacional Sebastián Galmarini y concejales del Frente Renovador visitaron Choolf, pyme de Villa Adelina creadora del pan de pancho doble, en una nota de visita institucional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T21:16:39+00:00"
  },
  {
   "plataforma": "portal",
