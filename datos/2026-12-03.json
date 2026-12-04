@@ -417,6 +417,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Declaraciones de Sergio Massa durante su visita a Misiones",
+  "texto": "El dirigente político Sergio Massa mantuvo un encuentro con el gobernador Hugo Passalacqua",
+  "url": "https://www.infobae.com/video/politica/declaraciones-de-sergio-massa-durante-su-visita-a-misiones/BAuCgSUa/",
+  "publicado": "2026-12-03T21:58:50+00:00",
+  "id": "8aaeff3f7c2844b7",
+  "titulo_norm": "declaraciones de sergio massa durante su visita a misiones",
+  "resumen": "Sergio Massa mantuvo un encuentro con el gobernador de Misiones, Hugo Passalacqua, durante una visita a esa provincia. La nota da cuenta de sus declaraciones en la visita, sin detalles adicionales sobre el contenido del diálogo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T02:59:07+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
@@ -702,6 +718,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-03T19:12:57+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Massa recorrió Misiones: reuniones con yerbateros y con jóvenes",
+  "texto": "Sergio Massa visitó Posadas, Misiones, y se reunió con productores yerbateros y jóvenes para debatir la crisis de la hoja verde, el empleo y el federalismo.",
+  "url": "https://www.eldestapeweb.com/politica/massa-recorrio-misiones-reuniones-yerbateros-jovenes-2026123154949?outputType=amp",
+  "publicado": "2026-12-03T18:51:51+00:00",
+  "id": "1b66ca12a1f07f32",
+  "titulo_norm": "massa recorrió misiones reuniones con yerbateros y con jóvenes",
+  "resumen": "Sergio Massa visitó Posadas, Misiones, y se reunió con productores yerbateros y jóvenes para debatir la crisis de la hoja verde, el empleo y el federalismo. La nota informa sobre su recorrida y las temáticas abordadas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T02:59:07+00:00"
  },
  {
   "plataforma": "nacional",
