@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Diario Noticias De La Calle de Misiones",
+  "autor": "Diario Noticias De La Calle de Misiones",
+  "tipo": "nota",
+  "titulo": "En su visita a Misiones, Massa respaldó la ruptura de Passalacqua con Rovira: “Hay un Gobernador que quiere gobernar por su gente y un fantasma que pretendía manejar todo por atrás”",
+  "texto": "",
+  "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/04/211550-en-su-visita-a-misiones-massa-respaldo-la-ruptura-de-passalacqua-con-rovira-hay-un-gobernador-que-quiere-gobernar-por-su-gente-y-un-fantasma-que-pretendia-manejar-todo-por-atras",
+  "publicado": "2026-12-04T10:26:10+00:00",
+  "id": "21e20964a7373f9a",
+  "titulo_norm": "en su visita a misiones massa respaldó la ruptura de passalacqua con rovira hay un gobernador que quiere gobernar por su",
+  "resumen": "Sergio Massa, durante una visita a Misiones, respaldó la ruptura del gobernador Passalacqua con Rovira. Lo expresó con la frase de que el gobernador quiere gobernar por su gente y que Rovira era un fantasma que pretendía manejar todo por atrás.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T11:30:08+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Radio Cataratas",
   "autor": "Radio Cataratas",
   "tipo": "nota",
