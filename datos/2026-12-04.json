@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario Mendoza Today",
+  "autor": "Diario Mendoza Today",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se envalentonó y aseguró que \"el peronismo va a estar unido para ganarle a Milei\"",
+  "texto": "El ex ministro de Economía se presentó en Misiones y analizó el escenario electoral de cara al año que viene. \"Nos vamos a organizar, nos vamos a poner de acuerdo\", dijo.",
+  "url": "https://mendozatoday.com.ar/nacionales/sergio-massa-se-envalentono-y-aseguro-que-el-peronismo-va-a-estar-unido-para-ganarle-a-milei/",
+  "publicado": "2026-12-04T22:13:49+00:00",
+  "id": "400429550aa678da",
+  "titulo_norm": "sergio massa se envalentonó y aseguró que el peronismo va a estar unido para ganarle a milei",
+  "resumen": "Sergio Massa, en su presentación en Misiones, analizó el escenario electoral del próximo año y afirmó que el peronismo estará unido para ganarle a Milei. Es una declaración propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T22:46:41+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Minuto Uno",
   "autor": "Minuto Uno",
