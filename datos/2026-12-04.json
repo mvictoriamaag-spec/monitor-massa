@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Diario Neuquino",
+  "autor": "Diario Neuquino",
+  "tipo": "nota",
+  "titulo": "Massa reclamó internas para definir las candidaturas del PJ y propuso ampliar la coalición opositora para 2027",
+  "texto": "El líder del Frente Renovador aseguró que el peronismo competirá unido, independientemente de la continuidad de las PASO, y rechazó las candidaturas definidas “a dedo”. Durante una visita a Misiones, planteó incorporar a fuerzas provinciales, sectores del radicalismo y representantes de la producción a un frente electoral para enfrentar a Javier Milei. Sergio […]",
+  "url": "https://diarioneuquino.com.ar/massa-reclamo-internas-para-definir-las-candidaturas-del-pj-y-propuso-ampliar-la-coalicion-opositora-para-2027/",
+  "publicado": "2026-12-04T17:51:07+00:00",
+  "id": "4252472cefd52a6d",
+  "titulo_norm": "massa reclamó internas para definir las candidaturas del pj y propuso ampliar la coalición opositora para 2027",
+  "resumen": "Massa, líder del Frente Renovador, reclamó internas para definir candidaturas del PJ y rechazó las designadas “a dedo”. Durante una visita a Misiones propuso un frente opositor con fuerzas provinciales, radicales y productores para enfrentar a Milei en 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T18:01:08+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "LV16.com.ar",
   "autor": "LV16.com.ar",
   "tipo": "nota",
