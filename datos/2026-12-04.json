@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Sergio Massa: \"Con PASO o sin PASO el peronismo va ir unido\"",
+  "texto": "Sergio Masas en Misiones",
+  "url": "https://www.eldestapeweb.com/politica/sergio-massa-paso-paso-peronismo-va-ir-unido-202612410465",
+  "publicado": "2026-12-04T13:47:44+00:00",
+  "id": "b298bcae4761b9b3",
+  "titulo_norm": "sergio massa con paso o sin paso el peronismo va ir unido",
+  "resumen": "Sergio Massa declara que el peronismo irá unido con o sin elecciones primarias (PASO). La nota lo ubica en Misiones, según el texto disponible, y la declaración es propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T14:03:59+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
   "tipo": "nota",
