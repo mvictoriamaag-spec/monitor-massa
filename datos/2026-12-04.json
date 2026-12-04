@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "A días del 2027, se aceleran los movimientos de campaña de Kicillof y Massa",
+  "texto": "La sensación es que el año electoral ya empezó. El presidente Javier Milei realizó esta semana varias actividades públicas y este sábado irá a Rosario....",
+  "url": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
+  "publicado": "2026-12-04T03:11:15+00:00",
+  "id": "6979a17e36eab408",
+  "titulo_norm": "a días del 2027 se aceleran los movimientos de campaña de kicillof y massa",
+  "resumen": "Nota de El Destape que describe la aceleración de movimientos de campaña de Kicillof y Massa de cara al 2027, mencionando también la agenda pública del presidente Javier Milei en Rosario. Massa aparece como figura de cara a la próxima contienda electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T03:29:13+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Deuda Prometida",
   "autor": "Deuda Prometida",
