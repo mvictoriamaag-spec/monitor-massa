@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Noticias de acá",
+  "autor": "Noticias de acá",
+  "tipo": "nota",
+  "titulo": "Sergio Massa llegó a Oberá en un jet privado y se reunió con productores de Guaraní",
+  "texto": "Sergio Massa llegó a Oberá en un jet privado y se reunió con productores de Guaraní Interés general Noticias de acá: por Daniel Villamea",
+  "url": "https://www.noticiasdeacanda.com/2026/12/03/sergio-massa-llego-a-obera-en-un-jet-privado-y-se-reunio-con-productores-de-guarani/",
+  "publicado": "2026-12-04T01:49:56+00:00",
+  "id": "d590d68bd22029c1",
+  "titulo_norm": "sergio massa llegó a oberá en un jet privado y se reunió con productores de guaraní",
+  "resumen": "Nota de Noticias de acá que informa que Sergio Massa viajó a Oberá en jet privado y se reunió con productores de Guaraní. Es una noticia sobre su actividad en Misiones; el texto no detalla el contenido del encuentro.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T01:58:56+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Política Online",
   "autor": "La Política Online",
@@ -62,6 +78,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T00:33:47+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "revistaenterate.com.ar",
+  "autor": "revistaenterate.com.ar",
+  "tipo": "nota",
+  "titulo": "Cumbre política en Misiones: Passalacqua y Massa se reunieron tras el paso del exministro por Guaraní",
+  "texto": "El gobernador Hugo Passalacqua y Massa mantuvieron una reunión este jueves en Misiones, tras el paso del exministro por Guaraní. Qué dijeron.",
+  "url": "https://revistaenterate.com.ar/passalacqua-massa/",
+  "publicado": "2026-12-03T23:57:00+00:00",
+  "id": "850d46234a511714",
+  "titulo_norm": "cumbre política en misiones passalacqua y massa se reunieron tras el paso del exministro por guaraní",
+  "resumen": "Nota de revistaenterate.com.ar sobre una reunión entre el gobernador Hugo Passalacqua y Sergio Massa en Misiones, tras la visita del exministro a Guaraní. El texto no detalla lo que dijeron.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T01:58:56+00:00"
  },
  {
   "plataforma": "portal",
