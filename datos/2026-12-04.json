@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Corrientes Hoy",
+  "autor": "Corrientes Hoy",
+  "tipo": "nota",
+  "titulo": "Massa afirmó que el peronismo irá unido “con PASO o sin PASO”",
+  "texto": "",
+  "url": "https://www.corrienteshoy.com/nacionales/massa-afirmo-que-el-peronismo-ira-unido-con-paso-o-sin-paso.htm",
+  "publicado": "2026-12-04T12:59:29+00:00",
+  "id": "81825abb901f11f7",
+  "titulo_norm": "massa afirmó que el peronismo irá unido con paso o sin paso",
+  "resumen": "Nota de Corrientes Hoy con el título “Massa afirmó que el peronismo irá unido con PASO o sin PASO”. Recoge una declaración de Sergio Massa sobre la unidad del peronismo de cara a las elecciones, con o sin primarias.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T13:15:27+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Norte Misionero",
   "autor": "Norte Misionero",
