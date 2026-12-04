@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "“Con PASO o sin PASO”: Sergio Massa aseguró que el PJ llegará unido y rechazó las candidaturas “a dedo”",
+  "texto": "El líder del Frente Renovador visitó Misiones, se reunió con el gobernador Hugo Passalacqua y planteó la necesidad de construir una coalición opositora más amplia para enfrentar a Javier Milei en 2027",
+  "url": "https://www.infobae.com/politica/2026/12/04/con-paso-o-sin-paso-sergio-massa-aseguro-que-el-pj-llegara-unido-y-rechazo-las-candidaturas-a-dedo/",
+  "publicado": "2026-12-04T13:46:16+00:00",
+  "id": "8376f0d4f010a3a7",
+  "titulo_norm": "con paso o sin paso sergio massa aseguró que el pj llegará unido y rechazó las candidaturas a dedo",
+  "resumen": "Sergio Massa, líder del Frente Renovador, visitó Misiones y se reunió con el gobernador Hugo Passalacqua. Planteó que el PJ llegará unido con o sin PASO y rechazó las candidaturas “a dedo”, proponiendo una coalición opositora amplia para enfrentar a Milei en 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T13:50:36+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "El Argentino Diario",
   "autor": "El Argentino Diario",
   "tipo": "nota",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T13:45:27+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Sergio Massa habló de la suspensión de las PASO y le interna del peronismo",
+  "texto": "Sergio Massa se pronuncia sobre la posible suspensión de las PASO y la necesidad de un peronismo unido y organizado para enfrentar a Milei en 2027. Analiza la situación política argentina y la importancia de un frente amplio.",
+  "url": "https://www.infobae.com/video/sergio-massa-hablo-de-la-suspension-de-las-paso-y-le-interna-del-peronismo/snSsAQvX/",
+  "publicado": "2026-12-04T13:38:07+00:00",
+  "id": "a929c398c1c02c83",
+  "titulo_norm": "sergio massa habló de la suspensión de las paso y le interna del peronismo",
+  "resumen": "Sergio Massa se pronuncia sobre la posible suspensión de las PASO y sobre la necesidad de un peronismo unido y organizado para enfrentar a Milei en 2027. Plantea la importancia de un frente amplio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T13:50:36+00:00"
  },
  {
   "plataforma": "nacional",
