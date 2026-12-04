@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "Un peronismo sin PASO: la hipótesis de Massa, la estrategia 2027 de Kicillof y los nombres en disputa",
+  "texto": "Mientras el líder del Frente Renovador amplía sus contactos políticos y empresariales, el gobernador bonaerense busca evitar una definición anticipada de las candidaturas. La preocupación de los intendentes y qué hará el peronismo sin primarias en el horizonte",
+  "url": "https://www.cronista.com/economia-politica/un-peronismo-sin-paso-la-hipotesis-de-massa-la-estrategia-de-kicillof-para-2027-y-los-nombres-en-disputa/",
+  "publicado": "2026-12-04T16:20:55+00:00",
+  "id": "ff771535c9d58769",
+  "titulo_norm": "un peronismo sin paso la hipótesis de massa la estrategia 2027 de kicillof y los nombres en disputa",
+  "resumen": "Análisis político sobre la hipótesis de Sergio Massa de un peronismo sin PASO. El líder del Frente Renovador amplía contactos políticos y empresariales, mientras Kicillof busca evitar definiciones anticipadas de candidaturas para 2027 y crece la preocupación de los intendentes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T16:31:06+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "INFOBER",
   "autor": "INFOBER",

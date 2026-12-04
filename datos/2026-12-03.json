@@ -385,6 +385,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "Sergio Massa visitó Misiones con traje de presidenciable: reunión con yerbateros y jóvenes",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZU1LVXFtQTRZLWJtNEFfcVhSdzJXUUZOTzZNNUlKb1lwS3pCaHRWRDVjcVI0V3EyN2RHZEpwY2ZTOFBhRmp6Y0M5ZVJKOHk5VDZEMmVEX29EWmZhVWxESDczbjZTdnVKQXBTRlJQRjBBeXg0eVJPRk5zS25LY2g0ME4yUEs2bFphVXlaVlFnSm9NVDRxM1NER0lTWVdkQmkyRlp0ei1wZTJLWVROUi0zNmNESGxveFFT0gG-AUFVX3lxTE5UZmtfME1lSFl0RlBzWFd1dzROZ0c3Y2puZXhISFN0MHlPcHZFM3liblRYcW9YUEdUQnNURkVmdUJQeWcxY0FZVjJXMUQ2QlhWR0ZHdVp2YkhoNkRuUUpJa0p2d09sdDltM2FQVEo1ZURzWlhEREpFUVJaT2RBN0ZzYWxDSncxeldobkI3VlhiTlVaZUFhckJ2eFlxUGlEUjQwZS1YdkgyMnVham5xYmM1Y0tOMG5XRkJBVjZmQ2c?oc=5",
+  "publicado": "2026-12-03T22:13:00+00:00",
+  "id": "b1c5eb2c18199442",
+  "titulo_norm": "sergio massa visitó misiones con traje de presidenciable reunión con yerbateros y jóvenes",
+  "resumen": "Nota sobre la visita de Sergio Massa a Misiones con perfil de presidenciable: se reunió con yerbateros y jóvenes de la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T16:31:06+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Primera Edición",
   "autor": "Primera Edición",
   "tipo": "nota",
