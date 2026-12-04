@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Impacto Castex",
+  "autor": "Impacto Castex",
+  "tipo": "nota",
+  "titulo": "Massa encabezará un acto en Chascomús por la casa de Alfonsín",
+  "texto": "El 10 de diciembre, el municipio recibirá las llaves de la vivienda del expresidente, donada por sus hijos. Sergio Massa participará junto a referentes peronistas y radicales, mientras Axel Kicillof ya anticipó que no podrá asistir.",
+  "url": "https://impactocastex.com.ar/politica/21013/massa-encabezara-un-acto-en-chascomus-por-la-casa-de-alfonsin",
+  "publicado": "2026-12-04T10:30:07+00:00",
+  "id": "996e9a84f6f2effd",
+  "titulo_norm": "massa encabezará un acto en chascomús por la casa de alfonsín",
+  "resumen": "Anuncio de un acto en Chascomús el 10 de diciembre, donde el municipio recibirá las llaves de la casa del expresidente Alfonsín, donada por sus hijos. Massa participará junto a referentes peronistas y radicales, y Kicillof anticipó que no asistirá.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T10:45:17+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Enfoque Misiones",
   "autor": "Enfoque Misiones",
   "tipo": "nota",

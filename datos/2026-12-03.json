@@ -608,6 +608,22 @@
   "recolectado": "2026-12-03T20:35:14+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Infomiba",
+  "autor": "Infomiba",
+  "tipo": "nota",
+  "titulo": "Massa desembarcó en Misiones y agitó la disputa presidencial del peronismo",
+  "texto": "El líder del Frente Renovador se reunió con productores yerbateros afectados por la desregulación del sector y cuestionó el modelo económico de M",
+  "url": "https://infomiba.com.ar/nota/60024/massa-desembarco-en-misiones-y-agito-la-disputa-presidencial-del-peronismo/",
+  "publicado": "2026-12-03T20:22:00+00:00",
+  "id": "207c8429f32e272a",
+  "titulo_norm": "massa desembarcó en misiones y agitó la disputa presidencial del peronismo",
+  "resumen": "Massa, líder del Frente Renovador, visitó Misiones, se reunió con productores yerbateros afectados por la desregulación del sector y cuestionó el modelo económico. La visita agitó la disputa presidencial dentro del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T10:45:17+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario El Norte - San Nicolás",
   "autor": "Diario El Norte - San Nicolás",
