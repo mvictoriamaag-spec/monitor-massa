@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "\"En San Fernando con Perón, ahora con Alfonsín\": Massa se muestra cada vez más activo y tendrá otro acto a su medida en Chascomús el 10 de diciembre",
+  "texto": "Lo organiza el intendente Javier Gastón, de su espacio, para recibir las llaves de la casa en la que vivió el ex presidente radical.Como en el acto por el día de la militancia peronista, no estará Axel Kicillof. Habrá presencia de la UCR.",
+  "url": "https://www.clarin.com/politica/san-fernando-peron-ahora-alfonsin-massa-muestra-vez-activo-acto-medida-chascomus-10-diciembre_0_fmzI962SV7.html",
+  "publicado": "2026-12-04T09:01:51+00:00",
+  "id": "4643c443666cae67",
+  "titulo_norm": "en san fernando con perón ahora con alfonsín massa se muestra cada vez más activo y tendrá otro acto a su medida en chas",
+  "resumen": "Clarín informa que Sergio Massa tendrá un nuevo acto en Chascomús el 10 de diciembre, organizado por el intendente Javier Gastón para recibir las llaves de la casa donde vivió Alfonsín. No asistirá Axel Kicillof, pero sí habrá presencia de la UCR.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T09:15:01+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Revista Códigos",
   "autor": "Revista Códigos",
