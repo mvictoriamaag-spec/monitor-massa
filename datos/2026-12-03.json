@@ -129,6 +129,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Noticia 1",
+  "autor": "La Noticia 1",
+  "tipo": "nota",
+  "titulo": "Massa recorrió Misiones: Se reunió con productores yerbateros y mantuvo un encuentro con jóvenes",
+  "texto": "El líder del Frente Renovador visitó la ciudad de Posadas y compartió una ronda de mates con productores yerbateros, quienes le transmitieron la complicada situación que atraviesa hoy el sector. Además, el tigrense se reunió con jóvenes misioneros, con quienes conversó acerca de la salida laboral, el rol de las universidades como motor de formación y desarrollo regional.",
+  "url": "https://www.lanoticia1.com/noticia/massa-recorrio-misiones-se-reunio-con-productores-yerbateros-y-mantuvo-un-encuentro-con-jovenes",
+  "publicado": "2026-12-03T23:55:00+00:00",
+  "id": "f4b236c6cdab8098",
+  "titulo_norm": "massa recorrió misiones se reunió con productores yerbateros y mantuvo un encuentro con jóvenes",
+  "resumen": "Sergio Massa, líder del Frente Renovador, visitó Posadas (Misiones). Se reunió con productores yerbateros, que le transmitieron la difícil situación del sector, y con jóvenes, con quienes habló sobre salida laboral y el rol de las universidades.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T19:16:12+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Canal Doce Misiones",
   "autor": "Canal Doce Misiones",
   "tipo": "nota",
