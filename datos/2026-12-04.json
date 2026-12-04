@@ -225,6 +225,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "elconurbano.com.ar",
+  "autor": "elconurbano.com.ar",
+  "tipo": "nota",
+  "titulo": "Bertolotto habló con Massa sobre la inserción de Argentina en China",
+  "texto": "El concejal de Avellaneda por el Frente Renovador (FR), Luca Bertolotto, habló con Conurbano en Urbana BA sobre su encuentro con Sergio Massa, la situación del distrito y la relación entre Argentina y China. Según contó, conversaron sobre la necesidad de que el país se vincule con China de manera estratégica.",
+  "url": "https://elconurbano.com.ar/luca-bertolotto-en-urbana-ba-con-massa-hablamos-de-que-la-argentina-tiene-que-hacer-una-insercion-inteligente-con-china/87328/",
+  "publicado": "2026-12-04T19:11:53+00:00",
+  "id": "653ac4430a80959e",
+  "titulo_norm": "bertolotto habló con massa sobre la inserción de argentina en china",
+  "resumen": "El concejal de Avellaneda del Frente Renovador Luca Bertolotto cuenta su encuentro con Sergio Massa, donde conversaron sobre la necesidad de que Argentina se vincule estratégicamente con China. Lo relata en Urbana BA.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T23:16:42+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "www.gazetanorte.com.ar",
   "autor": "www.gazetanorte.com.ar",
   "tipo": "nota",
@@ -606,6 +622,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-04T14:45:42+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Informe Digital",
+  "autor": "Informe Digital",
+  "tipo": "nota",
+  "titulo": "Massa prometió un PJ unido y rechazó las candidaturas a dedo",
+  "texto": "",
+  "url": "https://informedigital.com.ar/massa-prometio-un-pj-unido-y-rechazo-las-candidaturas-a-dedo/",
+  "publicado": "2026-12-04T14:18:31+00:00",
+  "id": "06117e9aa9298b55",
+  "titulo_norm": "massa prometió un pj unido y rechazó las candidaturas a dedo",
+  "resumen": "Sergio Massa prometió un PJ unido y rechazó las candidaturas a dedo, posicionándose en la discusión interna del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T23:16:42+00:00"
  },
  {
   "plataforma": "interior",
