@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Argentino Diario",
+  "autor": "El Argentino Diario",
+  "tipo": "nota",
+  "titulo": "Massa: el peronismo irá unido «con PASO o sin PASO» y buscará un frente amplio",
+  "texto": "En Misiones, el líder del Frente Renovador se reunió con el gobernador Hugo Passalacqua y cuestionó la intención oficial de cambiar las reglas electorales. Pidió una coalición que incluya al radicalismo y a la sociedad civil.",
+  "url": "https://elargentinodiario.com.ar/politica/04/12/2026/massa-el-peronismo-ira-unido-con-paso-o-sin-paso-y-buscara-un-frente-amplio/",
+  "publicado": "2026-12-04T13:40:16+00:00",
+  "id": "0f1b9910d717d58d",
+  "titulo_norm": "massa el peronismo irá unido con paso o sin paso y buscará un frente amplio",
+  "resumen": "Sergio Massa, líder del Frente Renovador, se reunió con el gobernador misionero Hugo Passalacqua y cuestionó el intento oficial de cambiar las reglas electorales. Propuso un frente amplio peronista con PASO o sin PASO, que incluya al radicalismo y a la sociedad civil.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T13:45:27+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Sergio Massa encabeza una charla política sobre el escenario electoral y el modelo de país",
+  "texto": "El dirigente político argentino Sergio Massa participa en un encuentro junto a varios acompañantes en un salón interior. Durante la reunión, se dirige al grupo sentado en una silla y gesticula al hablar sobre las elecciones primarias y los proyectos políticos, según reflejan los textos en pantalla.",
+  "url": "https://www.infobae.com/video/politica/sergio-massa-encabeza-una-charla-politica-sobre-el-escenario-electoral-y-el-modelo-de-pais/sU12X6nh/",
+  "publicado": "2026-12-04T13:28:28+00:00",
+  "id": "e14f7a71a0926fb9",
+  "titulo_norm": "sergio massa encabeza una charla política sobre el escenario electoral y el modelo de país",
+  "resumen": "Nota de Infobae sobre una charla política en la que Sergio Massa habla sobre el escenario electoral y el modelo de país ante un grupo reunido en un salón. Solo se describe la escena y el tema general, sin detalles de sus propuestas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T13:45:27+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
