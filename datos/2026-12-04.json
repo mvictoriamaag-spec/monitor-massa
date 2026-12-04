@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Massa:\"El peronismo va a llegar unido a las elecciones 2027\"",
+  "texto": "",
+  "url": "https://diputadosbsas.com.ar/massa-unidad-peronismo-elecciones-2027/",
+  "publicado": "2026-12-04T16:20:00+00:00",
+  "id": "e65d74910b572482",
+  "titulo_norm": "massa el peronismo va a llegar unido a las elecciones 2027",
+  "resumen": "Sergio Massa declara que el peronismo llegará unido a las elecciones de 2027. Es una declaración propia del dirigente, publicada por Diputados Bonaerenses.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T16:45:56+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "INFOBER",
   "autor": "INFOBER",
   "tipo": "nota",
