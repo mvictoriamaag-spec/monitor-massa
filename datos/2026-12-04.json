@@ -161,6 +161,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Dosya Haber",
+  "autor": "Dosya Haber",
+  "tipo": "nota",
+  "titulo": "Massa pide unidad peronista rumbo a 2027 y rechaza listas «a dedo»",
+  "texto": "Desde Misiones, el líder del Frente Renovador planteó formar una coalición amplia frente a Milei y defendió el voto popular.",
+  "url": "https://dosyahaber.com/post/massa-pide-unidad-peronista-rumbo-a-2027-y-rechaza-listas-a-dedo-17537384592928",
+  "publicado": "2026-12-04T14:11:31+00:00",
+  "id": "64853dada4dfa46d",
+  "titulo_norm": "massa pide unidad peronista rumbo a 2027 y rechaza listas a dedo",
+  "resumen": "Sergio Massa, líder del Frente Renovador, habla desde Misiones y pide unidad peronista rumbo a 2027. Propone una coalición amplia frente a Milei y rechaza las listas armadas «a dedo», defendiendo el voto popular.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T17:01:22+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "San Lorenzo Website",
   "autor": "San Lorenzo Website",
   "tipo": "nota",
