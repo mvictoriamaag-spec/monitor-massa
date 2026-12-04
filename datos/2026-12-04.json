@@ -112,6 +112,22 @@
   "recolectado": "2026-12-04T17:31:02+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Data eNe",
+  "autor": "Data eNe",
+  "tipo": "nota",
+  "titulo": "Massa llamó a la unidad del peronismo de cara al 2027",
+  "texto": "El exministro cuestionó la desregulación nacional ante productores yerbateros y aseguró que el espacio irá unido en 2027, con PASO o sin PASO.",
+  "url": "https://dataene.com.ar/nota/17370/massa-llamo-a-la-unidad-del-peronismo-de-cara-al-2027",
+  "publicado": "2026-12-04T16:42:44+00:00",
+  "id": "bc09d239919a9f57",
+  "titulo_norm": "massa llamó a la unidad del peronismo de cara al 2027",
+  "resumen": "Sergio Massa llamó a la unidad del peronismo de cara a 2027. En la nota, cuestionó la desregulación nacional ante productores yerbateros y afirmó que el espacio irá unido, con PASO o sin PASO.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T19:31:22+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
