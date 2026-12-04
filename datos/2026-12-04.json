@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Agencia Hoy",
+  "autor": "Agencia Hoy",
+  "tipo": "nota",
+  "titulo": "Massa visitó Misiones se reunió con Passalacqua y yerbateros",
+  "texto": "",
+  "url": "https://www.agenciahoy.com/noticia/massa-visito-misiones-se-reunio-con-passalacqua-y-yerbateros",
+  "publicado": "2026-12-04T10:48:22+00:00",
+  "id": "cabae967c5a8a9fd",
+  "titulo_norm": "massa visitó misiones se reunió con passalacqua y yerbateros",
+  "resumen": "Sergio Massa visitó la provincia de Misiones, donde se reunió con el gobernador Hugo Passalacqua y con productores yerbateros. La nota informa sobre la gira y el encuentro con el sector.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T11:00:06+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
   "tipo": "nota",
