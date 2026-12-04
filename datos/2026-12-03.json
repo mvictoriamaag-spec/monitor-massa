@@ -1376,6 +1376,22 @@
   "recolectado": "2026-12-03T12:41:57+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "El Observador Argentina",
+  "autor": "El Observador Argentina",
+  "tipo": "nota",
+  "titulo": "Moria Casán llamó a \"bancar\" a Sergio Massa al grito de \"vamos que ganamos\"",
+  "texto": "Casán dijo además que Massa \"es un hombre de una gran preparación, que hace años que está militando desde que era un adolescente. Conoce mucho y tiene una gran brillantez\".",
+  "url": "https://www.elobservador.com/argentina/espectaculos/moria-casan-llamo-bancar-sergio-massa-al-grito-vamos-que-ganamos-n5867347",
+  "publicado": "2026-12-03T12:31:00+00:00",
+  "id": "5815ad7f10959e79",
+  "titulo_norm": "moria casán llamó a bancar a sergio massa al grito de vamos que ganamos",
+  "resumen": "La actriz y conductora Moria Casán llamó a \"bancar\" a Sergio Massa con la consigna \"vamos que ganamos\". Lo elogió como un hombre de gran preparación, militante desde adolescente y de gran brillantez.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T12:00:11+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "El Territorio",
   "autor": "El Territorio",
