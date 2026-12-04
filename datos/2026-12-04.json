@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "“El gobierno se hace los rulos equivocadamente”: Sergio Massa prometió un peronismo unido con o sin PASO",
+  "texto": "El líder del Frente Renovador, Sergio Massa, habló sobre las candidaturas del peronismo ante una eventual suspensión de las elecciones PASO. Qué dijo. La nota “El gobierno se hace los rulos equivocadamente”: Sergio Massa prometió un peronismo unido con o sin PASO se publicó primero en Infocielo . Escrita por Redacción Infocielo Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/el-gobierno-se-hace-los-rulos-de-manera-equivocada-sergio-massa-prometio-un-peronismo-unido-con-o-sin-paso",
+  "publicado": "2026-12-04T13:11:39+00:00",
+  "id": "9d635fc1075cd654",
+  "titulo_norm": "el gobierno se hace los rulos equivocadamente sergio massa prometió un peronismo unido con o sin paso",
+  "resumen": "Sergio Massa, líder del Frente Renovador, opina sobre las candidaturas del peronismo ante una posible suspensión de las elecciones PASO. Sostiene que el peronismo irá unido con o sin PASO y critica la estrategia del gobierno.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T13:30:25+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Corrientes Hoy",
   "autor": "Corrientes Hoy",
   "tipo": "nota",
