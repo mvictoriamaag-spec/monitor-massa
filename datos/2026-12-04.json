@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Sergio Massa aseguró que el peronismo llegará unido a 2027: «Con PASO o sin PASO»",
+  "texto": "Desde Posadas, el ex ministro de Economía y líder del Frente Renovador, Sergio Massa, afirmó que el peronismo competirá unido en las elecciones de 2027, sin importar si el oficialismo avanza con la suspensión o eliminación de las Primarias Abiertas, Simultáneas y Obligatorias. Durante una gira política por la provincia de Misiones, el dirigente cuestionó … Continuar leyendo \"Sergio Massa aseguró que el peronismo llegará unido a 2027: «Con PASO o sin PASO»\"",
+  "url": "https://www.lanoticiaweb.com.ar/sergio-massa-aseguro-que-el-peronismo-llegara-unido-a-2027-con-paso-o-sin-paso/",
+  "publicado": "2026-12-04T21:31:45+00:00",
+  "id": "84142559e1de4168",
+  "titulo_norm": "sergio massa aseguró que el peronismo llegará unido a 2027 con paso o sin paso",
+  "resumen": "Desde Posadas, Sergio Massa, líder del Frente Renovador, afirmó que el peronismo competirá unido en 2027 con o sin PASO, en medio de una gira por Misiones. Declaración política propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-04T21:46:34+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Agenda Salta",
   "autor": "Agenda Salta",
