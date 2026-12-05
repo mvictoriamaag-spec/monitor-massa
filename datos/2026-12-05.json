@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "PINAMAR 24",
+  "autor": "PINAMAR 24",
+  "tipo": "nota",
+  "titulo": "Kicillof, Massa y Uñac aceleran sus movimientos electorales en un peronismo dividido",
+  "texto": "Los principales referentes del justicialismo comenzaron a mostrar sus intenciones de cara a las elecciones de 2027, mientras crece la discusión sobre cómo elegir al candidato presidencial. Una tercera cumbre partidaria buscará acordar el mecanismo de selección y evitar que las diferencias internas terminen en una fractura.",
+  "url": "https://www.pinamar24.com.ar/nota/0512202603060575/kicillof-massa-y-u-ac-aceleran-sus-movimientos-electorales-en-un-peronismo-dividido",
+  "publicado": "2026-12-05T06:40:26+00:00",
+  "id": "c947b11d752a3ea6",
+  "titulo_norm": "kicillof massa y uñac aceleran sus movimientos electorales en un peronismo dividido",
+  "resumen": "Nota sobre los movimientos electorales de cara a 2027 de Kicillof, Sergio Massa y Uñac dentro de un peronismo dividido. Se menciona una tercera cumbre partidaria que buscará acordar el mecanismo para elegir al candidato presidencial y evitar una fractura interna.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T06:47:46+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
