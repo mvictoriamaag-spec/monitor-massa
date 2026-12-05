@@ -609,6 +609,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "esposta.com.ar",
+  "autor": "esposta.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa promete que el peronismo va a ir unido contra Milei, así sea con PASO o sin PASO",
+  "texto": "",
+  "url": "https://esposta.com.ar/contenido/5110/massa-promete-que-el-peronismo-va-a-ir-unido-contra-milei-asi-sea-con-paso-o-sin-paso",
+  "publicado": "2026-12-04T15:03:18+00:00",
+  "id": "68a2b5c4d16848c0",
+  "titulo_norm": "massa promete que el peronismo va a ir unido contra milei así sea con paso o sin paso",
+  "resumen": "Sergio Massa asegura que el peronismo irá unido contra Javier Milei, con o sin elecciones primarias (PASO). La declaración sugiere una postura de unidad del espacio opositor frente al Gobierno.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T09:33:04+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Urgente24",
   "autor": "Urgente24",
   "tipo": "nota",
