@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Infomiba",
+  "autor": "Infomiba",
+  "tipo": "nota",
+  "titulo": "Massa busca la foto transversal en la histórica casa de Alfonsín",
+  "texto": "El líder del Frente Renovador participará el 10 de diciembre de un encuentro en Chascomús que reunirá a referentes de distintas fuerzas políticas",
+  "url": "https://infomiba.com.ar/nota/60043/massa-busca-la-foto-transversal-en-la-historica-casa-de-alfonsin/",
+  "publicado": "2026-12-05T00:44:24+00:00",
+  "id": "d29b952f34fbc473",
+  "titulo_norm": "massa busca la foto transversal en la histórica casa de alfonsín",
+  "resumen": "Sergio Massa, líder del Frente Renovador, participará el 10 de diciembre en Chascomús, en la histórica casa de Alfonsín, en un encuentro con referentes de distintas fuerzas políticas. La nota presenta el acto como una búsqueda de una foto transversal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T01:32:08+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Mendoza Today",
   "autor": "Diario Mendoza Today",
