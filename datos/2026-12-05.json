@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "El vice de Weretilneck explora un acuerdo con la UCR y el peronismo",
+  "texto": "Pedro Pesatti cerró con Massa, Martín Doñate y con el radicalismo para competir contra Weretilneck en 2027.",
+  "url": "https://www.lapoliticaonline.com/politica/el-vice-de-weretilneck-explora-un-acuerdo-con-la-ucr-y-el-peronismo/",
+  "publicado": "2026-12-05T22:07:26+00:00",
+  "id": "8d61eaa46b65aa05",
+  "titulo_norm": "el vice de weretilneck explora un acuerdo con la ucr y el peronismo",
+  "resumen": "La Política Online informa que Pedro Pesatti, vice de Weretilneck en Río Negro, explora un acuerdo con la UCR y el peronismo. Según la nota, cerró con Sergio Massa y Martín Doñate para competir contra Weretilneck en 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T22:49:36+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
   "tipo": "nota",
