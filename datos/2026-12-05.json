@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Neuquino",
+  "autor": "Diario Neuquino",
+  "tipo": "nota",
+  "titulo": "Elecciones 2027: Kicillof, Massa y Uñac aceleran sus recorridas mientras el PJ debate cómo elegir a su candidato presidencial",
+  "texto": "El gobernador bonaerense visitó Santa Fe, el líder del Frente Renovador encabezó actividades en Misiones y el senador sanjuanino insiste con una interna federal. El justicialismo prepara una tercera cumbre antes de Navidad, en la que buscará acordar un mecanismo de selección de candidaturas ante la incertidumbre por las PASO. El peronismo comenzó […]",
+  "url": "https://diarioneuquino.com.ar/elecciones-2027-kicillof-massa-y-unac-aceleran-sus-recorridas-mientras-el-pj-debate-como-elegir-a-su-candidato-presidencial/",
+  "publicado": "2026-12-05T09:12:51+00:00",
+  "id": "d2899c6a5e2ebac1",
+  "titulo_norm": "elecciones 2027 kicillof massa y uñac aceleran sus recorridas mientras el pj debate cómo elegir a su candidato presidenc",
+  "resumen": "Kicillof, Sergio Massa y Uñac multiplican sus recorridas mientras el PJ debate cómo elegir su candidato presidencial 2027. Massa encabezó actividades en Misiones; el partido prepara una tercera cumbre antes de Navidad ante la incertidumbre por las PASO.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T09:18:06+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "PINAMAR 24",
   "autor": "PINAMAR 24",
