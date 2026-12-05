@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Revista Noticias",
+  "autor": "Revista Noticias",
+  "tipo": "nota",
+  "titulo": "Massa dijo que el peronismo \"va a ir unido\" y \"en un frente más grande\"",
+  "texto": "Desde Misiones, el referente del Frente Renovador cuestionó los cambios en las reglas electorales y llamó a sumar a sectores radicales de cara a 2027.",
+  "url": "https://noticias.perfil.com/noticias/politica/massa-dijo-que-el-peronismo-va-a-ir-unido-y-en-un-frente-mas-grande.phtml",
+  "publicado": "2026-12-05T11:15:11+00:00",
+  "id": "2f982be602fdc8c0",
+  "titulo_norm": "massa dijo que el peronismo va a ir unido y en un frente más grande",
+  "resumen": "Desde Misiones, Sergio Massa, referente del Frente Renovador, cuestionó los cambios en las reglas electorales. Llamó a que el peronismo vaya unido, en un frente más amplio, sumando sectores radicales de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T11:33:18+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Neuquino",
   "autor": "Diario Neuquino",
