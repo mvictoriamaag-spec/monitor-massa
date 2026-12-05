@@ -48,6 +48,22 @@
   "recolectado": "2026-12-05T21:34:32+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel presentó un proyecto para crear una Capellanía Evangélica Federal",
+  "texto": "La propuesta incluye a cinco organismos federales y establece que pastores acreditados brinden asistencia espiritual voluntaria y ad honorem, con respeto por todas las creencias.",
+  "url": "https://elintransigente.com/2026/12/05/guillermo-michel-presento-proyecto-crear-capellania-evangelica-federal/",
+  "publicado": "2026-12-05T21:16:57+00:00",
+  "id": "ec9d0b6ae7172934",
+  "titulo_norm": "guillermo michel presentó un proyecto para crear una capellanía evangélica federal",
+  "resumen": "Guillermo Michel, dirigente del Frente Renovador, presentó un proyecto para crear una Capellanía Evangélica Federal. La propuesta prevé que pastores acreditados brinden asistencia espiritual voluntaria y ad honorem en cinco organismos federales, con respeto por todas las creencias.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T22:04:32+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Prensa Digital",
   "autor": "La Prensa Digital",
