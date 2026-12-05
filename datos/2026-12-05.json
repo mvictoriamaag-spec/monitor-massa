@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "TN",
+  "autor": "TN",
+  "tipo": "nota",
+  "titulo": "Sergio Massa y Axel Kicillof aceleran sus movimientos rumbo al 2027 y crece la tensión por el liderazgo del peronismo",
+  "texto": "El dirigente del Frente Renovador recorrió Misiones y volvió a reclamar una candidatura legitimada por la participación. El gobernador bonaerense profundiza su agenda política y busca ampliar sus vínculos nacionales e internacionales. Sin PASO, la discusión por el mecanismo para elegir al candidato puede complicar un acuerdo de unidad.",
+  "url": "https://tn.com.ar/politica/2026/12/05/sergio-massa-y-axel-kicillof-aceleran-sus-movimientos-rumbo-al-2027-y-crece-la-tension-por-el-liderazgo-del-peronismo/",
+  "publicado": "2026-12-05T20:40:17+00:00",
+  "id": "ce2f28e8653b711b",
+  "titulo_norm": "sergio massa y axel kicillof aceleran sus movimientos rumbo al 2027 y crece la tensión por el liderazgo del peronismo",
+  "resumen": "Nota de TN sobre la carrera rumbo a 2027: Sergio Massa recorrió Misiones y reclamó una candidatura legitimada por la participación, mientras Axel Kicillof amplía su agenda política. La falta de PASO tensiona la unidad del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T20:49:36+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
   "tipo": "nota",
