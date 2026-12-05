@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "El Tribuno",
+  "autor": "El Tribuno",
+  "tipo": "nota",
+  "titulo": "Sergio Massa apuesta a la unidad para el 2027",
+  "texto": "El líder del FR aseguró que el peronismo competirá unido, con o sin PASO.",
+  "url": "https://www.eltribuno.com/nacionales/2026-12-5-0-0-0-sergio-massa-apuesta-a-la-unidad-para-el-2027",
+  "publicado": "2026-12-05T05:08:00+00:00",
+  "id": "a5f6798f212bbd33",
+  "titulo_norm": "sergio massa apuesta a la unidad para el 2027",
+  "resumen": "Sergio Massa, líder del Frente Renovador, afirma que el peronismo competirá unido en 2027, con o sin PASO. Es una declaración propia del dirigente sobre la estrategia electoral del espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T05:17:36+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
