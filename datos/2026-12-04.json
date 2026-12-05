@@ -288,6 +288,22 @@
   "recolectado": "2026-12-04T21:16:39+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Tiempo Argentino",
+  "autor": "Tiempo Argentino",
+  "tipo": "nota",
+  "titulo": "“Con PASO o sin PASO”: Massa afirmó que el peronismo irá unido a las elecciones",
+  "texto": "El líder del Frente Renovador cuestionó la intención del oficialismo de cambiar las reglas electorales y sostuvo que la unidad del peronismo se construirá con legitimación y sin imposiciones.",
+  "url": "https://www.tiempoar.com.ar/ta_article/con-paso-o-sin-paso-massa-afirmo-que-el-peronismo-ira-unido-a-las-elecciones/",
+  "publicado": "2026-12-04T18:56:50+00:00",
+  "id": "8357065aef5dd4cf",
+  "titulo_norm": "con paso o sin paso massa afirmó que el peronismo irá unido a las elecciones",
+  "resumen": "Nota de Tiempo Argentino que informa que Sergio Massa, líder del Frente Renovador, afirmó que el peronismo irá unido a las elecciones. Cuestiona la intención del oficialismo de cambiar las reglas electorales y sostiene que la unidad se construirá con legitimación y sin imposiciones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T13:18:28+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Flipr.news",
   "autor": "Flipr.news",
