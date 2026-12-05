@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Minutouno",
+  "autor": "Minutouno",
+  "tipo": "nota",
+  "titulo": "Cabito Massa Alcántara reveló que tuvo el peor noviembre y habló sobre el futuro de la gastronomía",
+  "texto": "En diálogo con Mauro Federico en Irresponsable, Cabito Massa Alcántara habló de la crisis del sector y anticipó un verano difícil: “Se hace imposible”.",
+  "url": "https://www.minutouno.com/sociedad/cabito-massa-alcantara-revelo-que-tuvo-el-peor-noviembre-y-hablo-el-futuro-la-gastronomia-n6352883",
+  "publicado": "2026-12-05T11:50:00+00:00",
+  "id": "05d7565023d880fd",
+  "titulo_norm": "cabito massa alcántara reveló que tuvo el peor noviembre y habló sobre el futuro de la gastronomía",
+  "resumen": "Cabito Massa Alcántara, figura del sector gastronómico y no Sergio Massa, habla en Irresponsable con Mauro Federico sobre la crisis del sector. Anticipa un verano difícil y asegura que la situación se vuelve imposible.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T12:03:25+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Revista Noticias",
   "autor": "Revista Noticias",
   "tipo": "nota",
