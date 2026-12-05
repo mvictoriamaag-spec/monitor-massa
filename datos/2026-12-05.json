@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Radio Gabal",
+  "autor": "Radio Gabal",
+  "tipo": "nota",
+  "titulo": "Los movimientos de Kicillof, Massa y Uñac que aceleran la discusión de candidaturas en un peronismo fragmentado Los tres dieron señales de sus intenciones en una semana con olor a campaña electoral. Se negocia la fecha de la tercera cumbre del PJ pa",
+  "texto": "Kicillof, Massa y Uñac aceleran la discusión por las candidaturas en un peronismo dividido",
+  "url": "https://www.radiogabal.com.ar/index.php/el-pais/los-movimientos-de-kicillof-massa-y-unac-que-aceleran-la-discusion-de-candidaturas-en-un-peronismo-fragmentado-los-tres-dieron-senales-de-sus-intenciones-en-una-semana-con-olor-a-campana-electoral-se-negocia-la-fecha-de-la-tercera-cumbre-del-pj-para-res",
+  "publicado": "2026-12-05T19:06:49+00:00",
+  "id": "39d5946cd5c173f0",
+  "titulo_norm": "los movimientos de kicillof massa y uñac que aceleran la discusión de candidaturas en un peronismo fragmentado los tres ",
+  "resumen": "Radio Gabal informa que Kicillof, Massa y Uñac aceleran la discusión de candidaturas en un peronismo dividido. Los tres dieron señales de sus intenciones en una semana con clima de campaña, y se negocia la fecha de la tercera cumbre del PJ.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T19:19:20+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "El Ancasti (Catamarca)",
   "autor": "El Ancasti (Catamarca)",
