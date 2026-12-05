@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Massa sale a escena como armador y estira definiciones",
+  "texto": "Después de meses de bajo perfil tras la derrota electoral, el líder del Frente Renovador recupera protagonismo con una agenda de encuentros que excede al PJ. Fue uno de los primeros en plantear la construcción de un frente anti Milei y busca sumar a gobernadores, radicales y fuerzas provinciales. Leer más",
+  "url": "https://www.perfil.com/politica/massa-sale-a-escena-como-armador-y-estira-definiciones-anfrG7M0mLdS",
+  "publicado": "2026-12-05T05:45:08+00:00",
+  "id": "61557e804e875205",
+  "titulo_norm": "massa sale a escena como armador y estira definiciones",
+  "resumen": "Perfil informa que Sergio Massa recupera protagonismo tras la derrota electoral con una agenda de encuentros que excede al PJ. Se lo presenta como impulsor temprano de un frente anti Milei que busca sumar gobernadores, radicales y fuerzas provinciales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T06:02:33+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "El Tribuno",
   "autor": "El Tribuno",
@@ -30,5 +46,21 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-05T05:02:36+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diario Hoy En la noticia",
+  "autor": "Diario Hoy En la noticia",
+  "tipo": "nota",
+  "titulo": "Massa rechazó las candidaturas “a dedo”",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0JoZWhSQ19fZjVHXzZzZUtaaXpKVkRxWVJqOVkyYzloVUhreWxGMnJ4bmpfY2d1dGZ4cVNjRzRiUUlSVU1UZ0xjSlBIQk9Pc1JlU3VwRzFmelltbl9UY2RUT0xvLVdZS19fVktXR1EtMGN3bU1BZTNXcUpFTXkwM9IBhgFBVV95cUxPMDJtaE5hX2U5SGl0VWY0TnNkaU15dU5vOG5hOWxBbEJPbzliZmxhTFE3LWJ6QWJUcm96YVBXeDNPRWZjZVIxVFkxcTEtSnkzdlRIOWt0RU1TeDZuQ21pMlJqbDh5a1VMTXBHZ2pPaW5zYUdseVJrTGJya3kwZEotdFl5VHVRdw?oc=5",
+  "publicado": "2026-12-05T03:00:00+00:00",
+  "id": "7c72eab92c130ab8",
+  "titulo_norm": "massa rechazó las candidaturas a dedo",
+  "resumen": "Diario Hoy En la noticia titula que Sergio Massa rechazó las candidaturas \"a dedo\". La nota no tiene cuerpo de texto, así que el contenido se limita a esa posición del dirigente sobre la selección de candidatos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T06:02:33+00:00"
  }
 ]
