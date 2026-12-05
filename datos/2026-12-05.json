@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario Uno (Mendoza)",
+  "autor": "Diario Uno (Mendoza)",
+  "tipo": "nota",
+  "titulo": "Sergio Massa aseguró que \"con o sin PASO\" el peronismo va a ir unido a las elecciones 2027",
+  "texto": "El líder del Frente Renovador cuestionó la reforma electoral y planteó la necesidad de construir un frente amplio para enfrentar a Javier Milei",
+  "url": "https://www.diariouno.com.ar/politica/sergio-massa-aseguro-que-con-o-paso-el-peronismo-va-ir-unido-las-elecciones-2027-n1623057",
+  "publicado": "2026-12-05T15:04:00+00:00",
+  "id": "936f59c20fd62b5e",
+  "titulo_norm": "sergio massa aseguró que con o sin paso el peronismo va a ir unido a las elecciones 2027",
+  "resumen": "Sergio Massa, líder del Frente Renovador, cuestionó la reforma electoral y afirmó que el peronismo irá unido a las elecciones 2027 \"con o sin PASO\". Propone construir un frente amplio para enfrentar a Javier Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T15:18:55+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Mundo Gremial",
   "autor": "Mundo Gremial",
