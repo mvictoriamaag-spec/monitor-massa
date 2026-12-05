@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Séptima Sección",
+  "autor": "Séptima Sección",
+  "tipo": "nota",
+  "titulo": "Massa aseguró que el peronismo irá unido a las elecciones",
+  "texto": "En su visita a Misiones, Sergio Massa se reunió con el gobernador Hugo Passalacqua, recorrió una chacra junto a colonos para analizar la situación de los productores de yerba, té y madera, compartió un encuentro con compañeros del PJ y mantuvo una charla con jóvenes misioneros. Allí se refirió al escenario electoral de cara a […]",
+  "url": "https://septimaseccion.com.ar/massa-aseguro-que-el-peronismo-ira-unido-a-las-elecciones/",
+  "publicado": "2026-12-05T13:03:06+00:00",
+  "id": "f8abb8942bb84e0a",
+  "titulo_norm": "massa aseguró que el peronismo irá unido a las elecciones",
+  "resumen": "Durante su visita a Misiones, Sergio Massa se reunió con el gobernador Hugo Passalacqua, recorrió una chacra con productores de yerba, té y madera, y mantuvo encuentros con dirigentes del PJ y jóvenes. Habló sobre el escenario electoral y afirmó que el peronismo irá unido.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T16:18:54+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Mundo Gremial",
   "autor": "Mundo Gremial",
   "tipo": "nota",
