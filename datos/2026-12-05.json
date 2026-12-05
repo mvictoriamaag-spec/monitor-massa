@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "HolaSalta Noticias",
+  "autor": "HolaSalta Noticias",
+  "tipo": "nota",
+  "titulo": "Massa y Kicillof se posicionan ante la posible eliminación de las PASO",
+  "texto": "El Senado aprobó la suspensión de las PASO para 2027. Massa y Kicillof aceleran sus recorridas y estrategias para liderar la oposición frente al modelo de Javier Milei.",
+  "url": "https://holasalta.com/post/peronismo-massa-y-kicillof-intensifican-recorridas-ante-la-posible-eliminacion-de-las-paso/",
+  "publicado": "2026-12-05T21:17:43+00:00",
+  "id": "3769fe1e1b5d9492",
+  "titulo_norm": "massa y kicillof se posicionan ante la posible eliminación de las paso",
+  "resumen": "Tras la aprobación en el Senado de la suspensión de las PASO para 2027, Massa y Kicillof se posicionan y aceleran recorridas para liderar la oposición al modelo de Javier Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T21:34:32+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Prensa Digital",
   "autor": "La Prensa Digital",
@@ -62,6 +78,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-05T19:19:20+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Confirmado.com.ar",
+  "autor": "Confirmado.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa reunió al peronismo en un frente anti-Milei, pero no invitó a Kicillof y se reaviva la interna",
+  "texto": "Portal de Contenidos Corrientes, Paso de los Libres, República Argentina.",
+  "url": "https://www.confirmado.com.ar/vernota.asp?id_noticia=35528",
+  "publicado": "2026-12-05T16:42:10+00:00",
+  "id": "bfddc8755bfaab10",
+  "titulo_norm": "massa reunió al peronismo en un frente anti milei pero no invitó a kicillof y se reaviva la interna",
+  "resumen": "Massa reunió al peronismo en un frente opositor a Milei, pero dejó afuera a Kicillof, lo que reaviva las tensiones internas del espacio. La nota presenta a Massa como articulador político frente al gobierno.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T21:34:32+00:00"
  },
  {
   "plataforma": "interior",
