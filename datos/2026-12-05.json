@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Prensa Digital",
+  "autor": "La Prensa Digital",
+  "tipo": "nota",
+  "titulo": "Juan Andreotti, el elegido de Massa para suceder a Kicillof",
+  "texto": "Fiel a su mentor, el jefe comunal desplegó un “plan platita” en su comuna y le dio un bono de fin de año de $ 1 millón a los municipales, por decisión propia y no por iniciativa gremial.",
+  "url": "https://www.laprensa.com.ar/Juan-Andreotti-el-elegido-de-Massa-para-suceder-a-Kicillof-578526.note.aspx",
+  "publicado": "2026-12-05T21:09:59+00:00",
+  "id": "939490b93564343e",
+  "titulo_norm": "juan andreotti el elegido de massa para suceder a kicillof",
+  "resumen": "Nota que presenta a Juan Andreotti como el elegido de Massa para suceder a Kicillof. El jefe comunal, fiel a su mentor, impulsó un “plan platita” y otorgó a los municipales un bono de fin de año de $1 millón por decisión propia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T21:19:30+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
