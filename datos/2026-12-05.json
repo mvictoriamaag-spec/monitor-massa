@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Mundo Gremial",
+  "autor": "Mundo Gremial",
+  "tipo": "nota",
+  "titulo": "Massa, Kicillof, Zamora: los nombres de una lista de síntesis del peronismo",
+  "texto": "Por Juan Manuel 'Pipo' Aravena | Peronismo. Elecciones 2027.",
+  "url": "https://mundogremial.com/massa-kicillof-zamora-los-nombres-de-una-lista-de-sintesis-del-peronismo/",
+  "publicado": "2026-12-05T12:59:28+00:00",
+  "id": "f2e1136e8904e2e8",
+  "titulo_norm": "massa kicillof zamora los nombres de una lista de síntesis del peronismo",
+  "resumen": "Nota que menciona a Sergio Massa junto a Kicillof y Zamora como nombres de una lista de síntesis del peronismo rumbo a las elecciones de 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T13:03:33+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "www.puntocapitalnoticias.com",
+  "autor": "www.puntocapitalnoticias.com",
+  "tipo": "nota",
+  "titulo": "Kicillof y Massa intensifican sus recorridas por el país y empiezan a medir fuerzas rumbo a 2027",
+  "texto": "El gobernador bonaerense profundizó sus críticas al Gobierno nacional durante una visita a Santa Fe, mientras el líder del Frente Renovador se reunió con productores yerbateros en Misiones. Aunque ninguno confirmó una candidatura presidencial, un relevamiento del CELAG ubicó a Kicillof por encima de Massa entre los votantes opositores consultados. El peronismo comenzó a mover […]",
+  "url": "https://www.puntocapitalnoticias.com/kicillof-y-massa-intensifican-sus-recorridas-por-el-pais-y-empiezan-a-medir-fuerzas-rumbo-a-2027/",
+  "publicado": "2026-12-05T12:55:14+00:00",
+  "id": "b9c4a65112af5da2",
+  "titulo_norm": "kicillof y massa intensifican sus recorridas por el país y empiezan a medir fuerzas rumbo a 2027",
+  "resumen": "Nota que compara las recorridas de Kicillof y Massa rumbo a 2027: Kicillof criticó al Gobierno nacional en Santa Fe y Massa se reunió con productores yerbateros en Misiones. Un relevamiento del CELAG ubicó a Kicillof por encima de Massa entre votantes opositores.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T13:03:33+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Minutouno",
   "autor": "Minutouno",
