@@ -481,6 +481,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Massa aseguró que el peronismo llegará unido a las elecciones: “La competencia no significa división”",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VLTVPZldzLUduVHprLWtTbEN5SFJIbHIzaGRqbXl0WVhDQmlZZE5Hb2I3LU5VX0VmN3NmREdpdGVNM0ZPWmlsUWdfb212dVkwNEJyNkpRWWlFNmJZOVlTUkY1aE1Cbnd3MWpHTnRQZkRUdjRBeXZJ?oc=5",
+  "publicado": "2026-12-04T16:20:00+00:00",
+  "id": "2489aa2864ea94b6",
+  "titulo_norm": "massa aseguró que el peronismo llegará unido a las elecciones la competencia no significa división",
+  "resumen": "Sergio Massa declara que el peronismo llegará unido a las elecciones y que la competencia interna no significa división. Es una declaración propia del dirigente sobre la unidad del espacio de cara a los comicios.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T00:01:59+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia 1",
   "autor": "La Noticia 1",
   "tipo": "nota",
