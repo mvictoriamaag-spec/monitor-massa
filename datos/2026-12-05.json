@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "El Ancasti (Catamarca)",
+  "autor": "El Ancasti (Catamarca)",
+  "tipo": "nota",
+  "titulo": "Un simulacro de internas del peronismo ubicó a Axel Kicillof al frente con casi el 49% de los votos",
+  "texto": "La consulta realizada por la consultora CELAG reunió más de 26.000 respuestas y dejó al gobernador bonaerense por encima de Cristina Kirchner y Sergio Massa.",
+  "url": "https://www.elancasti.com.ar/politica-y-economia/un-simulacro-internas-del-peronismo-ubico-axel-kicillof-al-frente-casi-el-49-los-votos-n627432",
+  "publicado": "2026-12-05T16:00:00+00:00",
+  "id": "aeb8b164df93a27b",
+  "titulo_norm": "un simulacro de internas del peronismo ubicó a axel kicillof al frente con casi el 49 de los votos",
+  "resumen": "Nota sobre un simulacro de internas del peronismo realizado por la consultora CELAG, con más de 26.000 respuestas. Axel Kicillof aparece con casi el 49% de los votos, por encima de Cristina Kirchner y Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T16:03:59+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Diario Uno (Mendoza)",
   "autor": "Diario Uno (Mendoza)",
   "tipo": "nota",
