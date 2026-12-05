@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "Federico Otermín: “Si el peronismo no va unido, la gente no nos lo va a perdonar”",
+  "texto": "El jefe comunal analiza el vínculo entre Cristina Kirchner, Kicillof y Massa, y sostiene que no hay margen para una ruptura. Respecto de la Provincia, plantea que el próximo gobernador debe ser bonaerense y rechaza un posible desdoblamiento.",
+  "url": "https://www.pagina12.com.ar/2026/12/05/federico-otermin-si-el-peronismo-no-va-unido-la-gente-no-nos-lo-va-a-perdonar/",
+  "publicado": "2026-12-05T21:42:37+00:00",
+  "id": "c1bf9b926f0bd650",
+  "titulo_norm": "federico otermín si el peronismo no va unido la gente no nos lo va a perdonar",
+  "resumen": "El intendente Federico Otermín analiza el vínculo entre Cristina Kirchner, Kicillof y Sergio Massa, y sostiene que no hay margen para una ruptura del peronismo. Plantea que el próximo gobernador bonaerense debe ser bonaerense y rechaza un posible desdoblamiento electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T21:49:45+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "» Cholila Online",
+  "autor": "» Cholila Online",
+  "tipo": "nota",
+  "titulo": "Sergio Massa y Axel Kicillof aceleran sus agendas rumbo a 2027",
+  "texto": "Sergio Massa y Axel Kicillof aceleran sus agendas rumbo a 2027 mientras crece la tensión en el peronismo por el liderazgo.",
+  "url": "https://cholilaonline.ar/2026/12/sergio-massa-y-axel-kicillof-aceleran-sus-agendas.html",
+  "publicado": "2026-12-05T21:33:39+00:00",
+  "id": "1f91061e7feed5e9",
+  "titulo_norm": "sergio massa y axel kicillof aceleran sus agendas rumbo a 2027",
+  "resumen": "Nota que señala que Sergio Massa y Axel Kicillof aceleran sus agendas rumbo a 2027, mientras crece la tensión en el peronismo por el liderazgo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T21:49:45+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "HolaSalta Noticias",
   "autor": "HolaSalta Noticias",
