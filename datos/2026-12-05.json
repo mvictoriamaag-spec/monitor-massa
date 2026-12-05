@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "José Ignacio de Mendiguren cruzó a Javier Milei por su discurso sobre la decadencia argentina",
+  "texto": "En diálogo con el canal, rebatió las críticas al rol del Estado y recordó los hitos del modelo fabril previo al golpe militar, al advertir que el plan libertario deteriora gravemente los ingresos.",
+  "url": "https://www.pagina12.com.ar/2026/12/05/jose-ignacio-de-mendiguren-cruzo-a-javier-milei-por-su-discurso-sobre-la-decadencia-argentina/",
+  "publicado": "2026-12-05T19:16:18+00:00",
+  "id": "216933fa1d87452d",
+  "titulo_norm": "josé ignacio de mendiguren cruzó a javier milei por su discurso sobre la decadencia argentina",
+  "resumen": "José Ignacio de Mendiguren responde a Javier Milei en una entrevista televisiva: rebate sus críticas al rol del Estado, recuerda el modelo fabril previo al golpe militar y advierte que el plan libertario deteriora los ingresos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-05T19:34:19+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Radio Gabal",
   "autor": "Radio Gabal",
