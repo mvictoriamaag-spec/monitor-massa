@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Expreso News",
+  "autor": "Expreso News",
+  "tipo": "nota",
+  "titulo": "En Misiones, Sergio Massa aseguró que el peronismo llegará unido a las elecciones, con o sin PASO",
+  "texto": "En un encuentro en Misiones, el líder del Frente Renovador, Sergio Massa planteó la necesidad de construir una coalición opositora más amplia para",
+  "url": "https://expresonews.com/nota/8521/en-misiones-sergio-massa-aseguro-que-el-peronismo-llegara-unido-a-las-elecciones-con-o-sin-paso/",
+  "publicado": "2026-12-06T16:07:30+00:00",
+  "id": "930b116a6cc20e25",
+  "titulo_norm": "en misiones sergio massa aseguró que el peronismo llegará unido a las elecciones con o sin paso",
+  "resumen": "Sergio Massa, líder del Frente Renovador, habló en un encuentro en Misiones y aseguró que el peronismo llegará unido a las elecciones, con o sin PASO. Planteó la necesidad de construir una coalición opositora más amplia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T18:22:07+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Enterate Noticias",
   "autor": "Enterate Noticias",
   "tipo": "nota",
