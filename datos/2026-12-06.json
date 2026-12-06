@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Nuevos Papeles",
+  "autor": "Nuevos Papeles",
+  "tipo": "nota",
+  "titulo": "Carlos Kikuchi confiesa el apoyo de Massa a Milei: \"Si no cerrábamos con el peronismo, no ganábamos\"",
+  "texto": "Carlos Kikuchi aseguró que el peronismo le dio fiscalización y apoyo logístico a La Libertad Avanza en las elecciones generales. También dijo que el acuerdo con Mauricio Macri fue “el error fundacional” del Gobierno. El dirigente libertario, hoy alejado del círculo íntimo de poder, confirmó uno de los rumores más repetidos de la campaña presidencial […]",
+  "url": "https://nuevospapeles.com/nota/carlos-kikuchi-confiesa-el-apoyo-de-massa-a-milei-si-no-cerrabamos-con-el-peronismo-no-ganabamos/",
+  "publicado": "2026-12-06T14:11:06+00:00",
+  "id": "7b6a5b22d690c356",
+  "titulo_norm": "carlos kikuchi confiesa el apoyo de massa a milei si no cerrábamos con el peronismo no ganábamos",
+  "resumen": "Carlos Kikuchi sostiene que el peronismo, con Massa, dio fiscalización y apoyo logístico a La Libertad Avanza en las elecciones generales, y que el acuerdo con Macri fue \"el error fundacional\" del Gobierno.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T14:21:39+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "HoyMercedes",
+  "autor": "HoyMercedes",
+  "tipo": "nota",
+  "titulo": "Sabrina Selva afirmó que financiar a universidades y al sector de discapacidad no afectaría el superávit",
+  "texto": "La diputada nacional mercedina Sabrina Selva cuestionó los argumentos del Gobierno nacional sobre el impacto fiscal del financiamiento universitario y de las",
+  "url": "https://www.hoymercedes.com.ar/principal/2026/12/06/sabrina-selva-afirmo-que-financiar-a-universidades-y-al-sector-de-discapacidad-no-afectaria-el-superavit/",
+  "publicado": "2026-12-06T13:52:00+00:00",
+  "id": "7578d0d1e5d9ca79",
+  "titulo_norm": "sabrina selva afirmó que financiar a universidades y al sector de discapacidad no afectaría el superávit",
+  "resumen": "La diputada nacional Sabrina Selva cuestiona los argumentos del Gobierno sobre el impacto fiscal del financiamiento universitario y del sector de discapacidad, y sostiene que no afectaría el superávit.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T14:21:39+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia 1",
   "autor": "La Noticia 1",
   "tipo": "nota",
