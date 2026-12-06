@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "C5N",
+  "autor": "C5N",
+  "tipo": "nota",
+  "titulo": "Elecciones 2027: frente \"anti-Milei\" o \"gran frente amplio\"",
+  "texto": "Cómo armar un frente que traduzca acuerdos parlamentarios en electorales sin perder identidad es la pregunta del peronismo por estas horas. \"El peronismo nunca fue anti nada y siempre buscó ser la alternativa que mejore la vida\", le sintetizaron a C5N. Massa y el peronismo muestran amplitud. Milei y el Gobierno dan por hecho que bajan las PASO, pero el final está abierto. Nadie se la juega con un poroteo. Hay espacio para las sorpresas en las tres semanas que le quedan al 2026.",
+  "url": "https://www.c5n.com/politica/elecciones-2027-frente-anti-milei-o-gran-frente-amplio-n256214",
+  "publicado": "2026-12-06T03:07:00+00:00",
+  "id": "f62ed61ece6d87e7",
+  "titulo_norm": "elecciones 2027 frente anti milei o gran frente amplio",
+  "resumen": "Nota de C5N sobre el debate del peronismo para 2027: cómo armar un frente anti-Milei sin perder identidad. Menciona que Massa y el peronismo muestran amplitud, y que el escenario electoral sigue abierto con las PASO en discusión.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T03:20:14+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Ámbito",
   "autor": "Ámbito",
   "tipo": "nota",
