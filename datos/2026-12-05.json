@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "Encuentro en Chascomús: Sergio Massa y la oportunidad de una foto opositora con Raúl Alfonsín como puente",
+  "texto": "El intendente massista Gastón reunirá a peronistas y radicales para homenajear al expresidente. Kicillof enviará un delegado: su ausencia puede darle centralidad al tigrense.",
+  "url": "https://www.letrap.com.ar/encuentro-chascomus-sergio-massa-y-la-oportunidad-una-foto-opositora-raul-alfonsin-como-puente-n5428785",
+  "publicado": "2026-12-06T00:41:00+00:00",
+  "id": "84649276b5f9cf07",
+  "titulo_norm": "encuentro en chascomús sergio massa y la oportunidad de una foto opositora con raúl alfonsín como puente",
+  "resumen": "Nota sobre un encuentro en Chascomús donde el intendente massista Gastón reunirá a peronistas y radicales para homenajear a Raúl Alfonsín. Sergio Massa aparece como posible protagonista de una foto opositora; la ausencia de Kicillof, que enviará un delegado, podría darle centralidad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T05:05:31+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
   "tipo": "nota",
