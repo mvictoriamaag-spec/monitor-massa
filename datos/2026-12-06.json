@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Massa visitó Misiones, se reunió con yerbateros y cuestionó la desregulación del sector",
+  "texto": "Durante su visita a Posadas, el referente del Frente Renovador dialogó con pequeños y medianos productores que advirtieron que trabajan a pérdida por los bajos valores de la hoja verde y la caída del…",
+  "url": "https://flipr.com.ar/buenos-aires/bsasnoticia/massa-visito-misiones-se-reunio-con-yerbateros-y-cuestiono-la-desregulacion-del-sector/",
+  "publicado": "2026-12-06T04:10:54+00:00",
+  "id": "457695b8469616f4",
+  "titulo_norm": "massa visitó misiones se reunió con yerbateros y cuestionó la desregulación del sector",
+  "resumen": "Sergio Massa visitó Posadas y se reunió con yerbateros, pequeños y medianos productores que advirtieron que trabajan a pérdida por los bajos precios de la hoja verde. Massa cuestionó la desregulación del sector.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T06:05:33+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "C5N",
   "autor": "C5N",
