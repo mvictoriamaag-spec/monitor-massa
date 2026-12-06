@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Tiempo Argentino",
+  "autor": "Tiempo Argentino",
+  "tipo": "nota",
+  "titulo": "Kicillof espera la definición de las PASO y Massa arma una nueva foto transversal",
+  "texto": "Cerca del gobernador dicen que, hasta que no defina el futuro de las primarias, no tiene sentido una nueva cumbre del PJ. El tigrense estará en Chascomús con un amplio abanico.",
+  "url": "https://www.tiempoar.com.ar/ta_article/kicillof-espera-la-definicion-de-las-paso-y-massa-arma-una-nueva-foto-transversal/",
+  "publicado": "2026-12-06T00:45:15+00:00",
+  "id": "b56e51db0c4eb32c",
+  "titulo_norm": "kicillof espera la definición de las paso y massa arma una nueva foto transversal",
+  "resumen": "Cerca de Kicillof sostienen que, hasta definir el futuro de las PASO, no tiene sentido una nueva cumbre del PJ. Massa, en cambio, estará en Chascomús con un amplio abanico y arma una nueva foto transversal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T01:20:01+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
   "tipo": "nota",
