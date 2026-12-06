@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Los Primeros TV",
+  "autor": "Los Primeros TV",
+  "tipo": "nota",
+  "titulo": "La interna entre Kicillof y el eje Massa-La Cámpora sigue abierta en la carrera hacia 2027",
+  "texto": "El dirigente del Frente Renovador recorrió Misiones y volvió a reclamar una candidatura legitimada por la participación. El gobernador bonaerense profundiza su agenda política y busca ampliar sus vínculos nacionales e internacionales. Sin PASO, la discusión por el mecanismo para elegir al candidato puede complicar un acuerdo de unidad.",
+  "url": "https://www.losprimeros.tv/politica/la-interna-entre-kicillof-y-el-eje-massa-la-campora-sigue-abierta-en-la-carrera-hacia-2027_a6b15626521b373160b708211",
+  "publicado": "2026-12-06T13:29:33+00:00",
+  "id": "3ede42954e850d23",
+  "titulo_norm": "la interna entre kicillof y el eje massa la cámpora sigue abierta en la carrera hacia 2027",
+  "resumen": "Nota sobre la interna entre Kicillof y el eje Massa-La Cámpora rumbo a 2027. Relata que el dirigente del Frente Renovador recorrió Misiones y reclamó una candidatura legitimada por la participación, mientras la falta de PASO complica la unidad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T20:52:22+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia 1",
   "autor": "La Noticia 1",
   "tipo": "nota",
