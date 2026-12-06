@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia 1",
+  "autor": "La Noticia 1",
+  "tipo": "nota",
+  "titulo": "Javier Gastón explicó por qué Kicillof no estará en el acto de Alfonsín en Chascomús y confirmó la presencia de Massa",
+  "texto": "La casa del ex presidente será escenario de un encuentro político que reunirá a dirigentes de distintos sectores del peronismo y el radicalismo. La actividad se realizará el próximo 10 de diciembre, en el marco del aniversario de la recuperación democrática.",
+  "url": "https://www.lanoticia1.com/noticia/javier-gaston-explico-por-que-kicillof-no-estara-en-el-acto-de-alfonsin-en-chascomus-y-confirmo-la-presencia-de-massa",
+  "publicado": "2026-12-06T12:20:54+00:00",
+  "id": "1637a9ff44a28508",
+  "titulo_norm": "javier gastón explicó por qué kicillof no estará en el acto de alfonsín en chascomús y confirmó la presencia de massa",
+  "resumen": "Javier Gastón explica la ausencia de Kicillof en el acto en la casa de Alfonsín en Chascomús y confirma la presencia de Massa. El encuentro, el 10 de diciembre, reunirá a dirigentes del peronismo y el radicalismo por el aniversario de la recuperación democrática.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T12:36:22+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
