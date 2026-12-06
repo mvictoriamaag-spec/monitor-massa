@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Despertar Entrerriano",
+  "autor": "Despertar Entrerriano",
+  "tipo": "nota",
+  "titulo": "Massa anticipó que el peronismo irá unido a las elecciones de 2027",
+  "texto": "Sergio Massa reapareció en la escena política con un mensaje sobre el futuro del peronismo. Durante una visita a Misiones, donde se reunió con el gobernador Hugo Passalacqua, aseguró que el espacio competirá unido en las elecciones de 2027.",
+  "url": "https://despertarentrerriano.com/massa-anticipo-que-el-peronismo-ira-unido-a-las-elecciones-de-2027/",
+  "publicado": "2026-12-06T11:35:32+00:00",
+  "id": "8d0731e6148df96e",
+  "titulo_norm": "massa anticipó que el peronismo irá unido a las elecciones de 2027",
+  "resumen": "Sergio Massa reaparece en la escena política con un mensaje sobre el futuro del peronismo: aseguró, durante una visita a Misiones junto al gobernador Hugo Passalacqua, que el espacio competirá unido en 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T11:51:31+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "diariolavanguardia.com",
   "autor": "diariolavanguardia.com",
   "tipo": "nota",
