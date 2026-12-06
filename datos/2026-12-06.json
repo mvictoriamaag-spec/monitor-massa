@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Enterate Noticias",
+  "autor": "Enterate Noticias",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel reclamó una interna abierta en el peronismo y elogió a Sergio Massa: “Está muy preparado”",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa3ZGWlVTRE1FOE9kUjk5eS1QNnYzY3E1a1RadFpZbG1hSVl0enRvSHcxM1ZzdFpncGpISG9hM0N3MC16STF4RVhVLUcyYnVITGJQei0yZDNzQmItMVRLMUdkTmNtQUdVVlNYNWJZQVREeWQxejFvdVhydWJVbWd3WXNhemJlbW5tNlFPbDR3Y3ZwVHRNSDNDU00wT24wQzBaVmhtMjVqQkpleWNFZW5rSFR5RHVsM1BicUN5TUIwWS14VE1MX0FLSjFCdWptWTVEV2JHVlBQcXBMWFJPZll0Y19PZw?oc=5",
+  "publicado": "2026-12-06T14:52:25+00:00",
+  "id": "421ce405416acb42",
+  "titulo_norm": "guillermo michel reclamó una interna abierta en el peronismo y elogió a sergio massa está muy preparado",
+  "resumen": "Guillermo Michel, dirigente del Frente Renovador, reclamó una interna abierta en el peronismo y elogió a Sergio Massa, a quien describió como “muy preparado”.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T15:06:50+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
