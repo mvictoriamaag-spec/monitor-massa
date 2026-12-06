@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "EQSnotas",
+  "autor": "EQSnotas",
+  "tipo": "nota",
+  "titulo": "Elecciones 2027: El Frente Renovador y Chubut Somos Todos proponen internas si no hay acuerdo para definir candidaturas",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOXdsaFJGREpQeHdKdGtRVEtEQnQybm05SzZVaWtGQnl2akVHcWxZYllmRWN3Mm1wQTQ1aHNGU1luTFVGY0I4WHdXMVZvVmhsaW90eTk0T1dQRkdZQlYzZnhidGJlMmR1ODNiSFRLS21WNlB4RzNkTm16MGZIQWg3a3B2SmFjYzg3NV9hcUNmUGdIVmxzNVdtbFVDbDI1VU5VdFJmaFFWVHhzR3NpZG1OTklsY1F5V2lZSVZ6bndoWDY4X0duUThmWGp4WWFoWDNVT055c1JFaDNrOEdpbWdGVFFGdmlVUS1faTRFS3NhbDFld9IBgAJBVV95cUxOOGpDN1NUYTZOZTlRUVNscEdCNlR1WjlqYktXN180WnRpRGlldEVfOGlGekdaYXlHc09hdmlMVzhiSmZtSl9seGY0N0J6cGt0S1gzSjFaS0ZDcVdfU3d5bnZOQXJsSWg5UVZ2NWRuVDlnQmwtcDVjQ0VBVUdkSnlvcU1nTzVQUUhxcUNUaWRNZE56b1dPdldNb0tpanM3OUdfMTVBVG8tRlVKWDZaSzAwTHRGZmtJZHhXcmJnUm82aDdWN282cVdkY2hBZnh2dUJFZmFJX0ZCSjJqb1NiSzJ5cDNOT000MXhZY2RJX2FHbzBqaUJoMC0tano1LXFTNUdK?oc=5",
+  "publicado": "2026-12-06T21:10:00+00:00",
+  "id": "989614445b85e839",
+  "titulo_norm": "elecciones 2027 el frente renovador y chubut somos todos proponen internas si no hay acuerdo para definir candidaturas",
+  "resumen": "El Frente Renovador y Chubut Somos Todos proponen realizar internas para definir candidaturas de cara a las elecciones de 2027 si no logran un acuerdo. La nota refleja una propuesta conjunta del espacio massista.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T22:22:49+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "elconurbano.com.ar",
   "autor": "elconurbano.com.ar",
   "tipo": "nota",
