@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "diariolavanguardia.com",
+  "autor": "diariolavanguardia.com",
+  "tipo": "nota",
+  "titulo": "CFK, Axel Kicillof, Sergio Massa y otros referentes del PJ celebraron el triunfo electoral de Lula da Silva",
+  "texto": "CFK, Axel Kicillof, Sergio Massa y otros referentes del PJ celebraron el triunfo electoral de Lula da Silva - La ex mandataria fue una de las primeras que destacó el resultado del balotaje, donde el presidente reelecto venció a Flávio Bolsonaro. “Supo despertar en sus compatriotas sentimiento y sentido para ganar esta batalla”, remarcó. El resto de los mensajes | Diario La Vanguardia",
+  "url": "https://www.diariolavanguardia.com/nacionales/20520-cfk-axel-kicillof-sergio-massa-y-otros-referentes-del-pj-celebraron-el-triunfo-electoral-de-lula-da-silva/",
+  "publicado": "2026-12-06T07:52:38+00:00",
+  "id": "c1560ed9e5b822e0",
+  "titulo_norm": "cfk axel kicillof sergio massa y otros referentes del pj celebraron el triunfo electoral de lula da silva",
+  "resumen": "CFK, Axel Kicillof, Sergio Massa y otros referentes del PJ celebraron el triunfo de Lula da Silva en el balotaje frente a Flávio Bolsonaro. La expresidenta fue una de las primeras en destacar el resultado.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T11:21:15+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Flipr.news",
   "autor": "Flipr.news",
   "tipo": "nota",
