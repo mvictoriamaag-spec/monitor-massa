@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "EL FUERTE DIARIO",
+  "autor": "EL FUERTE DIARIO",
+  "tipo": "nota",
+  "titulo": "Ausencia del gobernador Kicillof - Preocupación de sectores radicales por cariz massista del acto en el que entregarán las llaves de la casa de Raúl Alfonsín",
+  "texto": "Las llaves de la casa en la que vivió el expresidente Raúl Alfonsín, en la esquina de Cramer y Mitre, serán entregadas al Municipio de Chascomús el jueves 10 de diciembre. El acto tendrá [...]",
+  "url": "https://elfuertediario.com.ar/ausencia-del-gobernador-kicillof-preocupacion-de-sectores-radicales-por-cariz-massista-del-acto-en-el-que-entregaran-las-llaves-de-la-casa-de-raul-alfonsin/",
+  "publicado": "2026-12-06T02:05:38+00:00",
+  "id": "268bcb01b202d5f8",
+  "titulo_norm": "ausencia del gobernador kicillof preocupación de sectores radicales por cariz massista del acto en el que entregarán las",
+  "resumen": "Nota sobre la preocupación de sectores radicales por el carácter massista del acto del jueves 10 de diciembre en Chascomús, donde se entregarán las llaves de la casa de Raúl Alfonsín al Municipio, con la ausencia del gobernador Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T02:20:08+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Tiempo Argentino",
   "autor": "Tiempo Argentino",
