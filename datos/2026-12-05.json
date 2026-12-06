@@ -241,6 +241,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Lisboa Secreta",
+  "autor": "Lisboa Secreta",
+  "tipo": "nota",
+  "titulo": "La panadería Massa Mãe de Benfica se niega a cortar el pan recién hecho",
+  "texto": "Echa un vistazo al vídeo de la panadería artesanal Massa Mãe, en Benfica. Con molienda propia y hornadas continuas, el pan sale recién horneado todo el día y nunca se corta en la tienda.",
+  "url": "https://lisboasecreta.co/es/la-panaderia-massa-mae-de-benfica-se-niega-a-cortar-el-pan-recien-hecho/",
+  "publicado": "2026-12-05T18:21:19+00:00",
+  "id": "39617e66481bf1e4",
+  "titulo_norm": "la panadería massa m e de benfica se niega a cortar el pan recién hecho",
+  "resumen": "Nota de Lisboa Secreta sobre la panadería artesanal Massa Mãe, en Benfica (Lisboa), que muestra un video de su pan recién horneado y su política de no cortarlo. El nombre coincide con Massa, pero no hay relación con Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T07:50:54+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Confirmado.com.ar",
   "autor": "Confirmado.com.ar",
   "tipo": "nota",
