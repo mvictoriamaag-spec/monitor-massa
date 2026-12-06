@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Red43",
+  "autor": "Red43",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de cara a 2027",
+  "texto": "Los dos espacios políticos confirmaron la continuidad de un acuerdo que mantienen desde hace ocho años y convocaron a otros sectores de la oposición a construir un frente electoral para las próximas elecciones provinciales.",
+  "url": "https://www.red43.com.ar/nota/2026-12-6-19-47-19-el-frente-renovador-y-chubut-somos-todos-ratificaron-su-alianza-de-cara-a-2027",
+  "publicado": "2026-12-06T22:49:24+00:00",
+  "id": "f4038176665acbdf",
+  "titulo_norm": "el frente renovador y chubut somos todos ratificaron su alianza de cara a 2027",
+  "resumen": "El Frente Renovador y Chubut Somos Todos confirmaron la continuidad de su alianza, vigente desde hace ocho años, de cara a 2027. Convocaron a otros sectores de la oposición a armar un frente electoral para las próximas elecciones provinciales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T23:22:48+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "EQSnotas",
   "autor": "EQSnotas",
   "tipo": "nota",
