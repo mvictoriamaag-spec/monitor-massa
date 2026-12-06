@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "elDiarioAR.com",
+  "autor": "elDiarioAR.com",
+  "tipo": "nota",
+  "titulo": "Massa le suelta la mano al \"fantasma\" de Rovira y Misiones empieza a discutir su sucesión",
+  "texto": "El exministro de Economía visitó la provincia mesopotámica para celebrar la caída de quien alguna vez fuera su aliado. El gobernador Passalacqua hace equilibrio mientras intenta convencer al electorado de que, su ruptura con el otrora mandamás, supone algo más que un recambio de nombres.",
+  "url": "https://www.eldiarioar.com/politica/massa-le-suelta-mano-fantasma-rovira-misiones-empieza-discutir-sucesion_1_13717857.html",
+  "publicado": "2026-12-06T03:02:41+00:00",
+  "id": "ea0d98229311d86e",
+  "titulo_norm": "massa le suelta la mano al fantasma de rovira y misiones empieza a discutir su sucesión",
+  "resumen": "Massa visitó Misiones para celebrar la caída de Rovira, quien fuera su aliado. El gobernador Passalacqua intenta convencer al electorado de que su ruptura con Rovira implica más que un recambio de nombres, mientras se discute la sucesión provincial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T03:35:14+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Ámbito",
   "autor": "Ámbito",
   "tipo": "nota",
