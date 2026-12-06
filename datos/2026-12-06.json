@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "El dilema de Kicillof: sin PASO no hay paraíso",
+  "texto": "El gobernador recalcula su estrategia ante la posible suspensión de las primarias. El papel de Cristina Kirchner y Massa. Leer más",
+  "url": "https://www.perfil.com/politica/el-dilema-de-kicillof-sin-paso-no-hay-paraiso-aXbaG3o0P4P1",
+  "publicado": "2026-12-06T12:12:00+00:00",
+  "id": "f21ebe508bc5035b",
+  "titulo_norm": "el dilema de kicillof sin paso no hay paraíso",
+  "resumen": "Perfil analiza el dilema de Axel Kicillof, que recalcula su estrategia ante la posible suspensión de las PASO. La nota menciona el papel de Cristina Kirchner y de Sergio Massa en ese escenario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T12:21:27+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Despertar Entrerriano",
   "autor": "Despertar Entrerriano",
