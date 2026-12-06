@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "Una jornada de memoria y resistencia frente al domicilio de Cristina Kirchner",
+  "texto": "El intendente de Lomas de Zamora analiza el vínculo entre CFK, Kicillof y Massa y descarta una ruptura. Plantea que el próximo gobernador debe ser bonaerense y rechaza un desdoblamiento.",
+  "url": "https://www.pagina12.com.ar/2026/12/06/una-jornada-de-memoria-y-resistencia-frente-al-domicilio-de-cristina-kirchner/",
+  "publicado": "2026-12-06T00:33:07+00:00",
+  "id": "b5147b5be7d0a643",
+  "titulo_norm": "una jornada de memoria y resistencia frente al domicilio de cristina kirchner",
+  "resumen": "El intendente de Lomas de Zamora analiza el vínculo entre Cristina Kirchner, Kicillof y Sergio Massa, y descarta una ruptura entre ellos. Sostiene que el próximo gobernador debe ser bonaerense y rechaza el desdoblamiento electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-06T00:48:27+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "La Política Online",
   "autor": "La Política Online",
   "tipo": "nota",
