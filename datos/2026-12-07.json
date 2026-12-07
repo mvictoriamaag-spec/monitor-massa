@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "Midieron a Milei, Bullrich, Kicillof y Massa de cara a 2027: la encuesta que agita las internas de LLA y el peronismo",
+  "texto": "Un relevamiento nacional de DC Consultores midió la imagen y el capital electoral de los principales dirigentes políticos y reveló qué factor podría favorecer a Kicillof en la disputa por la Casa Rosada.",
+  "url": "https://www.cronista.com/economia-politica/midieron-a-milei-bullrich-kicillof-y-massa-de-cara-a-2027-la-encuesta-que-agita-las-internas-de-lla-y-el-peronismo/",
+  "publicado": "2026-12-07T19:04:22+00:00",
+  "id": "df9672d264a6d060",
+  "titulo_norm": "midieron a milei bullrich kicillof y massa de cara a 2027 la encuesta que agita las internas de lla y el peronismo",
+  "resumen": "Encuesta nacional de DC Consultores que mide la imagen y el capital electoral de Milei, Bullrich, Kicillof y Massa de cara a 2027. Señala qué factor podría favorecer a Kicillof en la disputa presidencial, en medio de las internas de LLA y el peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T19:10:26+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
   "tipo": "nota",
