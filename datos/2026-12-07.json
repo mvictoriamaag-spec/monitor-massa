@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "INFOBER",
+  "autor": "INFOBER",
+  "tipo": "nota",
+  "titulo": "Massa respaldó a Passalacqua y Criticó las políticas de Milei",
+  "texto": "La semana pasada, Sergio Massa pasó por Misiones y respaldó al gobernador Hugo Passalacqua. Además cuestionó a quienes, según afirmó, todavía pretenden condicionar las decisiones de gobierno desde …",
+  "url": "https://infoberdigital.com/2026/12/07/massa-respaldo-a-passalacqua-y-critico-las-politicas-de-milei/",
+  "publicado": "2026-12-07T13:55:22+00:00",
+  "id": "59b957e0cf311652",
+  "titulo_norm": "massa respaldó a passalacqua y criticó las políticas de milei",
+  "resumen": "Sergio Massa visitó Misiones, respaldó al gobernador Hugo Passalacqua y cuestionó a quienes, según él, pretenden condicionar las decisiones de gobierno. También criticó las políticas de Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T14:09:37+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
