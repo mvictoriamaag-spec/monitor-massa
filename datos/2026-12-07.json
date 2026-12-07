@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "LA17",
+  "autor": "LA17",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador y Chusoto ratifican su alianza en Chubut de cara a 2027",
+  "texto": "",
+  "url": "https://lu17.com/contenido/160830/el-frente-renovador-y-chusoto-ratifican-su-alianza-en-chubut-de-cara-a-2027",
+  "publicado": "2026-12-07T14:20:00+00:00",
+  "id": "a21aa22444355231",
+  "titulo_norm": "el frente renovador y chusoto ratifican su alianza en chubut de cara a 2027",
+  "resumen": "Noticia que informa que el Frente Renovador ratifica su alianza con Chusoto en Chubut de cara a las elecciones de 2027. Muestra la coalición del espacio massista en esa provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T14:39:46+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
