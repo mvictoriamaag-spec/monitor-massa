@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "El PJ de Entre Ríos irá a internas en febrero de 2027 en una disputa que anticipará la puja nacional",
+  "texto": "El peronismo entrerriano da por hecho que no habrá PASO y que las elecciones provinciales serán en junio. Por eso convocó a internas el 21 de febrero. Hasta el momento, habrá dos candidatos a la gobernación: un massista y otro que se recuesta en Axel Kicillof",
+  "url": "https://www.infobae.com/politica/2026/12/07/el-pj-de-entre-rios-ira-a-internas-en-febrero-de-2027-en-una-disputa-que-anticipara-la-puja-nacional/",
+  "publicado": "2026-12-07T18:32:19+00:00",
+  "id": "fc1f0c8c1cf694ad",
+  "titulo_norm": "el pj de entre ríos irá a internas en febrero de 2027 en una disputa que anticipará la puja nacional",
+  "resumen": "El PJ de Entre Ríos convocó a internas para el 21 de febrero de 2027, al no haber PASO y prever elecciones provinciales en junio. Habrá dos candidatos a gobernador: uno massista y otro que se apoya en Axel Kicillof, anticipando la disputa nacional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T18:55:19+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
   "tipo": "nota",
