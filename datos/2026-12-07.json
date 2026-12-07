@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Crónica",
+  "autor": "Diario Crónica",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador y Chubut Somos Todos ratifican su alianza camino a 2027",
+  "texto": "Con ocho años de construcción política compartida, ambos espacios ratificaron la continuidad de su acuerdo y convocarán a las fuerzas de la oposición para avanzar en un frente electoral más amplio. Tienen dirigentes y candidatos propios en carrera, pero plantean que las diferencias deberán resolverse democráticamente, incluso a través de internas.",
+  "url": "https://www.diariocronica.com.ar/noticias/2026/12/07/182045-el-frente-renovador-y-chubut-somos-todos-ratifican-su-alianza-camino-a-2027",
+  "publicado": "2026-12-07T17:36:10+00:00",
+  "id": "a322f667c7b0e44d",
+  "titulo_norm": "el frente renovador y chubut somos todos ratifican su alianza camino a 2027",
+  "resumen": "El Frente Renovador y Chubut Somos Todos ratificaron su alianza de ocho años y convocarán a la oposición a un frente electoral más amplio camino a 2027. Reconocen que tienen candidatos propios y que las diferencias se resolverán democráticamente, incluso con internas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T18:25:11+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
