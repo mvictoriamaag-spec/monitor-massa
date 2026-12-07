@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Milei desafía a Kicillof en Pilar y Massa encabeza un acto en Chascomus con guiño radical",
+  "texto": "Las dos actividades coincidirán el 10 de diciembre, a 43 años de la recuperación democrática y en el tercer aniversario de la asunción de Milei. Leer más",
+  "url": "https://www.perfil.com/politica/milei-desafia-a-kicillof-en-pilar-y-massa-encabeza-un-acto-en-chascomus-con-guino-radical-abMye9T7XXHO",
+  "publicado": "2026-12-07T16:30:03+00:00",
+  "id": "04e9089ad507a214",
+  "titulo_norm": "milei desafía a kicillof en pilar y massa encabeza un acto en chascomus con guiño radical",
+  "resumen": "Perfil informa que Massa encabeza un acto en Chascomús con un guiño radical, coincidiendo con una actividad de Milei en Pilar que desafía a Kicillof. Ambas serían el 10 de diciembre.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T16:39:57+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "LA17",
   "autor": "LA17",
