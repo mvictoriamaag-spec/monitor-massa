@@ -192,6 +192,22 @@
   "recolectado": "2026-12-06T18:22:07+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Análisis Digital",
+  "autor": "Análisis Digital",
+  "tipo": "nota",
+  "titulo": "Michel volvió a pedir una interna abierta para elegir el candidato del peronismo y resaltó la figura de Massa",
+  "texto": "El diputado nacional Guillermo Michel rechazó una definición de postulaciones “a dedo” y afirmó que el exministro evitó una caída anticipada del gobierno de Alberto Fernández. “Es una persona que está muy preparada”, sostuvo. Afirmó que el peronismo debe definir sus candidaturas mediante una competencia interna y destacó la preparación de Massa.",
+  "url": "https://www.analisisdigital.com.ar/nacionales/2026/12/06/michel-volvio-pedir-una-interna-abierta-para-elegir-el-candidato-del-peronismo-y-resalto-la-figura-de-massa",
+  "publicado": "2026-12-06T15:23:09+00:00",
+  "id": "1d0c0bbefde2607f",
+  "titulo_norm": "michel volvió a pedir una interna abierta para elegir el candidato del peronismo y resaltó la figura de massa",
+  "resumen": "El diputado Guillermo Michel rechaza definir candidaturas peronistas \"a dedo\" y pide una interna abierta. Destaca la preparación de Massa y afirma que evitó una caída anticipada del gobierno de Alberto Fernández.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T14:24:43+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Enterate Noticias",
   "autor": "Enterate Noticias",

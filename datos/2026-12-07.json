@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "Recuperar el anclaje social",
+  "texto": "Hay una reiteración de clamores por la unidad de los dirigentes peronistas, y más precisamente se habla de Kicillof, Massa, CFK y tal vez algún agregado de gobernadores y los más destacados legisladores nacionales. Esa tan solicitada mancomunión de los dirigentes tal vez sea solo una ficción de unidad e impida ver que existe una fractura en la base social del peronismo. Tema éste, de gravedad e importancia y que no lo resuelve la buena onda entre los mandamases formales del justicialismo",
+  "url": "https://www.pagina12.com.ar/2026/12/07/recuperar-el-anclaje-social/",
+  "publicado": "2026-12-07T14:14:06+00:00",
+  "id": "310a21b61773f6f1",
+  "titulo_norm": "recuperar el anclaje social",
+  "resumen": "Columna de opinión que cuestiona los llamados a la unidad de los dirigentes peronistas, entre ellos Kicillof, Massa y CFK. Sostiene que esa unidad sería una ficción que oculta una fractura en la base social del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T14:24:43+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "INFOBER",
   "autor": "INFOBER",
