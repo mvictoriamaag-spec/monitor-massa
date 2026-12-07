@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Primer Plano Online",
+  "autor": "Primer Plano Online",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini: \"el peronismo unido le gana a Milei\"",
+  "texto": "“Todo el Frente Renovador trabaja para que en el peronismo exista esa unidad de cara al 2027”, afirmó el diputado nacional del Frente Renovador.",
+  "url": "https://primerplanoonline.com.ar/para-sebastian-galmarini-hoy-todos-los-candidatos-de-un-peronismo-unido-le-ganan-a-milei/",
+  "publicado": "2026-12-07T08:18:22+00:00",
+  "id": "0afd55bfd387e794",
+  "titulo_norm": "sebastián galmarini el peronismo unido le gana a milei",
+  "resumen": "El diputado nacional Sebastián Galmarini afirma que todo el Frente Renovador trabaja para lograr la unidad del peronismo de cara a 2027, frente a Milei. Declaración propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T12:09:22+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "ACB",
   "autor": "ACB",
   "tipo": "nota",
