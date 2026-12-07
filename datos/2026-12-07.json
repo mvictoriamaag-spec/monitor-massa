@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "AySA: últimos 10 días de una creación de Kirchner, que perdió millones de la mano de los Massa y se equilibró con Milei",
+  "texto": "El Tesoro le giró más de US$13.400 millones; unos US$3600 millones, en los años de Malena Galmarini; la cobertura mejoró, pero el nuevo contrato tiene un compromiso de expansión más de 10 veces más lento que en los 90",
+  "url": "https://www.lanacion.com.ar/economia/aysa-ultimos-10-dias-de-una-creacion-de-kirchner-que-perdio-millones-de-la-mano-de-los-massa-y-se-nid07122026/",
+  "publicado": "2026-12-07T18:32:00+00:00",
+  "id": "95612019fab9a3d6",
+  "titulo_norm": "aysa últimos 10 días de una creación de kirchner que perdió millones de la mano de los massa y se equilibró con milei",
+  "resumen": "La Nación critica a AySA y atribuye a los Massa pérdidas millonarias, con unos US$3600 millones del Tesoro en años de Malena Galmarini. Reconoce mejoras en la cobertura, pero señala que la expansión prevista es diez veces más lenta que en los 90.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T18:40:22+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Crónica",
   "autor": "Diario Crónica",
