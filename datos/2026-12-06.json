@@ -64,6 +64,22 @@
   "recolectado": "2026-12-06T23:22:48+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "noticiasdebariloche.com.ar",
+  "autor": "noticiasdebariloche.com.ar",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel volvió a pedir una interna abierta",
+  "texto": "",
+  "url": "https://www.noticiasdebariloche.com.ar/guillermo-michel-volvio-a-pedir-una-interna-abierta-para-elegir-el-candidato-del-peronismo-y-resalto-la-figura-de-sergio-massa/",
+  "publicado": "2026-12-06T21:29:23+00:00",
+  "id": "f0174feb5dabbb8d",
+  "titulo_norm": "guillermo michel volvió a pedir una interna abierta",
+  "resumen": "Guillermo Michel, dirigente del Frente Renovador, volvió a reclamar una interna abierta para definir candidaturas dentro del espacio. La nota recoge su postura sobre la elección partidaria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T09:08:55+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "EQSnotas",
   "autor": "EQSnotas",
