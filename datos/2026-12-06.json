@@ -32,6 +32,22 @@
   "recolectado": "2026-12-07T02:23:06+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "El Chubut",
+  "autor": "El Chubut",
+  "tipo": "nota",
+  "titulo": "Chusoto y Frente Renovador ratificaron su alianza para las elecciones de marzo",
+  "texto": "El Frente Renovador Chubut y Chubut Somos Todos (Chusoto) oficializaron la ratificación de la alianza política y electoral que mantienen en la provincia desde hace ocho años. La definición se da en el marco del escenario abierto por el adelantamiento de las elecciones provinciales convocadas para el 21 de marzo, frente a lo cual ambos espacios acordaron convocar a una mesa de debate abierta al resto de las fuerzas políticas opositoras.",
+  "url": "https://www.elchubut.com.ar/regionales/2026-12-6-21-1-0-chusoto-y-frente-renovador-ratificaron-su-alianza-para-las-elecciones-de-marzo",
+  "publicado": "2026-12-07T00:01:00+00:00",
+  "id": "fc73aa621b84bcf7",
+  "titulo_norm": "chusoto y frente renovador ratificaron su alianza para las elecciones de marzo",
+  "resumen": "El Frente Renovador Chubut y Chusoto ratificaron su alianza política y electoral, vigente desde hace ocho años. La decisión se toma ante el adelantamiento de las elecciones provinciales al 21 de marzo, y ambos espacios convocarán a una mesa de debate con otras fuerzas opositoras.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T03:08:21+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Red43",
   "autor": "Red43",
@@ -334,6 +350,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-06T06:05:33+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Sergio Massa pasó por Misiones y marcó que el peronismo irá unido “con PASO o sin PASO”",
+  "texto": "Massa se muestra como candidato y fue hasta Misiones para reunirse con Passalaqua. El armado del peronismo y la suspensión de las PASO.",
+  "url": "https://flipr.com.ar/nacionales/politica/laletrachica/sergio-massa-paso-por-misiones-y-marco-que-el-peronismo-ira-unido-con-paso-o-sin-paso/",
+  "publicado": "2026-12-06T04:07:58+00:00",
+  "id": "ff622105eaea4f3e",
+  "titulo_norm": "sergio massa pasó por misiones y marcó que el peronismo irá unido con paso o sin paso",
+  "resumen": "Sergio Massa, que se muestra como candidato, visitó Misiones para reunirse con Passalaqua. Afirmó que el peronismo irá unido \"con PASO o sin PASO\", en medio del armado y la posible suspensión de las primarias.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T03:08:21+00:00"
  },
  {
   "plataforma": "nacional",
