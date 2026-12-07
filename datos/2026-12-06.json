@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "GUILLERMO MICHEL: «MILEI QUIERE LATINOAMERICANIZAR A LA ARGENTINA»",
+  "texto": "https://www.youtube.com/shorts/4ZVLdZngrV0 RADIO CON VOS 🎙️ PROGRAMACIÓN 2026 🔊 De lunes a viernes te acompañamos con: 🔹 6:00 a 8:00 VAMO A CALMARNO con DIEGO IGLESIAS 🔹 8:00 a 12:00 ¿Y AHORA QUIÉN…",
+  "url": "https://flipr.com.ar/nacionales/streaming/con-vos/guillermo-michel-milei-quiere-latinoamericanizar-a-la-argentina/",
+  "publicado": "2026-12-06T21:09:16+00:00",
+  "id": "0b490323d961b293",
+  "titulo_norm": "guillermo michel milei quiere latinoamericanizar a la argentina",
+  "resumen": "Entrevista a Guillermo Michel, dirigente del Frente Renovador, que afirma que Milei quiere latinoamericanizar a la Argentina. El texto disponible es sólo la programación de una radio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T00:07:54+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "elconurbano.com.ar",
   "autor": "elconurbano.com.ar",
   "tipo": "nota",
@@ -78,6 +94,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-06T21:22:36+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "HOY ROJAS",
+  "autor": "HOY ROJAS",
+  "tipo": "nota",
+  "titulo": "Día de la Militancia: actos disímiles de La Cámpora, el massismo en alianza federal y la estrategia de gestión de Kicillof",
+  "texto": "A un año de las elecciones nacionales, el arco peronista conmemorará la fecha con cónclaves fragmentados que exponen las tensiones internas del espacio. Mientras Máximo Kirchner encabezará un acto partidario en La Pampa y movilizaciones hacia el domicilio de Cristina Kirchner, el Frente Renovador sellará su convergencia con el Peronismo Federal en San Fernando, en tanto que el gobernador bonaerense optará por priorizar la gestión y concentrar su demostración de fuerza para el Día de la Soberanía en Punta Indio.",
+  "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52268",
+  "publicado": "2026-12-06T18:21:24+00:00",
+  "id": "51b1f7851708359d",
+  "titulo_norm": "día de la militancia actos disímiles de la cámpora el massismo en alianza federal y la estrategia de gestión de kicillof",
+  "resumen": "Nota sobre el Día de la Militancia y las tensiones internas del peronismo: actos separados de La Cámpora, el massismo que sella una alianza federal en San Fernando y Kicillof centrado en la gestión.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T00:07:54+00:00"
  },
  {
   "plataforma": "portal",
