@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Diario El Libertador de Corrientes",
+  "autor": "Diario El Libertador de Corrientes",
+  "tipo": "nota",
+  "titulo": "Milei intenta polarizar con Cristina, Massa y Máximo",
+  "texto": "Un impresionante mitin reunió en Rosario a más de 9.000 jóvenes. La Libertad Avanza apunta al control del territorio para darle una épica a su intento reeleccionista. Aunque sabe que su oponente real es el Gobernador bonaerense, usa la movida cristino-camporista como la expresión del pasado que la gente rechaza. En los hechos, es la",
+  "url": "https://www.diarioellibertador.com.ar/milei-intenta-polarizar-con-cristina-massa-y-maximo/",
+  "publicado": "2026-12-07T02:08:55+00:00",
+  "id": "7cc3dfd4c253256e",
+  "titulo_norm": "milei intenta polarizar con cristina massa y máximo",
+  "resumen": "Analiza la estrategia de La Libertad Avanza de polarizar con Cristina Kirchner, Massa y Máximo Kirchner, presentándolos como el pasado que la gente rechaza. Destaca un mitin de más de 9.000 jóvenes en Rosario y sostiene que el rival real es Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T02:23:06+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "El Patagónico",
+  "autor": "El Patagónico",
+  "tipo": "nota",
+  "titulo": "Sergio Massa tendrá su candidato en Chubut el 21 de marzo",
+  "texto": "Su partido decidió conformar una alianza con Chusoto. De este modo, sigue vigente aquel acuerdo entre Massa y Das Neves.",
+  "url": "https://www.elpatagonico.com/sergio-massa-tendra-su-candidato-chubut-el-21-marzo-n6353172/amp",
+  "publicado": "2026-12-07T01:05:21+00:00",
+  "id": "6435e109f47cdda7",
+  "titulo_norm": "sergio massa tendrá su candidato en chubut el 21 de marzo",
+  "resumen": "Informa que el partido de Massa definió una alianza con Chusoto para la contienda en Chubut y que sigue vigente el acuerdo entre Massa y Das Neves. Anticipa que tendrá candidato propio en la provincia el 21 de marzo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T02:23:06+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Red43",
   "autor": "Red43",
   "tipo": "nota",
