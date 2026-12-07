@@ -256,6 +256,22 @@
   "recolectado": "2026-12-06T11:51:31+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Diario Panorama",
+  "autor": "Diario Panorama",
+  "tipo": "nota",
+  "titulo": "Sergio Massa y Axel Kicillof aceleran sus movimientos rumbo al 2027",
+  "texto": "El dirigente del Frente Renovador recorrió Misiones. El gobernador bonaerense busca ampliar sus vínculos nacionales e internacionales.",
+  "url": "https://www.diariopanorama.com/noticia/575303/sergio-massa-axel-kicillof-aceleran-sus-movimientos-rumbo-al-2027",
+  "publicado": "2026-12-06T09:04:27+00:00",
+  "id": "7c6312895ca8a1bb",
+  "titulo_norm": "sergio massa y axel kicillof aceleran sus movimientos rumbo al 2027",
+  "resumen": "El dirigente del Frente Renovador, Sergio Massa, recorrió Misiones, mientras el gobernador bonaerense Axel Kicillof amplía sus vínculos nacionales e internacionales. La nota plantea que ambos aceleran sus movimientos rumbo al 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T01:37:57+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "diariolavanguardia.com",
   "autor": "diariolavanguardia.com",
