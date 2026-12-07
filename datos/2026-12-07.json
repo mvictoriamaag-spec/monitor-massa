@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Una encuesta midió cuánto se parecen Milei, Massa, Bullrich y Kicillof al presidente ideal",
+  "texto": "Una encuesta nacional del Observatorio de Psicología Social Aplicada de la UBA relevó qué país y qué presidente prefieren los argentinos, y en qué medida los principales dirigentes encarnan esas preferencias. Leer más",
+  "url": "https://www.perfil.com/politica/una-encuesta-midio-cuanto-se-parecen-milei-massa-bullrich-y-kicillof-al-presidente-ideal-ay4gX5x6RXTc",
+  "publicado": "2026-12-07T08:22:55+00:00",
+  "id": "9b44e60d028dd562",
+  "titulo_norm": "una encuesta midió cuánto se parecen milei massa bullrich y kicillof al presidente ideal",
+  "resumen": "Una encuesta nacional del Observatorio de Psicología Social Aplicada de la UBA midió qué país y qué presidente prefieren los argentinos. Compara en qué medida Milei, Massa, Bullrich y Kicillof encarnan ese presidente ideal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-07T08:38:52+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "ACB",
   "autor": "ACB",
