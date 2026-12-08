@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "qpasó",
+  "autor": "qpasó",
+  "tipo": "nota",
+  "titulo": "El mercado cree que Kicillof no llega a las elecciones de 2027 y Massa ganaría la interna peronista",
+  "texto": "🥇 Milei continúa al frente: alrededor del 49% de probabilidades de ganar la presidencial de 2027. 🧭 En el peronismo, Kicillof tiene 25% y Massa 20.3%; la diferencia se estrecha por la caída de Kicillof y el ascenso de Massa. 📉 Kicillof inició noviembre por encima del 30% y luego cayó a 25%; Massa",
+  "url": "https://qpaso.ar/noticias/derechadiario/politica/mercado-cree-que-kicillof-no-llega-elecciones-2027-massa-ganaria-interna-peronista",
+  "publicado": "2026-12-08T18:40:45+00:00",
+  "id": "2d2cba44ecbc2a63",
+  "titulo_norm": "el mercado cree que kicillof no llega a las elecciones de 2027 y massa ganaría la interna peronista",
+  "resumen": "Un análisis de probabilidades del mercado da a Milei cerca del 49% para 2027 y muestra a Massa (20,3%) acercándose a Kicillof (25%) en la interna peronista, por la caída del gobernador y el ascenso de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T18:58:49+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "» Cholila Online",
   "autor": "» Cholila Online",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-08T17:28:30+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "Este jueves inauguran un museo en la casa de Alfonsín: sus seis hijos donaron la vivienda y se podrán hacer visitas",
+  "texto": "Será este jueves a las 17.30, en Chascomús. La vivienda fue donada por los hijos a la Municipalidad y el intendente massista la convierte en el paseo: \"Casa Raúl Alfonsín\".",
+  "url": "https://www.clarin.com/politica/jueves-inauguran-museo-casa-alfonsin-hijos-donaron-vivienda-podran-hacer-visitas_0_wfIwBGXFGQ.html",
+  "publicado": "2026-12-08T15:54:29+00:00",
+  "id": "888dd4cad04ef0a9",
+  "titulo_norm": "este jueves inauguran un museo en la casa de alfonsín sus seis hijos donaron la vivienda y se podrán hacer visitas",
+  "resumen": "Anuncian la inauguración de un museo en la casa de Raúl Alfonsín en Chascomús, donada por sus seis hijos a la Municipalidad. El intendente massista la convierte en paseo, con visitas abiertas al público.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T18:58:49+00:00"
  },
  {
   "plataforma": "portal",
