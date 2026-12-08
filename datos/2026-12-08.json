@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Mnews",
+  "autor": "Mnews",
+  "tipo": "nota",
+  "titulo": "Se estrecha la puja en el peronismo: Massa sube en los mercados de predicción y recorta distancia con Kicillof",
+  "texto": "Según los contratos operados en la plataforma Polymarket, el líder del Frente Renovador escaló al 20,3% de probabilidades mientras el gobernador bonaerense retrocedió al 25%, en medio de la discusión sobre el liderazgo del espacio y el mecanismo para definir candidaturas.",
+  "url": "https://mnews.com.ar/politica/186458-Se-estrecha-la-puja-en-el-peronismo-Massa-sube-en-los-mercados-de-prediccion-y-recorta-distancia-con-Kicillof",
+  "publicado": "2026-12-08T23:38:31+00:00",
+  "id": "23dd30ae025d7dab",
+  "titulo_norm": "se estrecha la puja en el peronismo massa sube en los mercados de predicción y recorta distancia con kicillof",
+  "resumen": "Nota de Mnews que informa que Sergio Massa subió al 20,3% de probabilidades en Polymarket y recortó distancia con Kicillof (25%), en medio de la discusión sobre el liderazgo del espacio y el mecanismo para definir candidaturas dentro del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T23:44:29+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Tiempo de San Juan",
   "autor": "Tiempo de San Juan",
