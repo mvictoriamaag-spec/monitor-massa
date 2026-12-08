@@ -193,6 +193,22 @@
  },
  {
   "plataforma": "interior",
+  "fuente": "Noticias de Bariloche",
+  "autor": "Noticias de Bariloche",
+  "tipo": "nota",
+  "titulo": "Juan Andreotti, el elegido de Massa para suceder a Kicillof",
+  "texto": "",
+  "url": "https://www.noticiasdebariloche.com.ar/juan-andreotti-el-elegido-de-massa-para-suceder-a-kicillof/",
+  "publicado": "2026-12-07T11:15:00+00:00",
+  "id": "4d6a7f3367879495",
+  "titulo_norm": "juan andreotti el elegido de massa para suceder a kicillof",
+  "resumen": "Nota que presenta a Juan Andreotti como el candidato elegido por Sergio Massa para suceder a Axel Kicillof. El texto no está disponible, así que el resumen se basa solo en el título.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T03:11:36+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
   "tipo": "nota",
