@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "www.puntocapitalnoticias.com",
+  "autor": "www.puntocapitalnoticias.com",
+  "tipo": "nota",
+  "titulo": "Encuesta rumbo a 2027: Bullrich supera a Milei en imagen y Kicillof aventaja a Massa en el peronismo",
+  "texto": "Un sondeo nacional de DC Consultores midió la imagen de Javier Milei, Patricia Bullrich, Axel Kicillof y Sergio Massa, además de sus posibilidades electorales. Aunque La Libertad Avanza conserva una ventaja en intención de voto, el estudio señala que la evolución de los ingresos y el empleo podría incidir en la disputa presidencial. La carrera […]",
+  "url": "https://www.puntocapitalnoticias.com/encuesta-rumbo-a-2027-bullrich-supera-a-milei-en-imagen-y-kicillof-aventaja-a-massa-en-el-peronismo/",
+  "publicado": "2026-12-08T12:36:31+00:00",
+  "id": "485cb8be376603a2",
+  "titulo_norm": "encuesta rumbo a 2027 bullrich supera a milei en imagen y kicillof aventaja a massa en el peronismo",
+  "resumen": "Nota sobre una encuesta nacional de DC Consultores rumbo a 2027 que mide la imagen de Milei, Bullrich, Kicillof y Massa. Señala que Kicillof aventaja a Massa dentro del peronismo y que La Libertad Avanza mantiene ventaja en intención de voto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T12:42:51+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El Diario de Madryn",
   "autor": "El Diario de Madryn",
   "tipo": "nota",
