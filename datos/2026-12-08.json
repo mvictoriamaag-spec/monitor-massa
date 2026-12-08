@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "El Diario de Madryn",
+  "autor": "El Diario de Madryn",
+  "tipo": "nota",
+  "titulo": "Frente Renovador suma aliados para 2027",
+  "texto": "El Frente Renovador Chubut ratificó su alianza con Chubut Somos Todos (ChuSoTo) de cara a las elecciones del 21 de marzo. Ambos partidos estarían evaluando presentar candidato a la gobernación, por lo que no se descarta una interna en el frente electoral para elegir al representante que estará e...",
+  "url": "https://www.eldiarioweb.com/2026/12/frente-renovador-suma-aliados-para-2027/",
+  "publicado": "2026-12-08T11:39:07+00:00",
+  "id": "07037c51af0bcd35",
+  "titulo_norm": "frente renovador suma aliados para 2027",
+  "resumen": "El Frente Renovador Chubut ratificó su alianza con Chubut Somos Todos (ChuSoTo) de cara a las elecciones del 21 de marzo. Ambos partidos evalúan presentar candidato a gobernador, por lo que no se descarta una interna.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T12:27:48+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Infozona",
   "autor": "Infozona",
   "tipo": "nota",
