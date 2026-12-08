@@ -49,6 +49,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Federal Al Día",
+  "autor": "Federal Al Día",
+  "tipo": "nota",
+  "titulo": "LAS ENCUESTAS DE DICIEMBRE Y UNA TENDENCIA QUE SE SOSTIENE: MILEI, KICILLOF, MASSA Y UN BALOTAJE A TODO O NADA",
+  "texto": "AtlasIntel, QSocial, Management & Fit y CB Global Data dieron a conocer sus relevamientos en la primera semana del mes. Qué dicen sobre el Presidente, Axel Kicillof, Sergio Massa, Patricia Bull…",
+  "url": "https://federalaldia.com.ar/2026/12/08/las-encuestas-de-diciembre-y-una-tendencia-que-se-sostiene-milei-kicillof-massa-y-un-balotaje-a-todo-o-nada/",
+  "publicado": "2026-12-08T12:18:00+00:00",
+  "id": "f9da8fc8e3fbdc04",
+  "titulo_norm": "las encuestas de diciembre y una tendencia que se sostiene milei kicillof massa y un balotaje a todo o nada",
+  "resumen": "Nota sobre los relevamientos de AtlasIntel, QSocial, Management & Fit y CB Global Data de la primera semana de diciembre, que evalúan a Milei, Kicillof, Sergio Massa y Patricia Bullrich en un posible balotaje.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T16:43:25+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El Diario de Madryn",
   "autor": "El Diario de Madryn",
   "tipo": "nota",
