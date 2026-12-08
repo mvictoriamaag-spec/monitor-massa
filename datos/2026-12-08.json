@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Radio del Plata",
+  "autor": "Radio del Plata",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano apuntó contra Milei y anticipó su candidatura: “Voy a ser candidato a gobernador”",
+  "texto": "El diputado nacional habló sobre la interna del peronismo y cuestionó al gobierno de Javier Milei.",
+  "url": "https://amdelplata.com/diego-giuliano-apunto-contra-milei-y-anticipo-su-candidatura-voy-a-ser-candidato-a-gobernador/",
+  "publicado": "2026-12-08T17:17:23+00:00",
+  "id": "2f22dcbd8b89b58a",
+  "titulo_norm": "diego giuliano apuntó contra milei y anticipó su candidatura voy a ser candidato a gobernador",
+  "resumen": "El diputado nacional Diego Giuliano, del Frente Renovador, criticó al gobierno de Javier Milei y anticipó que será candidato a gobernador. Habló sobre la interna del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T17:28:30+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Noticias Urbanas",
   "autor": "Noticias Urbanas",
