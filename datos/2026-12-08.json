@@ -32,6 +32,22 @@
   "recolectado": "2026-12-08T17:28:30+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Grupo La Provincia",
+  "autor": "Grupo La Provincia",
+  "tipo": "nota",
+  "titulo": "Massa frente a Milei: una encuesta revela cómo cambió el escenario electoral rumbo a 2027",
+  "texto": "",
+  "url": "https://grupolaprovincia.com/contenido/604120/massa-frente-a-milei-una-encuesta-revela-como-cambio-el-escenario-electoral-rumb",
+  "publicado": "2026-12-08T14:47:00+00:00",
+  "id": "d2a08bbc9160ae28",
+  "titulo_norm": "massa frente a milei una encuesta revela cómo cambió el escenario electoral rumbo a 2027",
+  "resumen": "Nota de Grupo La Provincia que analiza, a partir de una encuesta, cómo cambió el escenario electoral rumbo a 2027 con Sergio Massa frente a Javier Milei. Aparece como figura central del análisis electoral, sin que el título indique una postura explícita.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T18:43:40+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Noticias Urbanas",
   "autor": "Noticias Urbanas",
