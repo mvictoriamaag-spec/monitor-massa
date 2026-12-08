@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Noticias Urbanas",
+  "autor": "Noticias Urbanas",
+  "tipo": "nota",
+  "titulo": "El duelo de \"profesionales\" entre Santilli y Massa, el tablero de las PASO y la necesidad de nuevos liderazgos",
+  "texto": "",
+  "url": "https://www.noticiasurbanas.com.ar/el-duelo-de-profesionales-entre-santilli-y-massa-el-tablero-de-las-paso-y-la-necesidad-de-nuevos-liderazgos",
+  "publicado": "2026-12-08T14:08:13+00:00",
+  "id": "7b73f77d83a98f7a",
+  "titulo_norm": "el duelo de profesionales entre santilli y massa el tablero de las paso y la necesidad de nuevos liderazgos",
+  "resumen": "Analiza el duelo entre Diego Santilli y Sergio Massa como dos figuras de la política profesional en el tablero de cara a las PASO, y plantea la necesidad de nuevos liderazgos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T14:13:17+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "www.puntocapitalnoticias.com",
   "autor": "www.puntocapitalnoticias.com",
