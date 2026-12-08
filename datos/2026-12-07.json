@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "MDZ Online",
+  "autor": "MDZ Online",
+  "tipo": "nota",
+  "titulo": "Pato Galmarini dijo que Sergio Massa será candidato y lanzó una dura definición sobre Javier Milei",
+  "texto": "",
+  "url": "https://www.mdzol.com/mdz-show/2026/12/7/pato-galmarini-dijo-que-sergio-massa-sera-candidato-y-lanzo-una-dura-definicion-sobre-javier-milei-2000632.html",
+  "publicado": "2026-12-08T02:15:00+00:00",
+  "id": "6eb8488400bca123",
+  "titulo_norm": "pato galmarini dijo que sergio massa será candidato y lanzó una dura definición sobre javier milei",
+  "resumen": "Pato Galmarini afirmó que Sergio Massa será candidato y lanzó una dura crítica contra Javier Milei. La nota, publicada por MDZ Online, da cuenta de declaraciones del dirigente del Frente Renovador sobre la candidatura de Massa y el gobierno de Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T02:26:26+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
