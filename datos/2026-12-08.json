@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Tiempo de San Juan",
+  "autor": "Tiempo de San Juan",
+  "tipo": "nota",
+  "titulo": "Juan Marino, la paradoja del troskoperonista esencial",
+  "texto": "Juan Marino aparece en la política argentina como un experimento de laboratorio. En su alquimia constitutiva se suman casi todos los ingredientes que puedan aportar los sectores de lo que se nomina como el “campo nacional y popular”. Del Pellegrini al piquete; del PO al aparato bonaerense del PJ; y al Congreso reemplazando a Sergio Massa, su antítesis ontológica.",
+  "url": "https://www.tiempodesanjuan.com/politica/juan-marino-la-paradoja-del-troskoperonista-esencial_1796765021",
+  "publicado": "2026-12-08T21:23:41+00:00",
+  "id": "b5977ae17ecab137",
+  "titulo_norm": "juan marino la paradoja del troskoperonista esencial",
+  "resumen": "Columna sobre Juan Marino, a quien describe como una mezcla política de sectores del campo nacional y popular. Menciona que llegó al Congreso reemplazando a Sergio Massa, a quien presenta como su antítesis.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T21:44:01+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "qpasó",
   "autor": "qpasó",
