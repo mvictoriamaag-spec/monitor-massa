@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Infozona",
+  "autor": "Infozona",
+  "tipo": "nota",
+  "titulo": "Sergio Massa estará este jueves en Chascomús para participar del homenaje a Raúl Alfonsín",
+  "texto": "El exministro de Economía y máximo referente del Frente Renovador, Sergio Massa, confirmó su presencia en Chascomús el próximo jueves 10 de diciembre, donde",
+  "url": "https://www.infozona.com.ar/sergio-massa-estara-este-jueves-en-chascomus-para-participar-del-homenaje-a-raul-alfonsin/",
+  "publicado": "2026-12-08T11:33:24+00:00",
+  "id": "a832c20823776237",
+  "titulo_norm": "sergio massa estará este jueves en chascomús para participar del homenaje a raúl alfonsín",
+  "resumen": "Infozona informa que Sergio Massa, exministro de Economía y referente del Frente Renovador, confirmó que estará el jueves 10 de diciembre en Chascomús para participar del homenaje a Raúl Alfonsín.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-08T11:42:40+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Prisionero en Argentina",
   "autor": "Prisionero en Argentina",
   "tipo": "nota",
