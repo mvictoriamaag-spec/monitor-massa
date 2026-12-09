@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Lo Nuestro",
+  "autor": "Diario Lo Nuestro",
+  "tipo": "nota",
+  "titulo": "Calendario electoral: Sebastián Galmarini visitó la PyMe familiar Choolf",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdzgyZzh3djFodGxldGw4Tmo3T2oyem5JbGlsVFIzazlRcURBZkU1RXM3U1Q1V1hyd0ZtTWxodW1SY1pLb2RyMGRoQWs4TUJ2UWJOc1dmWGZxTGFnTF9lc2w0ZGdHYlZjVmhCSkMyQ1FySURPODg1RDV3TGNiakNLQkYyM3p6UXNwMmxVQnk3MUtYODhrN29oWV9fdjZQV09kUFJHSGVTU09kNlV2UV81SWlORDg0dlVjRzRYUTBwNW1hTk5EeE44?oc=5",
+  "publicado": "2026-12-09T14:45:28+00:00",
+  "id": "76cf0253a2cd7952",
+  "titulo_norm": "calendario electoral sebastián galmarini visitó la pyme familiar choolf",
+  "resumen": "Sebastián Galmarini, dirigente del Frente Renovador, visitó la pyme familiar Choolf en el marco de la agenda de campaña del calendario electoral. La nota muestra su presencia territorial con empresas locales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T15:01:40+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
