@@ -16,6 +16,22 @@
   "recolectado": "2026-12-09T21:17:26+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "El intendente de Chascomús descarta otro acto entre Massa y dirigentes y confirma que Kicillof enviará un saludo virtual",
+  "texto": "La familia del exmandatario entregará este miércoles las llaves de su última vivienda a la Municipalidad, que proyecta transformarla en un museo. Javier Gastón anticipó cómo será la ceremonia, explicó la ausencia del gobernador bonaerense y destacó la convocatoria a distintos espacios políticos. Leer más",
+  "url": "https://www.perfil.com/politica/el-intendente-de-chascomus-descarta-otro-acto-entre-massa-y-dirigentes-y-confirma-que-kicillof-enviara-un-saludo-virtual-aiue71q6tDas",
+  "publicado": "2026-12-09T21:07:00+00:00",
+  "id": "b5b647b75d3cb0e9",
+  "titulo_norm": "el intendente de chascomús descarta otro acto entre massa y dirigentes y confirma que kicillof enviará un saludo virtual",
+  "resumen": "El intendente de Chascomús, Javier Gastón, descartó otro acto con Massa y dirigentes y confirmó que Kicillof enviará un saludo virtual. La familia del exmandatario entregará su última vivienda a la Municipalidad, que proyecta convertirla en museo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T22:02:37+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
@@ -46,6 +62,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-09T20:17:20+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "\"Hay que romper el cepo al voto\": un histórico intendente peronista presenta el proyecto que habilita las reelecciones indefinidas en la Provincia",
+  "texto": "El senador bonaerense Mario Ishii, e intendente de José C Paz en uso de licencia, arrancó la avanzada en medio de la interna peronista. La Cámpora está a favor pero quieren discutir todo el paquete electoral junto y el massismo se opone. Hay 82 jefes comunales que no pueden ir por un nuevo mandato en 2027.",
+  "url": "https://www.clarin.com/politica/romper-cepo-voto-historico-intendente-peronista-presenta-proyecto-habilita-reelecciones-indefinidas-provincia_0_50NpG4lZdD.html",
+  "publicado": "2026-12-09T18:57:25+00:00",
+  "id": "b66c3d37b9b971f8",
+  "titulo_norm": "hay que romper el cepo al voto un histórico intendente peronista presenta el proyecto que habilita las reelecciones inde",
+  "resumen": "El senador bonaerense Mario Ishii presentó un proyecto para habilitar reelecciones indefinidas de intendentes en la Provincia, en plena interna peronista. La Cámpora lo apoya con condiciones y el massismo se opone a discutirlo junto con todo el paquete electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T22:02:37+00:00"
  },
  {
   "plataforma": "interior",
