@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "El intendente de Chascomús descarta que el acto con Massa sea una continuación del encuentro en San Fernando y que Kicillof enviará un saludo virtual",
+  "texto": "La familia del exmandatario entregará este miércoles las llaves de su última vivienda a la Municipalidad, que proyecta transformarla en un museo. Javier Gastón anticipó cómo será la ceremonia, explicó la ausencia del gobernador bonaerense y destacó la convocatoria a distintos espacios políticos. Leer más",
+  "url": "https://www.perfil.com/politica/el-intendente-de-chascomus-descarta-que-la-presencia-de-massa-sea-una-continuacion-del-encuentro-en-san-fernando-y-que-kicillof-enviara-un-saludo-virtual-aiue71q6tDas",
+  "publicado": "2026-12-09T21:07:00+00:00",
+  "id": "cd18ebebbbe0b529",
+  "titulo_norm": "el intendente de chascomús descarta que el acto con massa sea una continuación del encuentro en san fernando y que kicil",
+  "resumen": "El intendente de Chascomús, Javier Gastón, aclara que el acto con Massa no es continuación del encuentro en San Fernando y explica la ausencia de Kicillof, que enviará un saludo virtual. La familia del exmandatario entregará a la Municipalidad su última vivienda, que se proyecta convertir en museo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T21:17:26+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
