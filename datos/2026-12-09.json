@@ -80,6 +80,22 @@
   "recolectado": "2026-12-09T22:02:37+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "Bonaerense en OFF: Massa busca sumar radicales en Chascomús y los intendentes presionan por la reelección",
+  "texto": "Por Martin Szmukler En el programa 31 de Bonaerense en OFF, Martín Szmukler repasó en Mesa Chica, por Radio Del Plata, qué busca Sergio Massa en el homenaje a Raúl Alfonsín, qué le queda por tratar a la Legislatura y por qué un grupo de intendentes abrió un WhatsApp para discutir si puede volver a […]",
+  "url": "https://norteonline.com.ar/bonaerense-en-off-massa-busca-sumar-radicales-en-chascomus-y-los-intendentes-presionan-por-la-reeleccion/",
+  "publicado": "2026-12-09T18:31:23+00:00",
+  "id": "26db5f8f03d86711",
+  "titulo_norm": "bonaerense en off massa busca sumar radicales en chascomús y los intendentes presionan por la reelección",
+  "resumen": "Nota de NorteOnline sobre el programa 'Bonaerense en OFF', que analiza la estrategia de Sergio Massa para sumar radicales en Chascomús en el homenaje a Raúl Alfonsín. También aborda la presión de intendentes bonaerenses por la reelección.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T22:17:28+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
