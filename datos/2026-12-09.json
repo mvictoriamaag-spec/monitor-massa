@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Cristián Buttié analizó a Milei frente a Massa y Kicillof: claves electorales de 2027",
+  "texto": "El consultor estimó que el oficialismo reúne entre el 35% y el 37% de apoyo, mientras que el rechazo a Milei se ubica entre el 34% y el 36%.",
+  "url": "https://elintransigente.com/2026/12/09/cristian-buttie-analizo-milei-frente-massa-kicillof-claves-electorales-2027/",
+  "publicado": "2026-12-09T14:33:50+00:00",
+  "id": "226b7ce7984c200b",
+  "titulo_norm": "cristián buttié analizó a milei frente a massa y kicillof claves electorales de 2027",
+  "resumen": "El consultor Cristián Buttié analiza el escenario electoral de 2027 frente a Milei, Massa y Kicillof. Estima que el oficialismo tiene entre 35% y 37% de apoyo y que el rechazo a Milei va del 34% al 36%.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T14:46:25+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "El FMI le advirtió a Milei que no haga la jugada de Massa de recomprar bonos",
+  "texto": "En el 2023 el organismo suspendiĂł el programa con la Argentina cuando Massa hizo una recompra de bonos como la que planteĂł Milei.",
+  "url": "https://www.lapoliticaonline.com/economia/el-fmi-le-advirtio-a-milei-que-no-haga-la-jugada-de-massa-de-recomprar-bonos/",
+  "publicado": "2026-12-09T13:50:34+00:00",
+  "id": "f952c0ecd07ffc07",
+  "titulo_norm": "el fmi le advirtió a milei que no haga la jugada de massa de recomprar bonos",
+  "resumen": "Nota que indica que el FMI advirtió a Milei que no repita la recompra de bonos que Sergio Massa hizo en 2023, cuando el organismo suspendió el programa con la Argentina.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T14:46:25+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Periódico de Aquí",
   "autor": "El Periódico de Aquí",
