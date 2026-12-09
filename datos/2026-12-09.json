@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "El Periódico de Aquí",
+  "autor": "El Periódico de Aquí",
+  "tipo": "nota",
+  "titulo": "Los Forats de l’Agüela Massa: las brujas que habitaban en los agujeros de Rossell",
+  "texto": "Un estudio sobre las cuevas de Castellón recoge un relato de brujas devoradoras de niños y de caramelos que salen de la oscuridad",
+  "url": "https://www.elperiodicodeaqui.com/castellon/maestrat-els-ports-alcalaten/forats-aguela-massa-brujas-habitaban-en-agujeros-rossell_100125417_102.html",
+  "publicado": "2026-12-09T08:56:21+00:00",
+  "id": "76d8270ce70e6cb6",
+  "titulo_norm": "los forats de l agüela massa las brujas que habitaban en los agujeros de rossell",
+  "resumen": "Nota de El Periódico de Aquí sobre un estudio de las cuevas de Rossell, en Castellón, que recoge el relato de brujas devoradoras de niños que habitaban sus agujeros. «Massa» es parte del nombre tradicional de esas cavidades, sin relación con el dirigente.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T09:15:36+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "nuevonortedigital.com.ar",
   "autor": "nuevonortedigital.com.ar",
   "tipo": "nota",
