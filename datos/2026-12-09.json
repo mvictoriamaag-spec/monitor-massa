@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini pone el foco en las pymes y recorre el entramado productivo de San Isidro",
+  "texto": "El diputado nacional Sebastián Galmarini continúa con su agenda territorial en San Isidro, con especial atención a la actividad económica y la generación de empleo. En esta oportunidad, acompañado por concejales del Frente Renovador, visitó las instalaciones de Choolf, una panificadora familiar ubicada en Villa Adelina. La empresa se distingue por haber desarrollado el pan … Continuar leyendo \"Sebastián Galmarini pone el foco en las pymes y recorre el entramado productivo de San Isidro\"",
+  "url": "https://www.lanoticiaweb.com.ar/sebastian-galmarini-pone-el-foco-en-las-pymes-y-recorre-el-entramado-productivo-de-san-isidro/",
+  "publicado": "2026-12-09T20:14:25+00:00",
+  "id": "782579be5b1ad27e",
+  "titulo_norm": "sebastián galmarini pone el foco en las pymes y recorre el entramado productivo de san isidro",
+  "resumen": "El diputado nacional Sebastián Galmarini, del Frente Renovador, continúa su agenda territorial en San Isidro. Acompañado por concejales del espacio, visitó la panificadora familiar Choolf en Villa Adelina, para hablar de pymes y empleo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-09T21:02:26+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Agencia NOVA",
   "autor": "Agencia NOVA",
