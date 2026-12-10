@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "En Urbana BA, Rasquetti rechazó las reelecciones indefinidas: “No es el momento, es una discusión para la política”",
+  "texto": "La diputada bonaerense del Frente Renovador, Ayelén Rasquetti, cuestionó la política del Gobierno nacional en materia de combustibles, denunció fuertes aumentos en los precios de la nafta y advirtió sobre el destino de los impuestos que pagan los consumidores cada vez que cargan combustible. Además, se pronunció contra el debate por las reelecciones indefinidas de … Continuar leyendo \"En Urbana BA, Rasquetti rechazó las reelecciones indefinidas: “No es el momento, es una discusión para la política”\"",
+  "url": "https://www.lanoticiaweb.com.ar/en-urbana-ba-rasquetti-rechazo-las-reelecciones-indefinidas-no-es-el-momento-es-una-discusion-para-la-politica/",
+  "publicado": "2026-12-10T15:24:12+00:00",
+  "id": "ebd56d324a682af5",
+  "titulo_norm": "en urbana ba rasquetti rechazó las reelecciones indefinidas no es el momento es una discusión para la política",
+  "resumen": "La diputada bonaerense del Frente Renovador Ayelén Rasquetti cuestiona la política del Gobierno nacional en combustibles, denuncia aumentos de la nafta y rechaza el debate por reelecciones indefinidas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T15:34:48+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "El Territorio",
   "autor": "El Territorio",
