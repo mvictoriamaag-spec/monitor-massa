@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Noticia 1",
+  "autor": "La Noticia 1",
+  "tipo": "nota",
+  "titulo": "Marinucci y Granados impulsan la modernización y la seguridad de los aeródromos de la Provincia",
+  "texto": "El Ministerio de Transporte bonaerense, junto a la Universidad Provincial de Ezeiza, presentó una herramienta pionera para fortalecer la gestión municipal, prevenir riesgos y potenciar el desarrollo de la actividad aeroportuaria.",
+  "url": "https://www.lanoticia1.com/noticia/marinucci-y-granados-impulsan-la-modernizacion-y-la-seguridad-de-los-aerodromos-de-la-provincia",
+  "publicado": "2026-12-10T00:54:00+00:00",
+  "id": "f09de6e3c966b911",
+  "titulo_norm": "marinucci y granados impulsan la modernización y la seguridad de los aeródromos de la provincia",
+  "resumen": "Nota institucional sobre Marinucci y Granados, que impulsan junto a la Universidad Provincial de Ezeiza una herramienta para mejorar la gestión aeroportuaria municipal, la seguridad y la prevención de riesgos en aeródromos bonaerenses.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T06:03:28+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diario Conurbano",
   "autor": "Diario Conurbano",
   "tipo": "nota",
