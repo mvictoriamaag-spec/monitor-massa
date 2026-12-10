@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "El Cronista | Chascomús",
+  "autor": "El Cronista | Chascomús",
+  "tipo": "nota",
+  "titulo": "Massa participará del acto por la casa de Alfonsín en Chascomús; Kicillof no asistirá por cuestiones de agenda",
+  "texto": "La familia del expresidente entregará este jueves las llaves de la última vivienda que habitó en la ciudad. El inmueble será preservado y acondicionado con el objetivo de transformarlo en una casa museo y centro de actividades vinculadas a la memoria democrática.",
+  "url": "https://www.elcronista.ar/massa-participara-del-acto-por-la-casa-de-alfonsin-en-chascomus-kicillof-no-asistira-por-cuestiones-de-agenda",
+  "publicado": "2026-12-10T14:02:07+00:00",
+  "id": "af3891d85942d389",
+  "titulo_norm": "massa participará del acto por la casa de alfonsín en chascomús kicillof no asistirá por cuestiones de agenda",
+  "resumen": "Nota de El Cronista Chascomús: Massa participará este jueves de la entrega de llaves de la casa que habitó el expresidente Alfonsín en Chascomús, que será preservada como casa museo. Kicillof no asistirá por agenda.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T14:19:46+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "MDZ Online",
   "autor": "MDZ Online",
