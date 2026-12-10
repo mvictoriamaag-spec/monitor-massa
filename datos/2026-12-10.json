@@ -48,6 +48,22 @@
   "recolectado": "2026-12-10T18:05:00+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "kinoafisha.info",
+  "autor": "kinoafisha.info",
+  "tipo": "nota",
+  "titulo": "Pósters de la película Massa estima, 2020 en el portal Kinoafisha",
+  "texto": "Los pósters más llamativos de la película Massa estima en el portal Kinoafisha.",
+  "url": "https://www.kinoafisha.info/es/movies/8366942/posters/",
+  "publicado": "2026-12-10T16:46:01+00:00",
+  "id": "7507f60b6f3f19de",
+  "titulo_norm": "pósters de la película massa estima 2020 en el portal kinoafisha",
+  "resumen": "Publicación del portal Kinoafisha con pósters de la película \"Massa estima\" (2020). El título corresponde a la película, sin relación con el dirigente Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T18:20:07+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
