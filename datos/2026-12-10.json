@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La página de Eduardo German",
+  "autor": "La página de Eduardo German",
+  "tipo": "nota",
+  "titulo": "Alberto Fernández vendrá a La Rioja para el Grupo de Puebla; Kicillof y Massa no figuran",
+  "texto": "El expresidente aparece en la nómina preliminar de 54 confirmados para el encuentro que empieza mañana con Quintela como anfitrión. El gobernador bonaerense y el exministro de Economía, también invitados, no están en la lista.",
+  "url": "https://eduardogerman.com/2026/12/10/alberto-fernandez-vendra-a-la-rioja-para-el-grupo-de-puebla-kicillof-y-massa-no-figuran/",
+  "publicado": "2026-12-10T12:22:06+00:00",
+  "id": "cf193ce7cb689b55",
+  "titulo_norm": "alberto fernández vendrá a la rioja para el grupo de puebla kicillof y massa no figuran",
+  "resumen": "Nota sobre la nómina preliminar de 54 confirmados para el encuentro del Grupo de Puebla en La Rioja, con Quintela como anfitrión. Alberto Fernández figura en la lista; Sergio Massa, invitado, no aparece.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T12:34:18+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Radio Mitre",
   "autor": "Radio Mitre",
