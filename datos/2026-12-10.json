@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Rosario3",
+  "autor": "Rosario3",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel juró como integrante del Consejo de la Magistratura de la Nación",
+  "texto": "El diputado nacional entrerriano asumió en representación del bloque del Partido Justicialista de la Cámara de Diputados. La ceremonia se realizó este jueves en la sede de la Corte Suprema",
+  "url": "https://www.rosario3.com/informaciongeneral/guillermo-michel-juro-como-integrante-del-consejo-de-la-magistratura-de-la-nacion-20261210-0046.html",
+  "publicado": "2026-12-10T17:50:00+00:00",
+  "id": "83b6f5b4c7eadd6e",
+  "titulo_norm": "guillermo michel juró como integrante del consejo de la magistratura de la nación",
+  "resumen": "Guillermo Michel, diputado nacional entrerriano del PJ, juró como integrante del Consejo de la Magistratura de la Nación en representación del bloque justicialista de Diputados. La ceremonia se realizó en la sede de la Corte Suprema.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T18:05:00+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-10T17:20:12+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Lisboa Secreta",
+  "autor": "Lisboa Secreta",
+  "tipo": "nota",
+  "titulo": "Con su propia molinería en la Estrada de Benfica, la panadería Massa Mãe impone una norma poco habitual: el pan no se corta en la tienda porque sale recién horneado del horno a lo largo de todo el día.",
+  "texto": "Paulo Martins se niega a cortar sus panes artesanales en la tienda, dando prioridad a las hornadas continuas y al uso de trigo comprado directamente a los agricultores.",
+  "url": "https://lisboasecreta.co/es/panaderia-masa-madre-molienda-propia-estrada-benfica/",
+  "publicado": "2026-12-10T17:14:44+00:00",
+  "id": "5e24ba888d6a797d",
+  "titulo_norm": "con su propia molinería en la estrada de benfica la panadería massa m e impone una norma poco habitual el pan no se cort",
+  "resumen": "Nota sobre la panadería Massa Mãe, en Lisboa (Portugal), que no corta el pan en la tienda porque sale recién horneado durante todo el día. Usa trigo comprado a agricultores. No tiene relación con Sergio Massa ni con el Frente Renovador.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T18:05:00+00:00"
  },
  {
   "plataforma": "nacional",
