@@ -209,6 +209,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Postal de Mar del Plata",
+  "autor": "La Postal de Mar del Plata",
+  "tipo": "nota",
+  "titulo": "Bullrich, Brito, Hadad y Massa: los nombres que el Círculo Rojo mira para quedarse con el poder en 2027",
+  "texto": "Los grandes empresarios comenzaron a explorar alternativas para la próxima elección presidencial. Entre la continuidad del modelo de Javier Milei, un eventual reemplazo de centroderecha y figuras provenientes del mundo empresarial, el establishment empieza a mover sus fichas. No todos quieren lo mismo, pero ya hay nombres que circulan en sus reuniones.",
+  "url": "https://lapostaldemardelplata.com/Bullrich-Brito-Hadad-y-Massa-los-nombres-que-el-Circulo-Rojo-mira-para-quedarse-con-el-poder-en-2027-12807",
+  "publicado": "2026-12-09T16:26:23+00:00",
+  "id": "b38376eef2caec1f",
+  "titulo_norm": "bullrich brito hadad y massa los nombres que el círculo rojo mira para quedarse con el poder en 2027",
+  "resumen": "Nota de La Postal que menciona a Sergio Massa entre los nombres que el Círculo Rojo (grandes empresarios) evalúa para la elección presidencial de 2027, junto a Bullrich, Brito y Hadad. Es un registro de especulación política, no una declaración de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T07:03:43+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diario Lo Nuestro",
   "autor": "Diario Lo Nuestro",
   "tipo": "nota",
