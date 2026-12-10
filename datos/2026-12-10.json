@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "MDZ Online",
+  "autor": "MDZ Online",
+  "tipo": "nota",
+  "titulo": "Milei exhibe su plan, Macri cuida el PRO y Massa busca aliados: la disputa por el poder en 2027",
+  "texto": "",
+  "url": "https://www.mdzol.com/politica/2026/12/10/javier-milei-exhibe-su-plan-mauricio-macri-cuida-el-pro-y-sergio-massa-busca-aliados-la-disputa-por-el-poder-en-2027-2001250.html",
+  "publicado": "2026-12-10T13:37:29+00:00",
+  "id": "37e188a173f74911",
+  "titulo_norm": "milei exhibe su plan macri cuida el pro y massa busca aliados la disputa por el poder en 2027",
+  "resumen": "Nota de análisis político sobre la disputa por el poder rumbo a 2027: Milei expone su plan, Macri protege al PRO y Sergio Massa busca aliados para ese escenario electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T13:49:30+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Medios Rioja",
   "autor": "Medios Rioja",
