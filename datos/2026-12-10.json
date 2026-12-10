@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "El massismo copa un acto de homenaje a Alfonsín en Chascomús y le hace un guiño al radicalismo",
+  "texto": "El propio Sergio Massa encabezará una delegación para recordar los 43 años de la restauración democrática; también habrá dirigentes de la UCR",
+  "url": "https://www.lanacion.com.ar/politica/el-massismo-copa-un-acto-de-homenaje-a-alfonsin-en-chascomus-y-le-hace-un-guino-al-radicalismo-nid10122026/",
+  "publicado": "2026-12-10T16:27:43+00:00",
+  "id": "3d17040a754e674c",
+  "titulo_norm": "el massismo copa un acto de homenaje a alfonsín en chascomús y le hace un guiño al radicalismo",
+  "resumen": "Nota de La Nación sobre un acto de homenaje a Raúl Alfonsín en Chascomús, con el massismo como protagonista y un guiño al radicalismo. Sergio Massa encabezará una delegación por los 43 años de la restauración democrática, y habrá dirigentes de la UCR.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T16:34:52+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "informenorte.com.ar",
   "autor": "informenorte.com.ar",
