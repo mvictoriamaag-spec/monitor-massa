@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "elDiarioAR.com",
+  "autor": "elDiarioAR.com",
+  "tipo": "nota",
+  "titulo": "Milei lanza la campaña bonaerense desde Pilar y Massa vuelve al ruedo en Chascomús",
+  "texto": "A tres años del inicio del gobierno libertario, el Presidente arrastra a todo el gabinete nacional a lanzar la campaña electoral para el año 2027. El desafío bonaerense y la candidatura de Diego Santilli. El tigrense vuelve a levantar el perfil como candidato en un acto con radicales.",
+  "url": "https://www.eldiarioar.com/politica/milei-lanza-campana-bonaerense-pilar-massa-vuelve-ruedo-chascomus_1_13725772.html",
+  "publicado": "2026-12-10T08:59:06+00:00",
+  "id": "44ad9bb7560fd191",
+  "titulo_norm": "milei lanza la campaña bonaerense desde pilar y massa vuelve al ruedo en chascomús",
+  "resumen": "Nota sobre el lanzamiento de la campaña bonaerense de Milei desde Pilar y la candidatura de Diego Santilli. Sergio Massa reaparece como candidato en un acto en Chascomús junto a radicales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T10:04:28+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "EL FUERTE DIARIO",
   "autor": "EL FUERTE DIARIO",
