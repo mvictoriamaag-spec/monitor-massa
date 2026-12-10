@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "LoQuePasa.net",
+  "autor": "LoQuePasa.net",
+  "tipo": "nota",
+  "titulo": "El massismo volvió a diferenciarse de Kicillof y rechazó las reelecciones indefinidas",
+  "texto": "",
+  "url": "https://loquepasa.net/el-massismo-volvio-a-diferenciarse-de-kicillof-y-rechazo-las-reelecciones-indefinidas/",
+  "publicado": "2026-12-10T14:53:14+00:00",
+  "id": "375f900041ad435d",
+  "titulo_norm": "el massismo volvió a diferenciarse de kicillof y rechazó las reelecciones indefinidas",
+  "resumen": "El massismo se diferencia públicamente de Axel Kicillof y rechaza la posibilidad de reelecciones indefinidas. Es una posición política del espacio del Frente Renovador frente al gobierno bonaerense.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T15:04:42+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoBAN",
   "autor": "InfoBAN",
