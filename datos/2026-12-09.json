@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Conurbano",
+  "autor": "Diario Conurbano",
+  "tipo": "nota",
+  "titulo": "Avellaneda: desde el Frente Renovador aseguran que Massa «es el garante de la unidad»",
+  "texto": "El concejal del Frente Renovador de Avellaneda, Lucca Bertolotto, respaldó una eventual candidatura presidencial de Sergio Massa y lo definió como la figura capaz de garantizar la unidad del peronismo. Además, defendió las PASO, aunque aseguró que su suspensión no impedirá que el espacio llegue unido a las elecciones de 2027.",
+  "url": "https://diarioconurbano.com.ar/principal/avellaneda-desde-el-frente-renovador-aseguran-que-massa-es-el-garante-de-la-unidad/",
+  "publicado": "2026-12-09T23:56:10+00:00",
+  "id": "a67412666ab582b0",
+  "titulo_norm": "avellaneda desde el frente renovador aseguran que massa es el garante de la unidad",
+  "resumen": "El concejal del Frente Renovador de Avellaneda, Lucca Bertolotto, respalda una eventual candidatura presidencial de Sergio Massa y lo presenta como garante de la unidad del peronismo. También defiende las PASO, aunque sostiene que su suspensión no impedirá que el espacio llegue unido a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T00:02:48+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
