@@ -32,6 +32,22 @@
   "recolectado": "2026-12-10T10:34:01+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Provincia Noticias",
+  "autor": "Provincia Noticias",
+  "tipo": "nota",
+  "titulo": "Se recalienta la pelea por las reelecciones: el massismo sostiene su rechazo y crecen las dudas",
+  "texto": "",
+  "url": "https://provincianoticias.com.ar/nota/23119/se-recalienta-la-pelea-por-las-reelecciones-el-massismo-sostiene-su-rechazo-y-crecen-las-dudas/",
+  "publicado": "2026-12-10T09:38:25+00:00",
+  "id": "c496ebf8e6eff6f8",
+  "titulo_norm": "se recalienta la pelea por las reelecciones el massismo sostiene su rechazo y crecen las dudas",
+  "resumen": "Nota de Provincia Noticias que describe cómo se reavivó la disputa por las reelecciones. Destaca que el massismo sostiene su rechazo y que crecen las dudas dentro del espacio sobre la postura a seguir.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T11:19:18+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "elDiarioAR.com",
   "autor": "elDiarioAR.com",
