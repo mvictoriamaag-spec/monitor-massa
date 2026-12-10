@@ -241,6 +241,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Letra Chica",
+  "autor": "La Letra Chica",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador ratificó su rechazo a las reelecciones indefinidas",
+  "texto": "",
+  "url": "https://laletrachica.com.ar/nota/27105/el-frente-renovador-ratifico-su-rechazo-a-las-reelecciones-indefinidas/",
+  "publicado": "2026-12-10T13:33:13+00:00",
+  "id": "88a9cdd12d632aa1",
+  "titulo_norm": "el frente renovador ratificó su rechazo a las reelecciones indefinidas",
+  "resumen": "La Letra Chica informa que el Frente Renovador ratificó su rechazo a las reelecciones indefinidas. La nota sólo tiene título disponible, por lo que el espacio político nombrado aparece como emisor de una postura institucional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T18:50:21+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Medios Rioja",
   "autor": "Medios Rioja",
   "tipo": "nota",
