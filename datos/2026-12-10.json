@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Radio Mitre",
+  "autor": "Radio Mitre",
+  "tipo": "nota",
+  "titulo": "Elecciones 2027: una nueva encuesta midió un posible balotaje entre Javier Milei y Sergio Massa",
+  "texto": "Una encuesta nacional de QSocial mostró que Sergio Massa superaría a Javier Milei en un eventual balotaje presidencial de 2027",
+  "url": "https://radiomitre.cienradios.com/politica/elecciones-2027-una-nueva-encuesta-midio-un-posible-balotaje-entre-javier-milei-y-sergio-massa/",
+  "publicado": "2026-12-10T10:30:00+00:00",
+  "id": "f268d2b0ec0331be",
+  "titulo_norm": "elecciones 2027 una nueva encuesta midió un posible balotaje entre javier milei y sergio massa",
+  "resumen": "Una encuesta nacional de QSocial indica que Sergio Massa superaría a Javier Milei en un eventual balotaje presidencial de 2027. La nota es de tipo noticia sobre sondeos electorales y ubica a Massa como candidato competitivo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T10:34:01+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "DangDai",
+  "autor": "DangDai",
+  "tipo": "nota",
+  "titulo": "Un concejal de Avellaneda pidió una \"inserción inteligente\" de Argentina en China tras reunirse con Massa",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWVlkQllrY3lBZGMzUnUyV0JUOVRGUDZPYlBmLUZVMDNZTW1ZbkRXVXYwSjVVclpqNDVzVmRaZjdZZzJ5dFRpNFk2VlNmcExhbERsbC1WVFBEa0hoRWhQclJEVzNnaUE1bEQ0NGFMOGx5LWlKNUIzc1owRHl6S3BHUnllQ3VPeExNa0NBdUZlSDNJUW1GSTZ4MzE4WndJVHQxN21FbE9MRmJ5SFBidm5Xb2E1QzJ1Uy10cHJscmJyUzYxLU83dU1DUmttMm40ZWl2bnBxRA?oc=5",
+  "publicado": "2026-12-10T10:29:04+00:00",
+  "id": "b635eefccf84887b",
+  "titulo_norm": "un concejal de avellaneda pidió una inserción inteligente de argentina en china tras reunirse con massa",
+  "resumen": "Un concejal de Avellaneda reclamó una \"inserción inteligente\" de Argentina en China tras reunirse con Massa. La mención es de tipo noticia sobre un encuentro político, sin más detalle en el texto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T10:34:01+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "elDiarioAR.com",
   "autor": "elDiarioAR.com",
   "tipo": "nota",
