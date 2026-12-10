@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Jorge Ferraresi visitó a Malena Galmarini en Tigre en medio de las tensiones entre el MDF y el Frente Renovador",
+  "texto": "Política | El referente del kicillofismo y aspirante a la Gobernación bonaerense en 2027 se reunió con la senadora provincial en momentos de importantes",
+  "url": "https://www.infoban.com.ar/10/12/2026/jorge-ferraresi-visito-a-malena-galmarini-en-tigre-en-medio-de-las-tensiones-entre-el-mdf-y-el-frente-renovador/",
+  "publicado": "2026-12-10T14:36:13+00:00",
+  "id": "7bb8c694e39edda4",
+  "titulo_norm": "jorge ferraresi visitó a malena galmarini en tigre en medio de las tensiones entre el mdf y el frente renovador",
+  "resumen": "Jorge Ferraresi, referente del kicillofismo y aspirante a la Gobernación bonaerense en 2027, visitó en Tigre a la senadora provincial Malena Galmarini, en medio de tensiones entre el MDF y el Frente Renovador.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T14:49:44+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Cronista | Chascomús",
   "autor": "El Cronista | Chascomús",
