@@ -16,6 +16,22 @@
   "recolectado": "2026-12-10T13:49:30+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Diario de Cuyo (San Juan)",
+  "autor": "Diario de Cuyo (San Juan)",
+  "tipo": "nota",
+  "titulo": "Giro electoral rumbo a 2027: una encuesta ubica a Massa cuatro puntos por encima de Milei en un balotaje",
+  "texto": "El exministro de Economía alcanzó el 45% de intención de voto frente al 41% del presidente. El crecimiento entre los votantes independientes y la reducción de los indecisos, las claves del relevamiento.",
+  "url": "https://www.diariodecuyo.com.ar/politica/giro-electoral-rumbo-2027-una-encuesta-ubica-massa-cuatro-puntos-encima-milei-un-balotaje-n6590815",
+  "publicado": "2026-12-10T13:34:52+00:00",
+  "id": "d1fc71dba24553ce",
+  "titulo_norm": "giro electoral rumbo a 2027 una encuesta ubica a massa cuatro puntos por encima de milei en un balotaje",
+  "resumen": "Una encuesta citada por Diario de Cuyo ubica a Sergio Massa con 45% de intención de voto frente a 41% de Javier Milei en un balotaje rumbo a 2027. Según el relevamiento, creció entre independientes y bajaron los indecisos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T14:04:35+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Medios Rioja",
   "autor": "Medios Rioja",
