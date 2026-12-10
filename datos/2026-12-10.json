@@ -16,6 +16,38 @@
   "recolectado": "2026-12-10T22:50:39+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Con Massa y dirigentes de distintos espacios, Chascomús homenajeó a Alfonsín a 43 años de la democracia",
+  "texto": "El dirigente del Frente Renovador participó del homenaje al expresidente en Chascomús, donde su familia entregó las llaves de su última casa al municipio. Antes del acto, respondió preguntas de la prensa y destacó la importancia de defender la libertad de expresión y el respeto por quienes piensan distinto. Leer más",
+  "url": "https://www.perfil.com/politica/con-massa-y-dirigentes-de-distintos-espacios-chascomus-homenajeo-a-alfonsin-a-43-anos-de-la-democracia-aXU1n6e0uDWt",
+  "publicado": "2026-12-10T22:36:36+00:00",
+  "id": "dc1017686a1f57e4",
+  "titulo_norm": "con massa y dirigentes de distintos espacios chascomús homenajeó a alfonsín a 43 años de la democracia",
+  "resumen": "Sergio Massa participó del homenaje a Alfonsín en Chascomús, junto a dirigentes de otros espacios, donde su familia entregó al municipio las llaves de su última casa. Antes del acto respondió preguntas de la prensa y destacó la defensa de la libertad de expresión y el respeto por quienes piensan distinto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T23:02:57+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "0343.com.ar",
+  "autor": "0343.com.ar",
+  "tipo": "nota",
+  "titulo": "Rosatti le tomó juramento a Guillermo Michel como integrante del Consejo de la Magistratura",
+  "texto": "El presidente de la Corte Suprema de Justicia de la Nación y del Consejo de la Magistratura, Horacio Rosatti, encabezó este jueves la ceremonia de jura del diputado nacional Guillermo Michel, quien se incorporó al organismo en representación del bloque del Partido Justicialista de la Cámara de Diputados.",
+  "url": "https://0343.com.ar/nacionales/rosatti-le-tomo-juramento-a-guillermo-michel-como-integrante-del-consejo-de-la-magistratura_1796941860",
+  "publicado": "2026-12-10T22:31:00+00:00",
+  "id": "438a3c37def9495b",
+  "titulo_norm": "rosatti le tomó juramento a guillermo michel como integrante del consejo de la magistratura",
+  "resumen": "Horacio Rosatti tomó juramento al diputado nacional Guillermo Michel como integrante del Consejo de la Magistratura, en representación del bloque del PJ de Diputados. Es una noticia institucional sobre la incorporación de Michel al organismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T23:02:57+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
@@ -142,6 +174,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-10T19:05:16+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Uno Entre Rios",
+  "autor": "Uno Entre Rios",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel asumió en el Consejo de la Magistratura de la Nación",
+  "texto": "Guillermo Michel juró en el Consejo de la Magistratura por el bloque del PJ de Diputados. El acto fue presidido por Rosatti en el Palacio de Justicia.",
+  "url": "https://www.unoentrerios.com.ar/el-pais/guillermo-michel-asumio-el-consejo-la-magistratura-la-nacion-n10296862.html",
+  "publicado": "2026-12-10T18:32:00+00:00",
+  "id": "bde81175819502e7",
+  "titulo_norm": "guillermo michel asumió en el consejo de la magistratura de la nación",
+  "resumen": "Guillermo Michel, del Frente Renovador, juró como integrante del Consejo de la Magistratura en representación del bloque del PJ de Diputados. La ceremonia fue presidida por Horacio Rosatti en el Palacio de Justicia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T23:02:57+00:00"
  },
  {
   "plataforma": "interior",
