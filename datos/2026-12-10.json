@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Massa reivindicó a Alfonsín y destacó los valores democráticos: \"Siempre, siempre\"",
+  "texto": "El dirigente del Frente Renovador participó del homenaje al expresidente en Chascomús, donde su familia entregó las llaves de su última casa al municipio. Antes del acto, respondió preguntas de la prensa y destacó la importancia de defender la libertad de expresión y el respeto por quienes piensan distinto. Leer más",
+  "url": "https://www.perfil.com/politica/massa-reivindico-a-alfonsin-y-destaco-los-valores-democraticos-siempre-siempre-aXU1n6e0uDWt",
+  "publicado": "2026-12-10T22:36:36+00:00",
+  "id": "6ab138f8ef23a8bf",
+  "titulo_norm": "massa reivindicó a alfonsín y destacó los valores democráticos siempre siempre",
+  "resumen": "Massa participó del homenaje a Raúl Alfonsín en Chascomús, donde su familia entregó la última casa del expresidente al municipio. Antes del acto, destacó la defensa de la libertad de expresión y el respeto a quienes piensan distinto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T22:50:39+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
