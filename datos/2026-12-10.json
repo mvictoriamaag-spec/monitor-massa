@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Reelecciones indefinidas: Kicillof pide tratar el tema sin importar la autoría del proyecto",
+  "texto": "El gobernador bonaerense sostiene la iniciativa de Ayelén Durán, pero admite que la reforma puede aprobarse con el impulso de otro legislador. El Frente Renovador rechaza los cambios, aunque no anticipa un bloqueo dentro de Fuerza Patria",
+  "url": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/",
+  "publicado": "2026-12-10T17:18:00+00:00",
+  "id": "83fda1596da97b1d",
+  "titulo_norm": "reelecciones indefinidas kicillof pide tratar el tema sin importar la autoría del proyecto",
+  "resumen": "Kicillof respalda tratar el proyecto de reelecciones indefinidas de Ayelén Durán sin importar su autoría. El Frente Renovador rechaza los cambios, aunque no anticipa un bloqueo dentro de Fuerza Patria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-10T17:20:12+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
   "tipo": "nota",
