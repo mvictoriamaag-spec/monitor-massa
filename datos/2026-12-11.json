@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Ámbito",
+  "autor": "Ámbito",
+  "tipo": "nota",
+  "titulo": "El massista Alexis Guerrera vuelve a presidir la Cámara de Diputados bonaerense",
+  "texto": "El dirigente anunció su regreso a la conducción del cuerpo y llamó a construir consensos entre los distintos bloques para afrontar los desafíos de 2027.",
+  "url": "https://www.ambito.com/politica/el-massista-alexis-guerrera-vuelve-presidir-la-camara-diputados-bonaerense-n6355064",
+  "publicado": "2026-12-11T21:45:00+00:00",
+  "id": "f3b926938cf88930",
+  "titulo_norm": "el massista alexis guerrera vuelve a presidir la cámara de diputados bonaerense",
+  "resumen": "El massista Alexis Guerrera anunció que vuelve a presidir la Cámara de Diputados bonaerense. Llamó a construir consensos entre los distintos bloques para afrontar los desafíos de 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T21:53:37+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Cuarto Político",
   "autor": "Cuarto Político",
