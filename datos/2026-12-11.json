@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Política y Medios",
+  "autor": "Política y Medios",
+  "tipo": "nota",
+  "titulo": "Con el homenaje a Raúl Alfonsín como marco, Sergio Massa compartió escenario con Gerardo Zamora y envió una señal de amplitud hacia 2027",
+  "texto": "Durante el acto de transferencia de la casa familiar del expresidente al municipio bonaerense conducido por el intendente massista Javier Gastón, el",
+  "url": "http://politicaymedios.com.ar/nota/25119/con-el-homenaje-a-raul-alfonsin-como-marco-sergio-massa-compartio-escenario-con-gerardo-zamora-y-envio-una-senal-de-amplitud-hacia-2027/",
+  "publicado": "2026-12-11T15:01:13+00:00",
+  "id": "ca76d5c61fe1c45d",
+  "titulo_norm": "con el homenaje a raúl alfonsín como marco sergio massa compartió escenario con gerardo zamora y envió una señal de ampl",
+  "resumen": "Sergio Massa compartió escenario con Gerardo Zamora durante el acto de transferencia de la casa familiar de Raúl Alfonsín al municipio bonaerense de Javier Gastón. La nota interpreta el gesto como una señal de amplitud hacia 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T15:07:45+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Cronos noticias",
   "autor": "Cronos noticias",
