@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Con foco en la unidad, Massa participó de un homenaje a Alfonsín y convocó a fortalecer la democracia",
+  "texto": "A 43 años de la recuperación democrática, Sergio Massa, dirigentes peronistas y radicales participaron en Chascomús de un homenaje a Raúl Alfonsín",
+  "url": "https://www.eldestapeweb.com/politica/foco-unidad-massa-participo-homenaje-alfonsin-convoco-fortalecer-democracia-20261210211926",
+  "publicado": "2026-12-11T00:31:41+00:00",
+  "id": "b4df893469a081fa",
+  "titulo_norm": "con foco en la unidad massa participó de un homenaje a alfonsín y convocó a fortalecer la democracia",
+  "resumen": "Sergio Massa participó en Chascomús de un homenaje a Raúl Alfonsín por los 43 años de la recuperación democrática, junto a dirigentes peronistas y radicales. Llamó a fortalecer la democracia y a priorizar la unidad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T00:35:58+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Radio del Plata",
   "autor": "Radio del Plata",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-11T00:21:00+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "NewsDigitales",
+  "autor": "NewsDigitales",
+  "tipo": "nota",
+  "titulo": "Massa se juntó con dirigentes de Kicillof, CFK y la UCR por Alfonsín: \"Siempre democracia\"",
+  "texto": "",
+  "url": "https://www.newsdigitales.com/politica/352235-massa-se-junto-con-dirigentes-de-kicillof-cfk-y-la-ucr-por-alfonsin-siempre-democracia/",
+  "publicado": "2026-12-11T00:00:00+00:00",
+  "id": "90b332281afc58a3",
+  "titulo_norm": "massa se juntó con dirigentes de kicillof cfk y la ucr por alfonsín siempre democracia",
+  "resumen": "Massa se juntó con dirigentes vinculados a Kicillof, Cristina Fernández de Kirchner y la UCR en un homenaje a Alfonsín, con el mensaje \"Siempre democracia\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T00:35:58+00:00"
  },
  {
   "plataforma": "portal",
