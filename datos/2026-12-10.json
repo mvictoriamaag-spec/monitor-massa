@@ -784,6 +784,22 @@
   "recolectado": "2026-12-10T14:19:46+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Diario Nuevo Día",
+  "autor": "Diario Nuevo Día",
+  "tipo": "nota",
+  "titulo": "Javier Milei exhibe su plan, Mauricio Macri cuida el PRO y Sergio Massa busca aliados: la disputa por el poder en 2027",
+  "texto": "Un jueves con aires electorales: Pilar, Chascomús y la Ciudad concentran tres convocatorias con estrategias distintas para el oficialismo y la oposición.",
+  "url": "https://www.eldiarionuevodia.com.ar/nacionales/javier-milei-exhibe-su-plan-mauricio-macri-cuida-el-pro-y-sergio-massa-busca-aliados-la-disputa-por-el-poder-en-2027-5425/",
+  "publicado": "2026-12-10T14:00:24+00:00",
+  "id": "c686b2f5da1a7a82",
+  "titulo_norm": "javier milei exhibe su plan mauricio macri cuida el pro y sergio massa busca aliados la disputa por el poder en 2027",
+  "resumen": "Análisis sobre la disputa por el poder rumbo a 2027: Sergio Massa busca aliados, mientras Javier Milei exhibe su plan y Mauricio Macri cuida el PRO. Tres convocatorias en Pilar, Chascomús y CABA muestran estrategias del oficialismo y la oposición.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T13:52:40+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "MDZ Online",
   "autor": "MDZ Online",
