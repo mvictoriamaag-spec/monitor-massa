@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Cronos noticias",
+  "autor": "Cronos noticias",
+  "tipo": "nota",
+  "titulo": "Massa sumó una nueva foto a su álbum de candidato presidencial: reunión con dirigentes radicales y kicillofistas",
+  "texto": "",
+  "url": "https://infocronos.com.ar/nota/59300/massa-sumo-una-nueva-foto-a-su-album-de-candidato-presidencial-reunion-con-dirigentes-radicales-y-kicillofistas/",
+  "publicado": "2026-12-11T14:40:26+00:00",
+  "id": "d6582359e16757ab",
+  "titulo_norm": "massa sumó una nueva foto a su álbum de candidato presidencial reunión con dirigentes radicales y kicillofistas",
+  "resumen": "Nota que informa una reunión de Sergio Massa con dirigentes radicales y kicillofistas, presentada como una nueva imagen de su perfil de candidato presidencial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T14:52:58+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
   "tipo": "nota",
