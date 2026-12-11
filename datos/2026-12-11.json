@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Katopodis y Cascallares, los kicillofistas enviados al acto de Chascomus con Massa",
+  "texto": "El Ministro y el Diputado Bonaerense, uno pre-precandidato a Gobernador y otro armador del kicillofismo, fueron señal de paz en el acto en el que se reconoció a Raúl Alfonsín.",
+  "url": "https://www.lanoticiaweb.com.ar/katopodis-y-cascallares-los-kicillofistas-enviados-al-acto-de-chascomus-con-massa/",
+  "publicado": "2026-12-11T12:39:30+00:00",
+  "id": "a5cd90d342a9606b",
+  "titulo_norm": "katopodis y cascallares los kicillofistas enviados al acto de chascomus con massa",
+  "resumen": "Crónica del acto con Sergio Massa en Chascomús, en el que se reconoció a Raúl Alfonsín. Katopodis y Cascallares, figuras del kicillofismo, fueron enviados al evento como señal de paz.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T13:22:39+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "NoticiaBAIRES",
   "autor": "NoticiaBAIRES",
   "tipo": "nota",
