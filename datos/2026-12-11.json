@@ -80,6 +80,22 @@
   "recolectado": "2026-12-11T12:07:30+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "La Letra Chica",
+  "autor": "La Letra Chica",
+  "tipo": "nota",
+  "titulo": "Sergio Massa mandó un mensaje al interior del peronismo",
+  "texto": "",
+  "url": "https://laletrachica.com.ar/nota/27115/sergio-massa-mando-un-mensaje-al-interior-del-peronismo/",
+  "publicado": "2026-12-11T11:22:12+00:00",
+  "id": "706bfdc44f064ba2",
+  "titulo_norm": "sergio massa mandó un mensaje al interior del peronismo",
+  "resumen": "Sergio Massa envía un mensaje dirigido al interior del peronismo, en una noticia política publicada por La Letra Chica.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T14:22:48+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "PINAMAR 24",
   "autor": "PINAMAR 24",
