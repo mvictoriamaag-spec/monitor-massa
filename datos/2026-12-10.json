@@ -336,6 +336,22 @@
   "recolectado": "2026-12-10T23:02:57+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Perspectiva Sur",
+  "autor": "Perspectiva Sur",
+  "tipo": "nota",
+  "titulo": "El Presidente inaugurará este martes el Mercado Lomas, junto a Massa y Kicillof",
+  "texto": "Alberto Fernández, acompañado por su flamante ministro de Economía y el gobernador bonaerense, concurrirá al evento a realizarse en Lomas de Zamora. En tanto, el jefe de Gabinete se reunirá con el ministro de Educación y dirigentes del Movimiento Evita.",
+  "url": "https://www.perspectivasur.com/111632-el-presidente-inaugurara-este-martes-el-mercado-lomas-junto-a-massa-y-kicillof",
+  "publicado": "2026-12-10T22:32:00+00:00",
+  "id": "3d2a250680c1435a",
+  "titulo_norm": "el presidente inaugurará este martes el mercado lomas junto a massa y kicillof",
+  "resumen": "Alberto Fernández inaugurará el Mercado Lomas en Lomas de Zamora junto a Sergio Massa y Axel Kicillof. Según la nota, el jefe de Gabinete se reunirá en la misma jornada con el ministro de Educación y dirigentes del Movimiento Evita.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T12:22:33+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "0343.com.ar",
   "autor": "0343.com.ar",

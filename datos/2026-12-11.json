@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "dataene.com.ar",
+  "autor": "dataene.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa reunió a peronistas y radicales en un homenaje a Alfonsín",
+  "texto": "Los hijos del expresidente donaron su casa al municipio a 43 años del retorno democrático. Kicillof faltó, pero envió representantes.",
+  "url": "https://dataene.com.ar/nota/17422/massa-reunio-a-peronistas-y-radicales-en-un-homenaje-a-alfonsin",
+  "publicado": "2026-12-11T12:03:21+00:00",
+  "id": "8f211f2ab69c6213",
+  "titulo_norm": "massa reunió a peronistas y radicales en un homenaje a alfonsín",
+  "resumen": "Sergio Massa reunió a dirigentes peronistas y radicales en un homenaje a Raúl Alfonsín. Los hijos del expresidente donaron su casa al municipio por los 43 años del retorno democrático. Kicillof no asistió, aunque envió representantes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T12:22:33+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "La Plata 1",
   "autor": "La Plata 1",
