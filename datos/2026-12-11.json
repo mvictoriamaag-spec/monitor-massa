@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Nelson Romero participó del homenaje a Alfonsín en Chascomús con Massa",
+  "texto": "En el evento que hizo ruido en la política nacional por la aparición del ex candidato a Presidente, el dirigente radical de Tres de Febrero dijo presente. Habló con LaNoticiaWeb sobre el tema.",
+  "url": "https://www.lanoticiaweb.com.ar/nelson-romero-participo-del-homenaje-a-alfonsin-en-chascomus-con-massa/",
+  "publicado": "2026-12-11T17:20:32+00:00",
+  "id": "5cbc21e1ed6ccb1b",
+  "titulo_norm": "nelson romero participó del homenaje a alfonsín en chascomús con massa",
+  "resumen": "El dirigente radical Nelson Romero, de Tres de Febrero, participó del homenaje a Alfonsín en Chascomús, evento con Sergio Massa que generó repercusión en la política nacional. Romero habló con el medio sobre el tema.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T17:23:24+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Letra P",
   "autor": "Letra P",
