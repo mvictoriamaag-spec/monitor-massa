@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Jorge Capitanich habló de la interna del PJ y evitó respaldar a Kicillof o Massa: “Prefiero al que salga por consenso”",
+  "texto": "El senador de Fuerza Patria presentó junto a Raúl Bittel distintas alternativas para reorganizar el partido y definir las candidaturas de 2027. En diálogo con Infobae al Regreso, también expuso sus diferencias con Milei en materia económica",
+  "url": "https://www.infobae.com/politica/2026/12/11/jorge-capitanich-hablo-de-la-interna-del-pj-y-evito-respaldar-a-kicillof-o-massa-prefiero-al-que-salga-por-consenso/",
+  "publicado": "2026-12-11T23:41:22+00:00",
+  "id": "112006bfe403853e",
+  "titulo_norm": "jorge capitanich habló de la interna del pj y evitó respaldar a kicillof o massa prefiero al que salga por consenso",
+  "resumen": "El senador Jorge Capitanich, junto a Raúl Bittel, propuso alternativas para reorganizar el PJ y definir las candidaturas de 2027. Evitó respaldar a Kicillof o a Massa y prefirió una salida por consenso. También expuso diferencias con Milei en materia económica.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T23:54:07+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Info Blanco Sobre Negro",
+  "autor": "Info Blanco Sobre Negro",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera volvió a la presidencia de Diputados bonaerenses y reemplazó a Dichiara",
+  "texto": "",
+  "url": "https://www.infoblancosobrenegro.com/nota/115965/alexis-guerrera-volvio-a-la-presidencia-de-diputados-bonaerenses-y-reemplazo-a-dichiara/",
+  "publicado": "2026-12-11T23:32:35+00:00",
+  "id": "1fc33b8539861632",
+  "titulo_norm": "alexis guerrera volvió a la presidencia de diputados bonaerenses y reemplazó a dichiara",
+  "resumen": "Alexis Guerrera recuperó la presidencia de la Cámara de Diputados bonaerense, reemplazando a Dichiara. La noticia se refiere al dirigente del Frente Renovador.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T23:54:07+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Democracia",
   "autor": "Diario Democracia",
@@ -206,6 +238,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-11T15:22:51+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Política Argentina",
+  "autor": "Política Argentina",
+  "tipo": "nota",
+  "titulo": "Un homenaje a Raúl Alfonsín en Chascomús concentró a Sergio Massa, Raul Alfonsín y dirigentes de otros espacios",
+  "texto": "Con Sergio Massa, Ricardo Alfonsín y referentes de distintos espacios, Chascomús celebró los 43 años de democracia y abrió la casa museo.",
+  "url": "https://www.politicargentina.com/notas/202612/77613-un-homenaje-a-raul-alfonsin-en-chascomus-concentro-a-sergio-massa-raul-alfonsin-y-dirigentes-de-otros-espacios.html",
+  "publicado": "2026-12-11T14:30:12+00:00",
+  "id": "5f66cb2e2ea8a5b4",
+  "titulo_norm": "un homenaje a raúl alfonsín en chascomús concentró a sergio massa raul alfonsín y dirigentes de otros espacios",
+  "resumen": "Sergio Massa participó junto a Ricardo Alfonsín y referentes de otros espacios en un homenaje a Raúl Alfonsín en Chascomús. El acto celebró los 43 años de democracia y la apertura de la casa museo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T23:54:07+00:00"
  },
  {
   "plataforma": "interior",
