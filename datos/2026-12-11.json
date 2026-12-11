@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "NoticiaBAIRES",
+  "autor": "NoticiaBAIRES",
+  "tipo": "nota",
+  "titulo": "Kicillof busca votos para habilitar las reelecciones indefinidas y el massismo marca distancia",
+  "texto": "",
+  "url": "https://noticiabaires.com.ar/kicillof-busca-votos-para-habilitar-las-reelecciones-indefinidas-y-el-massismo-marca-distancia/",
+  "publicado": "2026-12-11T12:36:00+00:00",
+  "id": "87ba0ebe2c5690f8",
+  "titulo_norm": "kicillof busca votos para habilitar las reelecciones indefinidas y el massismo marca distancia",
+  "resumen": "Kicillof busca votos para habilitar las reelecciones indefinidas, y el massismo marca distancia de esa iniciativa. La nota alude a una posición del espacio de Sergio Massa frente al gobernador bonaerense.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T13:07:32+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "dataene.com.ar",
   "autor": "dataene.com.ar",
   "tipo": "nota",
