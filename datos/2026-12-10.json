@@ -256,6 +256,22 @@
   "recolectado": "2026-12-10T23:51:12+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "El Chubut",
+  "autor": "El Chubut",
+  "tipo": "nota",
+  "titulo": "El PJ, el Frente Renovador y Chubut Somos Todos empiezan a darle forma a una alianza para 2027",
+  "texto": "El Partido Justicialista de Chubut, el Frente Renovador y Chubut Somos Todos (Chusoto) comenzaron a darle forma a una alianza electoral con vistas a las elecciones de 2027. Este miércoles por la noche, representantes de esos espacios, junto al Partido del Trabajo y del Pueblo y el Partido de la Victoria, mantuvieron una reunión para avanzar en la conformación de un frente político.",
+  "url": "https://www.elchubut.com.ar/regionales/2026-12-10-20-19-0-el-pj-el-frente-renovador-y-chubut-somos-todos-empiezan-a-darle-forma-a-una-alianza-para-2027",
+  "publicado": "2026-12-10T23:19:00+00:00",
+  "id": "120aa694294eaa0d",
+  "titulo_norm": "el pj el frente renovador y chubut somos todos empiezan a darle forma a una alianza para 2027",
+  "resumen": "El PJ de Chubut, el Frente Renovador y Chusoto comenzaron a dar forma a una alianza electoral para 2027. Representantes de esos espacios, junto al PTP y al Partido de la Victoria, se reunieron para avanzar en un frente político.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T03:21:39+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Flipr.news",
   "autor": "Flipr.news",
@@ -702,6 +718,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-10T14:49:44+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Cronos noticias",
+  "autor": "Cronos noticias",
+  "tipo": "nota",
+  "titulo": "El massismo se plantó ante Kicillof y ratificó su rechazo a las reelecciones indefinidas",
+  "texto": "",
+  "url": "https://infocronos.com.ar/nota/59285/el-massismo-se-planto-ante-kicillof-y-ratifico-su-rechazo-a-las-reelecciones-indefinidas/",
+  "publicado": "2026-12-10T14:03:00+00:00",
+  "id": "b82559970cc32440",
+  "titulo_norm": "el massismo se plantó ante kicillof y ratificó su rechazo a las reelecciones indefinidas",
+  "resumen": "El massismo se reunió con Axel Kicillof y ratificó su rechazo a las reelecciones indefinidas. La nota pone al espacio del Frente Renovador en posición crítica frente a esa iniciativa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T03:21:39+00:00"
  },
  {
   "plataforma": "portal",
