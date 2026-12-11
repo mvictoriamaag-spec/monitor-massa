@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Democracia",
+  "autor": "Diario Democracia",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera vuelve a presidir la Cámara de Diputados bonaerense",
+  "texto": "",
+  "url": "https://www.diariodemocracia.com/provinciales/349282-alexis-guerrera-vuelve-a-presidir-la-camara-de-dip/",
+  "publicado": "2026-12-11T22:28:25+00:00",
+  "id": "12af488440edbf64",
+  "titulo_norm": "alexis guerrera vuelve a presidir la cámara de diputados bonaerense",
+  "resumen": "Noticia que informa que Alexis Guerrera, dirigente del Frente Renovador, vuelve a presidir la Cámara de Diputados bonaerense. Se trata de un hecho institucional sobre su rol legislativo, sin crítica ni apoyo explícito a Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T22:54:08+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "La Posta del Noroeste",
   "autor": "La Posta del Noroeste",
