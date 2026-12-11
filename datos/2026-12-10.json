@@ -401,6 +401,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "elheraldo.com.ar",
+  "autor": "elheraldo.com.ar",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel juró en el Consejo de la Magistratura y ocupará la banca del PJ en Diputados",
+  "texto": "El legislador entrerriano asumió junto a los otros siete representantes del Congreso.",
+  "url": "https://www.elheraldo.com.ar/noticias/politica/guillermo-michel-juro-en-el-consejo-de-la-magistratura-y-ocupara-la-banca-del-pj-en-diputados",
+  "publicado": "2026-12-10T21:00:00+00:00",
+  "id": "98c62aad50dea0fc",
+  "titulo_norm": "guillermo michel juró en el consejo de la magistratura y ocupará la banca del pj en diputados",
+  "resumen": "Noticia institucional: Guillermo Michel, legislador entrerriano, juró como representante del Congreso en el Consejo de la Magistratura y ocupará la banca del PJ en Diputados. Asumió junto a otros siete representantes del Congreso.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T03:06:17+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diario El Argentino",
   "autor": "Diario El Argentino",
   "tipo": "nota",
