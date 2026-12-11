@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "La Plata 1",
+  "autor": "La Plata 1",
+  "tipo": "nota",
+  "titulo": "Tolosa Paz, junto a Massa y Ricardo Alfonsín, pidió construir un “frente político amplio”",
+  "texto": "La diputada nacional participó de un homenaje al expresidente en Chascomús, cuestionó al gobierno de Javier Milei y convocó a superar las diferencias entre...",
+  "url": "https://www.laplata1.com/2026-12-11/tolosa-paz-junto-a-massa-y-ricardo-alfonsin-pidio-construir-un-frente-politico-amplio-127539/",
+  "publicado": "2026-12-11T11:46:00+00:00",
+  "id": "cdb52c2f3400a6da",
+  "titulo_norm": "tolosa paz junto a massa y ricardo alfonsín pidió construir un frente político amplio",
+  "resumen": "La diputada nacional Tolosa Paz participó de un homenaje al expresidente en Chascomús junto a Sergio Massa y Ricardo Alfonsín, cuestionó al gobierno de Javier Milei y convocó a construir un frente político amplio que supere las diferencias.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T12:07:30+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "PINAMAR 24",
   "autor": "PINAMAR 24",
   "tipo": "nota",
