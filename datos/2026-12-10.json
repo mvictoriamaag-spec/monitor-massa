@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Massa compartió una foto política transversal en Chascomús y reivindicó el legado de Alfonsín",
+  "texto": "La figura de Raúl Alfonsín reunió este jueves en Chascomús a dirigentes de distintas tradiciones políticas, en una convocatoria que tuvo a Sergio Massa como uno de sus principales protagonistas. El encuentro, que conmemoró los 43 años del regreso de la democracia, reunió a representantes del peronismo, el radicalismo y otros sectores de la vida … Continuar leyendo \"Massa compartió una foto política transversal en Chascomús y reivindicó el legado de Alfonsín\"",
+  "url": "https://www.lanoticiaweb.com.ar/massa-compartio-una-foto-politica-transversal-en-chascomus-y-reivindico-el-legado-de-alfonsin/",
+  "publicado": "2026-12-11T00:53:47+00:00",
+  "id": "0acf93041ff4dbba",
+  "titulo_norm": "massa compartió una foto política transversal en chascomús y reivindicó el legado de alfonsín",
+  "resumen": "Nota sobre un encuentro en Chascomús por los 43 años de la democracia, donde Sergio Massa fue uno de los protagonistas. Reunió a dirigentes del peronismo y el radicalismo y reivindicó el legado de Raúl Alfonsín.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T01:02:46+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Destape",
   "autor": "El Destape",
@@ -270,6 +286,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-10T22:20:44+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diario El Argentino",
+  "autor": "Diario El Argentino",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel asumió como integrante del Consejo de la Magistratura de la Nación",
+  "texto": "El diputado nacional entrerriano prestó juramento este jueves ante el presidente de la Corte Suprema de Justicia, Horacio Rosatti. Integrará el organismo en representación del bloque del Partido Justicialista de la Cámara de Diputados.",
+  "url": "https://diarioelargentino.com/politica/guillermo-michel-asumio-como-integrante-del-consejo-de-la-magistratura-de-la-nacion.htm",
+  "publicado": "2026-12-10T19:56:30+00:00",
+  "id": "804e31d37fe85b9c",
+  "titulo_norm": "guillermo michel asumió como integrante del consejo de la magistratura de la nación",
+  "resumen": "Noticia sobre la asunción de Guillermo Michel, diputado nacional, como integrante del Consejo de la Magistratura en representación del bloque del PJ en Diputados. Prestó juramento ante Horacio Rosatti.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T01:02:46+00:00"
  },
  {
   "plataforma": "interior",
