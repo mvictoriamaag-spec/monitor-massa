@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "PINAMAR 24",
+  "autor": "PINAMAR 24",
+  "tipo": "nota",
+  "titulo": "Un homenaje a Raúl Alfonsín en Chascomús reunió a Massa y dirigentes de distintos sectores opositores",
+  "texto": "El encuentro, realizado al cumplirse 43 años del regreso de la democracia, reunió a referentes del peronismo, el radicalismo y otros espacios políticos. La presencia de Sergio Massa y dirigentes cercanos a Axel Kicillof mostró un nuevo acercamiento para construir una alternativa electoral de cara a 2027.",
+  "url": "https://www.pinamar24.com.ar/nota/1112202602201125/un-homenaje-a-ra-l-alfons-n-en-chascom-s-reuni-a-massa-y-dirigentes-de-distintos-sectores-opositores",
+  "publicado": "2026-12-11T05:49:06+00:00",
+  "id": "2e281a8bb5c9299b",
+  "titulo_norm": "un homenaje a raúl alfonsín en chascomús reunió a massa y dirigentes de distintos sectores opositores",
+  "resumen": "Nota sobre un homenaje a Raúl Alfonsín en Chascomús, al cumplirse 43 años de la democracia, con referentes del peronismo y el radicalismo. Sergio Massa asistió junto a dirigentes cercanos a Axel Kicillof, en un acercamiento hacia una alternativa electoral de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T06:36:46+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
