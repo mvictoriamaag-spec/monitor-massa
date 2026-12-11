@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Sergio Massa, Alfonsín y dirigentes de la oposición compartieron un acto por el Día de la Democracia en Chascomús",
+  "texto": "Política | Sergio Massa, Ricardo Alfonsín, Gabriel Katopodis y el intendente de San Fernando, Juan Andreotti, participaron del encuentro que reunió a",
+  "url": "https://www.infoban.com.ar/10/12/2026/sergio-massa-alfonsin-y-dirigentes-de-la-oposicion-compartieron-un-acto-por-el-dia-de-la-democracia-en-chascomus/",
+  "publicado": "2026-12-11T01:55:30+00:00",
+  "id": "fe8f11f5c52dfb1d",
+  "titulo_norm": "sergio massa alfonsín y dirigentes de la oposición compartieron un acto por el día de la democracia en chascomús",
+  "resumen": "Sergio Massa, Ricardo Alfonsín, Gabriel Katopodis y Juan Andreotti participaron de un acto por el Día de la Democracia en Chascomús. La nota reseña el encuentro entre dirigentes de la oposición, sin detalles adicionales del contenido.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T02:06:04+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diputados Bonaerenses",
   "autor": "Diputados Bonaerenses",
@@ -62,6 +78,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-11T01:02:46+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "Chascomús: Sergio Massa compartió el homenaje a Alfonsín con dirigentes de distintos espacios",
+  "texto": "Sergio Massa participó del homenaje a Alfonsín en Chascomús junto a dirigentes de distintos espacios y respondió sobre la interna de cara a 2027.",
+  "url": "https://norteonline.com.ar/sergio-massa-chascomus-homenaje-alfonsin/?amp=1",
+  "publicado": "2026-12-11T00:43:39+00:00",
+  "id": "e868efe3d77a66f5",
+  "titulo_norm": "chascomús sergio massa compartió el homenaje a alfonsín con dirigentes de distintos espacios",
+  "resumen": "Sergio Massa participó del homenaje a Raúl Alfonsín en Chascomús junto a dirigentes de distintos espacios. Además, respondió consultas sobre la interna de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T02:06:04+00:00"
  },
  {
   "plataforma": "nacional",
