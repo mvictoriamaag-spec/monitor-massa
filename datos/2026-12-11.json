@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Identidad Correntina",
+  "autor": "Identidad Correntina",
+  "tipo": "nota",
+  "titulo": "Massa en Posadas: respaldo a yerbateros y pedido de reglas justas",
+  "texto": "Sergio Massa visitÃ³ Posadas y se reuniÃ³ con productores yerbateros y jÃ³venes misioneros. CuestionÃ³ la desregulaciÃ³n del sector, reclamÃ³ reglas claras y pidiÃ³ mÃ¡s oportunidades para el interior.âEn la Argentina, la yerba mate no es solo una ...",
+  "url": "https://www.identidadcorrentina.com.ar/noticia/48714_massa-en-posadas-respaldo-a-yerbateros-y-pedido-de-reglas-justas.htm",
+  "publicado": "2026-12-11T18:06:24+00:00",
+  "id": "0f6e0b60ded250fd",
+  "titulo_norm": "massa en posadas respaldo a yerbateros y pedido de reglas justas",
+  "resumen": "Sergio Massa visitó Posadas y se reunió con productores yerbateros y jóvenes misioneros. Cuestionó la desregulación del sector, reclamó reglas claras y pidió más oportunidades para el interior.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T18:08:22+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
