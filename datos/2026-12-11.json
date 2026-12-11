@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Presupuesto: dictamen en Diputados, regreso de Guerrera y jugada clave de Cascallares",
+  "texto": "El massismo retomó este viernes el mando de la Cámara en simultáneo con el dictamen favorable en la comisión de Presupuesto. El vicepresidente del cuerpo y hombre de confianza del Gobernador, Mariano Cascallares, quedó oficialmente a cargo de articular las correcciones con Calle 6 para cerrar acuerdos entre lunes y martes y sesionar la próxima semana. El endeudamiento se tratará en 2027. La nota Presupuesto: dictamen en Diputados, regreso de Guerrera y jugada clave de Cascallares se publicó primero en Infocielo . Escrita por Gonzalo Seoane Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/presupuesto-dictamen-en-diputados-regreso-de-guerrera-y-jugada-clave-de-cascallares",
+  "publicado": "2026-12-11T20:12:05+00:00",
+  "id": "c4a418b18256add4",
+  "titulo_norm": "presupuesto dictamen en diputados regreso de guerrera y jugada clave de cascallares",
+  "resumen": "Nota sobre la Cámara de Diputados bonaerense: el massismo retoma la conducción del cuerpo con el regreso de Alexis Guerrera, en simultáneo con el dictamen de Presupuesto. Mariano Cascallares queda a cargo de negociar correcciones con Calle 6 para sesionar la semana próxima.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T20:23:33+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Identidad Correntina",
   "autor": "Identidad Correntina",
   "tipo": "nota",
