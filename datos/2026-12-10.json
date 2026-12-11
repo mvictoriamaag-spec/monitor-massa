@@ -64,6 +64,22 @@
   "recolectado": "2026-12-11T01:21:11+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "La Izquierda Diario",
+  "autor": "La Izquierda Diario",
+  "tipo": "nota",
+  "titulo": "Massa en Chascomús: foto de unidad ¿con la UCR? y disputas de cúpula rumbo a 2027",
+  "texto": "El referente del Frente Renovador reunió a dirigentes del peronismo y el radicalismo en un homenaje a Raúl Alfonsín. Después del encuentro de San Fernando por el Día de la Militancia a mediados de noviembre, Massa busca ampliar su armado opositor. Las diferencias dentro del PJ siguen abiertas y de lo único que no se habla es qué programa ofrecer frente al ajuste.",
+  "url": "https://www.laizquierdadiario.com/Massa-en-Chascomus-foto-de-unidad-con-la-UCR-y-disputas-de-cupula-rumbo-a-2027",
+  "publicado": "2026-12-11T00:57:34+00:00",
+  "id": "be03d95ed3022a4a",
+  "titulo_norm": "massa en chascomús foto de unidad con la ucr y disputas de cúpula rumbo a 2027",
+  "resumen": "Massa reunió a dirigentes del peronismo y el radicalismo en un homenaje a Raúl Alfonsín en Chascomús, tras el encuentro de San Fernando. La nota marca que busca ampliar su armado opositor y señala diferencias abiertas en el PJ rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T02:36:33+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
