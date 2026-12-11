@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "La Posta del Noroeste",
+  "autor": "La Posta del Noroeste",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera volvió a la presidencia de la Cámara de Diputados bonaerense",
+  "texto": "PROVINCIALES. El dirigente del Frente Renovador reemplazó a Alejandro Dichiara y estará al frente del Cuerpo durante el 2027. En",
+  "url": "https://lapostadelnoroeste.com.ar/alexis-guerrera-volvio-a-la-presidencia-de-la-camara-de-diputados-bonaerense/",
+  "publicado": "2026-12-11T22:13:34+00:00",
+  "id": "0f0e729ed64d7c1b",
+  "titulo_norm": "alexis guerrera volvió a la presidencia de la cámara de diputados bonaerense",
+  "resumen": "Alexis Guerrera, del Frente Renovador, volvió a presidir la Cámara de Diputados bonaerense en reemplazo de Alejandro Dichiara, y ejercerá el cargo durante 2027. Es una noticia institucional sobre la conducción legislativa provincial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T22:23:56+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Ámbito",
   "autor": "Ámbito",
