@@ -49,6 +49,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "Massa con radicales en Chascomús",
+  "texto": "El líder del Frente Renovador participó en un acto en la casa de Raúl Alfonsín por los 43 años de la recuperación de la democracia.",
+  "url": "https://www.lapoliticaonline.com/amp/364209-massa-con-radicales-en-chascomus/",
+  "publicado": "2026-12-11T15:35:24+00:00",
+  "id": "3ce363a1255d5fe6",
+  "titulo_norm": "massa con radicales en chascomús",
+  "resumen": "Noticia que informa que Sergio Massa, líder del Frente Renovador, participó en un acto con radicales en Chascomús, realizado en la casa de Raúl Alfonsín por los 43 años de la recuperación de la democracia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T17:53:26+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Política y Medios",
   "autor": "Política y Medios",
   "tipo": "nota",
