@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "El Observador Argentina",
+  "autor": "El Observador Argentina",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel asumió en el Consejo de la Magistratura junto a otros siete legisladores",
+  "texto": "El diputado nacional entrerriano juró como representante del bloque del Partido Justicialista en la Cámara baja. La ceremonia fue encabezada por Horacio Rosatti y contó con la presencia de Karina Milei, Martín Menem y representantes de distintos espacios políticos.",
+  "url": "https://www.elobservador.com/argentina/politica/guillermo-michel-asumio-el-consejo-la-magistratura-junto-otros-siete-legisladores-n6066898/amp",
+  "publicado": "2026-12-11T12:26:00+00:00",
+  "id": "9be875b3bebb83d8",
+  "titulo_norm": "guillermo michel asumió en el consejo de la magistratura junto a otros siete legisladores",
+  "resumen": "Guillermo Michel, diputado nacional entrerriano, juró como representante del bloque del PJ en el Consejo de la Magistratura junto a otros siete legisladores. La ceremonia fue encabezada por Horacio Rosatti, con presencia de Karina Milei y Martín Menem. Noticia institucional sin referencias a Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T14:07:44+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "dataene.com.ar",
   "autor": "dataene.com.ar",
   "tipo": "nota",
