@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini: Sergio Massa \"es el mejor candidato\" para ganarle a Javier Milei",
+  "texto": "En diálogo con Letra P, el diputado del Frente Renovador rechazó una interna cerrada del PJ, cuestionó la suspensión de las PASO y anticipó el rol clave de Buenos Aires.",
+  "url": "https://www.letrap.com.ar/politica/sebastian-galmarini-sergio-massa-es-el-mejor-candidato-ganarle-javier-milei-n5428914/amp",
+  "publicado": "2026-12-11T15:53:00+00:00",
+  "id": "87b9f115bb95ea32",
+  "titulo_norm": "sebastián galmarini sergio massa es el mejor candidato para ganarle a javier milei",
+  "resumen": "Sebastián Galmarini, diputado del Frente Renovador, dice en diálogo con Letra P que Sergio Massa es \"el mejor candidato\" para ganarle a Javier Milei. Rechaza una interna cerrada del PJ, cuestiona la suspensión de las PASO y anticipa un rol clave de Buenos Aires.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T16:53:18+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Política y Medios",
   "autor": "Política y Medios",
   "tipo": "nota",
