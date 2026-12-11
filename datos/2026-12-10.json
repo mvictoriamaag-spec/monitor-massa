@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Radio del Plata",
+  "autor": "Radio del Plata",
+  "tipo": "nota",
+  "titulo": "Operativo 2027: Massa encabezó un acto por Alfonsín junto al kicillofismo y radicales para ensayar un frente anti-Milei",
+  "texto": "A 43 años de la democracia, la oposición usó el homenaje en Chascomús para acelerar su armado electoral.",
+  "url": "https://amdelplata.com/operativo-2027-massa-encabezo-un-acto-por-alfonsin-junto-al-kicillofismo-y-radicales-para-ensayar-un-frente-anti-milei/",
+  "publicado": "2026-12-11T00:09:47+00:00",
+  "id": "6af1c0a6da6b3a69",
+  "titulo_norm": "operativo 2027 massa encabezó un acto por alfonsín junto al kicillofismo y radicales para ensayar un frente anti milei",
+  "resumen": "Radio del Plata informa que Sergio Massa encabezó un acto por Alfonsín en Chascomús junto a sectores del kicillofismo y radicales. Según el medio, la oposición usó el homenaje por los 43 años de democracia para acelerar su armado electoral de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T00:21:00+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "Un acto en homenaje a Alfonsín en Chascomús dejó una postal política con Massa y Zamora en primera fila",
+  "texto": "La casa del expresidente quedó abierta al público luego de la donación de su familia. A 43 años de la vuelta de la democracia, la actividad reunió a figuras de diversas tribus políticas del peronismo y la UCR.",
+  "url": "https://www.pagina12.com.ar/2026/12/11/un-acto-en-homenaje-a-alfonsin-en-chascomus-dejo-una-postal-politica-con-massa-y-zamora-en-primera-fila/",
+  "publicado": "2026-12-11T00:05:24+00:00",
+  "id": "2c9be37e02c46f11",
+  "titulo_norm": "un acto en homenaje a alfonsín en chascomús dejó una postal política con massa y zamora en primera fila",
+  "resumen": "Una nota de Página/12 describe un acto en homenaje a Alfonsín en Chascomús, con la casa del expresidente abierta al público tras la donación de su familia. Sergio Massa y Zamora aparecen en primera fila junto a figuras del peronismo y la UCR.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-11T00:21:00+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "0223.com.ar",
   "autor": "0223.com.ar",
   "tipo": "nota",
