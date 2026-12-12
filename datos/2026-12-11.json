@@ -161,6 +161,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Quinta Digital",
+  "autor": "La Quinta Digital",
+  "tipo": "nota",
+  "titulo": "Presencia de Massa y dirigentes de distintos espacios: Chascomús homenajeó a Alfonsín a 43 años de la demo",
+  "texto": "",
+  "url": "https://laquintadigital.com.ar/nota/10182/presencia-de-massa-y-dirigentes-de-distintos-espacios--chascomus-homenajeo-a-alfonsin-a-43-anos-de-la-democracia",
+  "publicado": "2026-12-11T22:38:23+00:00",
+  "id": "ef886e35a583a0b9",
+  "titulo_norm": "presencia de massa y dirigentes de distintos espacios chascomús homenajeó a alfonsín a 43 años de la demo",
+  "resumen": "La Quinta Digital informa sobre la presencia de Sergio Massa y de dirigentes de distintos espacios en Chascomús, en el homenaje a Raúl Alfonsín por los 43 años de la democracia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T05:24:35+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diario Democracia",
   "autor": "Diario Democracia",
   "tipo": "nota",
