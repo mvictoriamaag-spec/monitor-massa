@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Zona Norte Diario Online",
+  "autor": "Zona Norte Diario Online",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini cerró el año de Compromiso con Tigre: “Lo que no nos pueden robar es la alegría”",
+  "texto": "Compromiso con Tigre realizó este viernes por la noche su festejo de fin de año en el microestadio de la Universidad Tecnológica Nacional (UTN) de General",
+  "url": "https://www.zonanortediario.com.ar/11/12/2026/malena-galmarini-cerro-el-ano-de-compromiso-con-tigre-lo-que-no-nos-pueden-robar-es-la-alegria/",
+  "publicado": "2026-12-12T01:12:58+00:00",
+  "id": "32f1ba4330c8a180",
+  "titulo_norm": "malena galmarini cerró el año de compromiso con tigre lo que no nos pueden robar es la alegría",
+  "resumen": "Malena Galmarini cerró el año de Compromiso con Tigre con un festejo en el microestadio de la UTN, donde dijo que lo que no pueden robarles es la alegría.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T01:24:13+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Zona Norte Diario Online",
+  "autor": "Zona Norte Diario Online",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera volvió a presidir Diputados y pidió acelerar las negociaciones por el Presupuesto 2027",
+  "texto": "El diputado provincial del Frente Renovador Alexis Guerrera asumió este viernes nuevamente la presidencia de la Cámara de Diputados bonaerense, en reemplazo",
+  "url": "https://www.zonanortediario.com.ar/11/12/2026/alexis-guerrera-volvio-a-presidir-diputados-y-pidio-acelerar-las-negociaciones-por-el-presupuesto-2027/",
+  "publicado": "2026-12-12T01:02:56+00:00",
+  "id": "9663df55fd30860e",
+  "titulo_norm": "alexis guerrera volvió a presidir diputados y pidió acelerar las negociaciones por el presupuesto 2027",
+  "resumen": "Alexis Guerrera, diputado provincial del Frente Renovador, volvió a presidir la Cámara de Diputados bonaerense en reemplazo de otro titular y pidió acelerar las negociaciones por el Presupuesto 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T01:24:13+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Radio del Plata",
   "autor": "Radio del Plata",
   "tipo": "nota",
