@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Radio y Televisión Riojana",
+  "autor": "Radio y Televisión Riojana",
+  "tipo": "nota",
+  "titulo": "Sergio Massa alertó sobre la manipulación digital y los riesgos para la democracia en un mensaje al Grupo de Puebla",
+  "texto": "El exministro de Economía y excandidato presidencial advirtió sobre la influencia de la desinformación en las elecciones y pidió garantizar que los ciudadanos puedan decidir sin condicionamientos.",
+  "url": "https://radioytelevisionriojana.com.ar/articulo/sergio-massa-alerto-sobre-la-manipulacion-digital-y-los-riesgos-para-la-democracia-en-un-mensaje-al-grupo-de-puebla.php",
+  "publicado": "2026-12-12T22:33:14+00:00",
+  "id": "a1ae0de0b4fea01d",
+  "titulo_norm": "sergio massa alertó sobre la manipulación digital y los riesgos para la democracia en un mensaje al grupo de puebla",
+  "resumen": "Sergio Massa, en un mensaje al Grupo de Puebla, alertó sobre la manipulación digital y la desinformación en las elecciones. Pidió garantizar que los ciudadanos puedan decidir sin condicionamientos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T22:41:35+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "0223 (Mar del Plata)",
+  "autor": "0223 (Mar del Plata)",
+  "tipo": "nota",
+  "titulo": "Massa se sentó con productores en Chacabuco y conversaron sobre la realidad del sector",
+  "texto": "Productores rurales advirtieron que los costos suben y los ingresos no acompañan. El deterioro del sector ya golpea a las familias y a los trabajadores de la región.",
+  "url": "https://www.0223.com.ar/nota/2026-12-12-19-29-0-massa-se-sento-con-productores-en-chacabuco-y-conversaron-sobre-la-realidad-del-sector",
+  "publicado": "2026-12-12T22:29:00+00:00",
+  "id": "911148f85eabbc09",
+  "titulo_norm": "massa se sentó con productores en chacabuco y conversaron sobre la realidad del sector",
+  "resumen": "Sergio Massa se reunió con productores rurales de Chacabuco, que advirtieron que los costos suben mientras los ingresos no acompañan. Describen un deterioro del sector que afecta a familias y trabajadores de la región.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T22:41:35+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
