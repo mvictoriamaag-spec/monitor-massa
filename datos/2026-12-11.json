@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Radio del Plata",
+  "autor": "Radio del Plata",
+  "tipo": "nota",
+  "titulo": "El PJ frente a 2027: Capitanich esquiva los nombres de Kicillof y Massa y exige reglas de consenso",
+  "texto": "El senador pidió sumar empleo registrado, combatir la evasión y rearmar el mapa territorial del PJ.",
+  "url": "https://amdelplata.com/el-pj-frente-a-2027-capitanich-esquiva-los-nombres-de-kicillof-y-massa-y-exige-reglas-de-consenso/",
+  "publicado": "2026-12-12T00:47:59+00:00",
+  "id": "fa91f3640f5ded52",
+  "titulo_norm": "el pj frente a 2027 capitanich esquiva los nombres de kicillof y massa y exige reglas de consenso",
+  "resumen": "Capitanich evita nombrar a Kicillof y Massa al hablar del PJ rumbo a 2027 y reclama reglas de consenso. Como senador, propone sumar empleo registrado, combatir la evasión y rearmar el mapa territorial del partido.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T00:53:58+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
