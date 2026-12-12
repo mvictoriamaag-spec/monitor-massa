@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "ElSello.Info",
+  "autor": "ElSello.Info",
+  "tipo": "nota",
+  "titulo": "Pacto de alternancia: el massista Alexis Guerrera retomó la presidencia de Diputados",
+  "texto": "La Provincia | Pacto de alternancia: el massista Alexis Guerrera retomó la presidencia de Diputados",
+  "url": "https://elsello.info/2026/12/12/pacto-de-alternancia-el-massista-alexis-guerrera-retomo-la-presidencia-de-diputados/",
+  "publicado": "2026-12-12T06:06:04+00:00",
+  "id": "941f2ea41bfe0959",
+  "titulo_norm": "pacto de alternancia el massista alexis guerrera retomó la presidencia de diputados",
+  "resumen": "Noticia que informa que el massista Alexis Guerrera retomó la presidencia de la Cámara de Diputados en el marco de un pacto de alternancia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T06:54:52+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
