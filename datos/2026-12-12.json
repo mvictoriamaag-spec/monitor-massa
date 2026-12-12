@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "elsello.info",
+  "autor": "elsello.info",
+  "tipo": "nota",
+  "titulo": "Andreotti-Guerrera, la fórmula que empuja Massa para la provincia",
+  "texto": "Nacionales | Andreotti-Guerrera, la fórmula que empuja Massa para la provincia",
+  "url": "https://elsello.info/2026/12/12/andreotti-guerrera-la-formula-que-empuja-massa-para-la-provincia/",
+  "publicado": "2026-12-12T23:42:25+00:00",
+  "id": "c408ac25fc5ec8e4",
+  "titulo_norm": "andreotti guerrera la fórmula que empuja massa para la provincia",
+  "resumen": "La nota, a partir del título, informa que Sergio Massa impulsa la fórmula Andreotti-Guerrera para la provincia. Aparece como noticia sobre la estrategia electoral del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T23:54:13+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoBAN",
   "autor": "InfoBAN",
