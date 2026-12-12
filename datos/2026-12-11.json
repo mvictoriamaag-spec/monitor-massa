@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Urgente24",
+  "autor": "Urgente24",
+  "tipo": "nota",
+  "titulo": "Algunos no están viendo por dónde va el multipartidario Sergio Massa",
+  "texto": "Sergio Massa continúa con su ambición de un frente multipartidario y plurisectorial contra Javier Milei. Además, fue la 2da. foto con Gerardo Zamora.",
+  "url": "https://urgente24.com/actualidad/algunos-no-estan-viendo-donde-va-el-multipartidario-sergio-massa-n638459",
+  "publicado": "2026-12-11T21:38:00+00:00",
+  "id": "d9c7c32b09698b49",
+  "titulo_norm": "algunos no están viendo por dónde va el multipartidario sergio massa",
+  "resumen": "Nota de Urgente24 que señala la ambición de Sergio Massa de conformar un frente multipartidario y plurisectorial contra Javier Milei. Se menciona también una foto junto a Gerardo Zamora, en lo que parece una declaración o posicionamiento político de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T00:24:08+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Cuarto Político",
   "autor": "Cuarto Político",
   "tipo": "nota",
