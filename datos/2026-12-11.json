@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera vuelve a presidir Diputados en el marco de la rotación pactada",
+  "texto": "",
+  "url": "https://flipr.com.ar/buenos-aires/elteclado/alexis-guerrera-vuelve-a-presidir-diputados-en-el-marco-de-la-rotacion-pactada/",
+  "publicado": "2026-12-12T00:53:40+00:00",
+  "id": "2f263ff3f88ea0ad",
+  "titulo_norm": "alexis guerrera vuelve a presidir diputados en el marco de la rotación pactada",
+  "resumen": "Noticia sobre Alexis Guerrera, dirigente del Frente Renovador, que vuelve a presidir la Cámara de Diputados en el marco de una rotación de la presidencia previamente acordada.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T03:24:29+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Radio del Plata",
   "autor": "Radio del Plata",
   "tipo": "nota",
