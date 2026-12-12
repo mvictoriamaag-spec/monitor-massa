@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini apuntó contra Karina Milei por el crecimiento de Neuquén: «Todo falso»",
+  "texto": "El diputado cuestionó las palabras de la hermana del presidente y habló de la estrategia de La Libertad Avanza de no presentar candidato en Neuquén.",
+  "url": "https://elintransigente.com/2026/12/12/sebastian-galmarini-apunto-contra-karina-milei-crecimiento-neuquen-todo-falso/",
+  "publicado": "2026-12-12T15:53:00+00:00",
+  "id": "544b52d55dc6e70d",
+  "titulo_norm": "sebastián galmarini apuntó contra karina milei por el crecimiento de neuquén todo falso",
+  "resumen": "El diputado Sebastián Galmarini cuestionó las palabras de Karina Milei sobre el crecimiento de Neuquén, calificándolas de «todo falso», y criticó que La Libertad Avanza no presente candidato propio en esa provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T16:10:54+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Provincia de Buenos Aires |",
+  "autor": "Provincia de Buenos Aires |",
+  "tipo": "nota",
+  "titulo": "Drones con IA: Marinucci lanzó nuevas medidas para la seguridad vial en verano",
+  "texto": "Desde Hudson, sobre la autopista Buenos Aires - La Plata, el ministro de Transporte bonaerense, Martín Marinucci, dio detalles de la incorporación de tecnología moderna para optimizar los controles viales. Se trata de la incorporación de drones con inteligencia artificial que detectan conductas temerosas al volante.",
+  "url": "https://www.gba.gob.ar/transporte/noticias/drones_con_ia_marinucci_lanz%C3%B3_nuevas_medidas_para_la_seguridad_vial_en_verano",
+  "publicado": "2026-12-12T15:36:03+00:00",
+  "id": "4e9e750a07cee66d",
+  "titulo_norm": "drones con ia marinucci lanzó nuevas medidas para la seguridad vial en verano",
+  "resumen": "El ministro de Transporte bonaerense, Martín Marinucci, anunció en la autopista Buenos Aires - La Plata drones con inteligencia artificial que detectan conductas peligrosas al volante, como parte de nuevas medidas de seguridad vial para el verano.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T16:10:54+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
   "tipo": "nota",
