@@ -321,6 +321,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "El Ciudadano",
+  "autor": "El Ciudadano",
+  "tipo": "nota",
+  "titulo": "El desafío Massa: «cambiar la matriz productiva» de la Argentina",
+  "texto": "Así explicó el Vasco de Mendiguren, flamante secretario del área, los primeros anuncios económicos. “Nosotros planteamos bajar la inflación, acomodar la economía para un proceso de crecimiento, pero preservando el poder del salario”, definió. Sectores empresarios transmitieron buenas expectativas",
+  "url": "https://elciudadanoweb.com/el-desafio-massa-cambiar-la-matriz-productiva-de-la-argentina/amp/",
+  "publicado": "2026-12-11T14:56:07+00:00",
+  "id": "25d1c822e5b857cc",
+  "titulo_norm": "el desafío massa cambiar la matriz productiva de la argentina",
+  "resumen": "José Ignacio De Mendiguren, nuevo secretario del área, explica los primeros anuncios económicos: bajar la inflación y ordenar la economía para crecer preservando el poder del salario. Sectores empresarios expresan buenas expectativas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T03:09:20+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Cronos noticias",
   "autor": "Cronos noticias",
   "tipo": "nota",
@@ -398,6 +414,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-11T15:22:51+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "NotiAR",
+  "autor": "NotiAR",
+  "tipo": "nota",
+  "titulo": "El FMI le advirtió a Milei que no haga la jugada de Massa de recomprar bonos",
+  "texto": "En el 2023 el organismo suspendió el programa con la Argentina cuando Massa hizo una recompra de bonos como la que planteó Milei.&nbsp; El Fondo Monetario Internacional rechaza la jugada de Javier Milei y Luis Caputo de salir a recomprar deuda para intentar que baje el riesgo país y se despeje la in...",
+  "url": "https://www.notiar.com.ar/index.php/economia/144027-el-fmi-le-advirtio-a-milei-que-no-haga-la-jugada-de-massa-de-recomprar-bonos",
+  "publicado": "2026-12-11T13:10:00+00:00",
+  "id": "7c268dccfab77622",
+  "titulo_norm": "el fmi le advirtió a milei que no haga la jugada de massa de recomprar bonos",
+  "resumen": "El FMI rechaza que Milei y Caputo recompren deuda para bajar el riesgo país, recordando que en 2023 suspendió el programa con la Argentina cuando Sergio Massa hizo una recompra de bonos similar.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T03:09:20+00:00"
  },
  {
   "plataforma": "portal",
