@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Data Diario",
+  "autor": "Data Diario",
+  "tipo": "nota",
+  "titulo": "Una multitudinaria jornada en Tigre: Malena Galmarini entregó más de 2.000 diplomas",
+  "texto": "Compromiso con Tigre realizó una multitudinaria jornada en General Pacheco, con egresados, familiares y docentes. La organización superó los 5.000 vecinos capacitados durante 2026 y cerró el encuentro con un show de Los Charros.",
+  "url": "https://www.datadiario.com/politica/malena-galmarini-encabezo-una-entrega-de-mas-de-2-000-diplomas-en-tigre-y-destaco-el-trabajo-de-su-ong-2026121217170",
+  "publicado": "2026-12-12T21:01:37+00:00",
+  "id": "519e73cb7de70eea",
+  "titulo_norm": "una multitudinaria jornada en tigre malena galmarini entregó más de 2 000 diplomas",
+  "resumen": "Malena Galmarini entregó más de 2.000 diplomas en una multitudinaria jornada de Compromiso con Tigre en General Pacheco, con egresados, familiares y docentes. La organización informó que superó los 5.000 vecinos capacitados en 2026.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T21:11:32+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Grupo de Puebla",
   "autor": "Grupo de Puebla",
   "tipo": "nota",
