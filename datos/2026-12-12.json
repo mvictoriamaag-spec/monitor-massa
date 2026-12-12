@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Con drones dotados de inteligencia artificial, la Provincia refuerza los controles en las rutas para el verano",
+  "texto": "El ministro de Transporte bonaerense, Martín Marinucci, presentó en Hudson la nueva tecnología destinada a detectar conductas peligrosas al volante, como el uso del celular, la falta de cinturón y la circulación por banquinas. La nota Con drones dotados de inteligencia artificial, la Provincia refuerza los controles en las rutas para el verano se publicó primero en Infocielo . Escrita por Redacción Infocielo Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/sociedad/con-drones-dotados-de-inteligencia-artificial-la-provincia-refuerza-los-controles-en-las-rutas-para-el-verano",
+  "publicado": "2026-12-12T17:10:54+00:00",
+  "id": "05f87f436194f676",
+  "titulo_norm": "con drones dotados de inteligencia artificial la provincia refuerza los controles en las rutas para el verano",
+  "resumen": "El ministro de Transporte bonaerense, Martín Marinucci, presentó en Hudson drones con inteligencia artificial para detectar conductas peligrosas al volante, como uso del celular, falta de cinturón y circulación por banquinas, de cara al verano. La nota es informativa y no trata sobre Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T17:25:57+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Diario Norte",
   "autor": "Diario Norte",
   "tipo": "nota",
