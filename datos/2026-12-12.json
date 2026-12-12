@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Tribuna de Periodistas",
+  "autor": "Tribuna de Periodistas",
+  "tipo": "nota",
+  "titulo": "Video: el día que Sergio Massa le juró a Jorge Rial que el kirchnerismo “era una etapa superada”",
+  "texto": "Sergio Massa quiere ser presidente. No lo admite públicamente pero sí a sus más cercanos. Supo ser jefe de Gabinete del kirchnerismo, luego armó su propio",
+  "url": "https://periodicotribuna.com.ar/video-el-dia-que-sergio-massa-le-juro-a-jorge-rial-que-el-kirchnerismo-era-una-etapa-superada/",
+  "publicado": "2026-12-12T19:00:30+00:00",
+  "id": "3dc1316499cce684",
+  "titulo_norm": "video el día que sergio massa le juró a jorge rial que el kirchnerismo era una etapa superada",
+  "resumen": "Video en el que Sergio Massa le dice a Jorge Rial que el kirchnerismo \"era una etapa superada\". La nota recuerda que fue jefe de Gabinete del kirchnerismo, luego armó su propio espacio, y sostiene que quiere ser presidente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T19:41:13+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Política Online",
   "autor": "La Política Online",
