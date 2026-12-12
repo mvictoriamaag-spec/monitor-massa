@@ -160,6 +160,22 @@
   "recolectado": "2026-12-12T16:10:54+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "La Dorrego",
+  "autor": "La Dorrego",
+  "tipo": "nota",
+  "titulo": "El massista Guerrera asumió como presidente de la Cámara de Diputados bonaerense en reemplazo de Dichiara",
+  "texto": "",
+  "url": "https://ladorrego.com.ar/2026/12/12/el-massista-guerrera-asumio-como-presidente-de-la-camara-de-diputados-bonaerense-en-reemplazo-de-dichiara/",
+  "publicado": "2026-12-12T15:35:31+00:00",
+  "id": "db1c131cf605d543",
+  "titulo_norm": "el massista guerrera asumió como presidente de la cámara de diputados bonaerense en reemplazo de dichiara",
+  "resumen": "Noticia sobre la asunción de Guerrera, dirigente massista (Alexis Guerrera), como presidente de la Cámara de Diputados bonaerense en reemplazo de Dichiara. Se trata de un cambio institucional en la Legislatura, sin declaraciones citadas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T20:56:24+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
