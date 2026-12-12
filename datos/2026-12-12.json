@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "TN",
+  "autor": "TN",
+  "tipo": "nota",
+  "titulo": "Los riesgos de la estrategia electoral del Gobierno, el frente “anti Milei” que arma Massa y el cálculo de Bullrich para 2027",
+  "texto": "El Presidente apuesta a la polarización en un escenario marcado por la incertidumbre económica, mientras el líder del Frente Renovador busca sumar a sectores del radicalismo a la oposición. La jefa del bloque libertario en el Senado exhibe capacidad de gestión y marca diferencias con el estilo presidencial.",
+  "url": "https://tn.com.ar/politica/2026/12/12/los-riesgos-de-la-estrategia-electoral-del-gobierno-el-frente-anti-milei-que-arma-massa-y-el-calculo-de-bullrich-para-2027/",
+  "publicado": "2026-12-12T08:13:00+00:00",
+  "id": "fdbf89d0157296f1",
+  "titulo_norm": "los riesgos de la estrategia electoral del gobierno el frente anti milei que arma massa y el cálculo de bullrich para 20",
+  "resumen": "Nota de TN sobre la estrategia electoral del Gobierno y el frente “anti Milei” que impulsa Sergio Massa para sumar radicales a la oposición. Analiza los riesgos de la polarización y el cálculo de Bullrich de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T08:24:55+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "ElSello.Info",
   "autor": "ElSello.Info",
