@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas falsas",
+  "texto": "Dijo que lo hizo para generar conciencia sobre el “riesgo al que se enfrentan los sistemas democráticos”; el verdadero contenido del video",
+  "url": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/",
+  "publicado": "2026-12-12T20:19:17+00:00",
+  "id": "23e039c72f88e8af",
+  "titulo_norm": "massa envió al grupo de puebla un mensaje hecho con ia para advertir sobre campañas falsas",
+  "resumen": "Sergio Massa envió al Grupo de Puebla un mensaje hecho con inteligencia artificial para advertir sobre campañas falsas. Dijo que buscaba generar conciencia sobre el riesgo que enfrentan los sistemas democráticos. Es una declaración propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T20:26:22+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Tribuna de Periodistas",
   "autor": "Tribuna de Periodistas",
