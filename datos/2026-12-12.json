@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Infonoroeste",
+  "autor": "Infonoroeste",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores en Chacabuco y escuchó reclamos por los costos del sector",
+  "texto": "",
+  "url": "https://infonoroeste.com.ar/nota/55888/massa-se-reunio-con-productores-en-chacabuco-y-escucho-reclamos-por-los-costos-del-sector/",
+  "publicado": "2026-12-12T22:52:30+00:00",
+  "id": "880fd801e288c910",
+  "titulo_norm": "massa se reunió con productores en chacabuco y escuchó reclamos por los costos del sector",
+  "resumen": "Sergio Massa se reunió con productores rurales en Chacabuco y escuchó sus reclamos por el aumento de costos del sector agropecuario. La nota se enfoca en la escucha de las demandas del campo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T22:56:32+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Radio y Televisión Riojana",
   "autor": "Radio y Televisión Riojana",
@@ -46,6 +62,38 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-12T22:26:29+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Urgente24",
+  "autor": "Urgente24",
+  "tipo": "nota",
+  "titulo": "De gira rural, Sergio Massa en Chacabuco, Capital del Maíz",
+  "texto": "Productores rurales en Chacabuco explicaron a Sergio Massa que los costos suben y los ingresos no acompañan. Se precisa un plan productivo.",
+  "url": "https://urgente24.com/actualidad/de-gira-rural-sergio-massa-chacabuco-capital-del-maiz-n638474",
+  "publicado": "2026-12-12T22:09:19+00:00",
+  "id": "645a326198e54b41",
+  "titulo_norm": "de gira rural sergio massa en chacabuco capital del maíz",
+  "resumen": "En una gira rural por Chacabuco, productores explicaron a Sergio Massa que los costos suben y los ingresos no acompañan, y reclamaron un plan productivo. Massa aparece como destinatario de los reclamos del sector.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T22:56:32+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Que Pasa Web",
+  "autor": "Que Pasa Web",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de capacitaciones laborales a vecinos de Tigre",
+  "texto": "Compromiso con Tigre entregó este viernes más de 2.000 diplomas en un encuentro que reunió a egresados, familiares, docentes y voluntarios. La jornada contó con reconocimientos, muestras artísticas y un cierre musical a cargo de Los Charros. Sergio Massa también se acercó a compartir la celebración con los vecinos.",
+  "url": "https://www.quepasaweb.com.ar/malena-galmarini-encabezo-la-entrega-de-mas-de-2-000-diplomas-de-capacitaciones-laborales-a-vecinos-de-tigre-szn1/",
+  "publicado": "2026-12-12T22:02:39+00:00",
+  "id": "41e8ea01d136f583",
+  "titulo_norm": "malena galmarini encabezó la entrega de más de 2 000 diplomas de capacitaciones laborales a vecinos de tigre",
+  "resumen": "Malena Galmarini encabezó en Tigre la entrega de más de 2.000 diplomas de capacitaciones laborales, en un acto con reconocimientos y cierre musical. Sergio Massa también asistió a compartir la celebración con los vecinos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T22:56:32+00:00"
  },
  {
   "plataforma": "interior",
