@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió con productores rurales en Chacabuco para dialogar sobre la situación del agro bonaerense",
+  "texto": "La jornada reunió a referentes de la ganadería, la agricultura y el transporte de cargas de cereales de la ciudad. Sostienen que los costos fijos aumentan, pero no de igual manera los ingresos",
+  "url": "https://www.infobae.com/politica/2026/12/12/sergio-massa-se-reunio-con-productores-rurales-en-chacabuco-para-dialogar-sobre-la-situacion-del-agro-bonaerense/",
+  "publicado": "2026-12-12T22:24:06+00:00",
+  "id": "66a0522ded418174",
+  "titulo_norm": "sergio massa se reunió con productores rurales en chacabuco para dialogar sobre la situación del agro bonaerense",
+  "resumen": "Nota de Infobae sobre una reunión de Sergio Massa con productores rurales, ganaderos, agricultores y transportistas de cereales en Chacabuco, para dialogar sobre la situación del agro bonaerense. Los participantes señalan que los costos fijos aumentan mientras los ingresos no acompañan.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T22:26:29+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Contexto Tucumán",
   "autor": "Contexto Tucumán",
