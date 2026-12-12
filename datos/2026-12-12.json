@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "El vice de Weretilneck se lanzó a gobernador y se bajó la peronista María Emilia Soria",
+  "texto": "El massista Pedro Pesatti quiere aprovechar el desconcierto del peronismo y plantarse como alternativa a Weretilneck.",
+  "url": "https://www.lapoliticaonline.com/politica/el-vice-de-weretilneck-se-lanzo-a-gobernador-y-se-bajo-la-peronista-maria-emilia-sor/",
+  "publicado": "2026-12-12T18:00:44+00:00",
+  "id": "d40c2f4b744c122c",
+  "titulo_norm": "el vice de weretilneck se lanzó a gobernador y se bajó la peronista maría emilia soria",
+  "resumen": "El vicegobernador de Río Negro, Pedro Pesatti, se lanzó como candidato a gobernador y María Emilia Soria se bajó de la candidatura peronista. Pesatti, identificado como massista, busca aprovechar el desconcierto del peronismo para presentarse como alternativa a Weretilneck.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T18:41:16+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
