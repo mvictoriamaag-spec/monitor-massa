@@ -192,6 +192,22 @@
   "recolectado": "2026-12-12T11:55:26+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Distrito Interior",
+  "autor": "Distrito Interior",
+  "tipo": "nota",
+  "titulo": "El pintense Alexis Guerrera volvió a presidir la Cámara de Diputados de la provincia de Buenos Aires",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmVWN042S0c4MEp6ckNUQlJkVkhyNnBJemxsZ1dnUWtOOG92dW5CUG83RTF0RXJLVTNkNVpSajMybFI3TlF5SXNZLVVya0RKVGViQlN0ZjkxcW4wUk4tSEZ0T0c2MnFicTB3QUhGVGZ5cFZvRlZ1cWh3UlJKemVueHdsXzloUDBSV09Va3hxV3ptR0JUaWV1OWgyOGZSbldROVJDZ1RsWVkxSHhRN05maE5LUFBWQQ?oc=5",
+  "publicado": "2026-12-12T11:23:24+00:00",
+  "id": "4161543e237c58a7",
+  "titulo_norm": "el pintense alexis guerrera volvió a presidir la cámara de diputados de la provincia de buenos aires",
+  "resumen": "Alexis Guerrera, dirigente del Frente Renovador, volvió a presidir la Cámara de Diputados bonaerense. La nota es una noticia sobre su designación en ese cargo legislativo provincial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T19:56:08+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
