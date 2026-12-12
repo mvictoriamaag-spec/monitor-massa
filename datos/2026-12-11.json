@@ -128,6 +128,22 @@
   "recolectado": "2026-12-12T00:53:58+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Informe Digital",
+  "autor": "Informe Digital",
+  "tipo": "nota",
+  "titulo": "Capitanich evitó elegir entre Kicillof y Massa y pidió consenso",
+  "texto": "El chaqueño presentó una propuesta para ordenar al PJ y definir candidaturas rumbo a 2027.",
+  "url": "https://informedigital.com.ar/capitanich-evito-elegir-entre-kicillof-y-massa-y-pidio-consenso/",
+  "publicado": "2026-12-12T00:33:57+00:00",
+  "id": "2ed2abb2e1a52a95",
+  "titulo_norm": "capitanich evitó elegir entre kicillof y massa y pidió consenso",
+  "resumen": "Capitanich evitó elegir entre Kicillof y Massa y pidió consenso dentro del PJ. Presentó una propuesta para ordenar al partido y definir candidaturas rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T06:09:58+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
