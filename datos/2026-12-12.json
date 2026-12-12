@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "La guerra por las lapiceras: intendentes en rebelión, un desplante libertario y el fantasma de 2019",
+  "texto": "Los jefes comunales presionan por las reelecciones y Massa tiene la llave para destrabar el debate. El malestar de Santilli tras el congreso libertario en Pilar, la disputa entre Sebastián Pareja y Las Fuerzas del Cielo y las dudas amarillas frente a un eventual acuerdo electoral con Milei",
+  "url": "https://www.cronista.com/columnistas/la-guerra-por-las-lapiceras-intendentes-en-rebelion-un-desplante-libertario-y-las-dudas-de-macri/",
+  "publicado": "2026-12-12T14:33:28+00:00",
+  "id": "40aadba35eebe856",
+  "titulo_norm": "la guerra por las lapiceras intendentes en rebelión un desplante libertario y el fantasma de 2019",
+  "resumen": "Nota sobre la disputa por las reelecciones de intendentes y el malestar en el espacio amarillo ante un posible acuerdo con Milei. Massa aparece como actor clave, con la llave para destrabar el debate sobre las reelecciones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T14:40:47+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "FM Renacer",
+  "autor": "FM Renacer",
+  "tipo": "nota",
+  "titulo": "DIEGO GIULIANO EN GENERAL OBLIGADO: “LA VICTORIA EN 2027 SE CONSTRUYE CON LA FUERZA DE TODOS LOS SANTAFESINOS”",
+  "texto": "",
+  "url": "https://renacerfm.com.ar/contenido/24873/diego-giuliano-en-general-obligado-la-victoria-en-2027-se-construye-con-la-fuerz",
+  "publicado": "2026-12-12T13:40:00+00:00",
+  "id": "9ccc3e89ce567217",
+  "titulo_norm": "diego giuliano en general obligado la victoria en 2027 se construye con la fuerza de todos los santafesinos",
+  "resumen": "Diego Giuliano, en General Obligado, sostiene que la victoria en 2027 se construye con la fuerza de todos los santafesinos. Es una declaración propia del dirigente con mirada hacia la próxima elección en Santa Fe.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T14:40:47+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Letra P",
   "autor": "Letra P",
   "tipo": "nota",
