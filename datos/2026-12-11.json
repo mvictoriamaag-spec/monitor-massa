@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini: “Lo que no nos pueden robar es la alegría”",
+  "texto": "Política | La senadora provincial Malena Galmarini encabezó el cierre de año de Compromiso Tigre, el espacio político que lidera, con un encuentro que reunió",
+  "url": "https://www.infoban.com.ar/11/12/2026/malena-galmarini-lo-que-no-nos-pueden-robar-es-la-alegria/",
+  "publicado": "2026-12-12T01:16:10+00:00",
+  "id": "26b33c73994b1e88",
+  "titulo_norm": "malena galmarini lo que no nos pueden robar es la alegría",
+  "resumen": "La senadora provincial Malena Galmarini encabezó el cierre de año de Compromiso Tigre, el espacio político que lidera. En el título afirma: \"Lo que no nos pueden robar es la alegría\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T01:39:11+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Zona Norte Diario Online",
   "autor": "Zona Norte Diario Online",
