@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de Compromiso con Tigre",
+  "texto": "Política | La organización fundada por Galmarini hace más de veinte años celebró el cierre de sus actividades en el microestadio de la UTN de General Pacheco.",
+  "url": "https://www.infoban.com.ar/12/12/2026/malena-galmarini-encabezo-la-entrega-de-mas-de-2-000-diplomas-de-compromiso-con-tigre/",
+  "publicado": "2026-12-12T23:11:01+00:00",
+  "id": "94aa71d42a9d32d6",
+  "titulo_norm": "malena galmarini encabezó la entrega de más de 2 000 diplomas de compromiso con tigre",
+  "resumen": "Malena Galmarini encabezó la entrega de más de 2.000 diplomas de Compromiso con Tigre, organización que fundó hace más de veinte años. El acto celebró el cierre de sus actividades en el microestadio de la UTN de General Pacheco. Es una noticia sobre su gestión al frente del espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T23:26:38+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Infonoroeste",
   "autor": "Infonoroeste",
   "tipo": "nota",
@@ -46,6 +62,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-12T22:41:35+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "0223 (Mar del Plata)",
+  "autor": "0223 (Mar del Plata)",
+  "tipo": "nota",
+  "titulo": "Massa se sentó con productores y escuchó sobre la realidad del sector",
+  "texto": "Productores rurales advirtieron que los costos suben y los ingresos no acompañan. El deterioro del sector ya golpea a las familias y a los trabajadores de la región.",
+  "url": "https://www.0223.com.ar/nota/2026-12-12-19-29-0-massa-se-sento-con-productores-y-escucho-sobre-la-realidad-del-sector",
+  "publicado": "2026-12-12T22:29:00+00:00",
+  "id": "b8352d8fcfffacef",
+  "titulo_norm": "massa se sentó con productores y escuchó sobre la realidad del sector",
+  "resumen": "Sergio Massa se reunió con productores rurales, que advirtieron que los costos suben y los ingresos no acompañan. Según la nota, el deterioro del sector afecta a familias y trabajadores de la región. La aparición de Massa es como protagonista del encuentro.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T23:26:38+00:00"
  },
  {
   "plataforma": "nacional",
