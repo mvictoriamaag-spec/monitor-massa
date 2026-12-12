@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Zona Norte Hoy",
+  "autor": "Zona Norte Hoy",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera volvió a presidir Diputados bonaerenses y busca consensos para aprobar el Presupuesto 2027",
+  "texto": "El dirigente del Frente Renovador reemplazó a Alejandro Dichiara en cumplimiento del acuerdo de alternancia del oficialismo. Su regreso coincidió con el avance del paquete económico de Axel Kicillof, las negociaciones con la oposición y los reclamos de los intendentes por mayores recursos para los municipios.",
+  "url": "https://www.zonanortehoy.com/provincia/alexis-guerrera-volvio-a-presidir-diputados-bonaerenses-y-busca-consensos-para-aprobar-el-presupuesto-2027/",
+  "publicado": "2026-12-12T11:46:31+00:00",
+  "id": "84d8cebf7c580b66",
+  "titulo_norm": "alexis guerrera volvió a presidir diputados bonaerenses y busca consensos para aprobar el presupuesto 2027",
+  "resumen": "Alexis Guerrera, del Frente Renovador, reemplazó a Alejandro Dichiara en la presidencia de Diputados bonaerense por el acuerdo de alternancia del oficialismo. Su regreso coincide con el paquete económico de Kicillof y reclamos de intendentes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T11:55:26+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Distrito Interior",
+  "autor": "Distrito Interior",
+  "tipo": "nota",
+  "titulo": "El pintense Alexis Guerrera volvió a presidir la Cámara de Diputados bonaerense",
+  "texto": "El pintense, Alexis Guerrera (Frente Renovador), asumió este viernes la presidencia de la Cámara de Diputados bonaerense en reemplazo de Alejandro Dichiara y convocó a los distintos bloques políticos a sostener el diálogo para avanzar...",
+  "url": "https://www.distritointerior.com.ar/hoy/220578/el-pintense-alexis-guerrera-volvio-a-presidir-la-camara-de-diputados",
+  "publicado": "2026-12-12T11:23:24+00:00",
+  "id": "ca5d3f3683984eed",
+  "titulo_norm": "el pintense alexis guerrera volvió a presidir la cámara de diputados bonaerense",
+  "resumen": "Alexis Guerrera, del Frente Renovador, volvió a presidir la Cámara de Diputados bonaerense en reemplazo de Alejandro Dichiara. En su asunción convocó a los bloques a dialogar para avanzar en consensos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T11:55:26+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
