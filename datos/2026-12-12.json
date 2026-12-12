@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario Norte",
+  "autor": "Diario Norte",
+  "tipo": "nota",
+  "titulo": "Katia Blanc y Sergio Massa llamaron a \"unir a los sectores y escuchar más\"",
+  "texto": "",
+  "url": "https://www.diarionorte.com/338205-katia-blanc-y-sergio-massa-llamaron-a-unir-a-los-sectores-y-escuchar-mas",
+  "publicado": "2026-12-12T16:35:08+00:00",
+  "id": "1b236dbbf6f8f16c",
+  "titulo_norm": "katia blanc y sergio massa llamaron a unir a los sectores y escuchar más",
+  "resumen": "Sergio Massa aparece junto a Katia Blanc llamando a \"unir a los sectores y escuchar más\". La nota recoge un mensaje de convocatoria a la unidad y al diálogo entre distintos sectores.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T16:41:02+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
