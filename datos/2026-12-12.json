@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Clarin.com",
+  "autor": "Clarin.com",
+  "tipo": "nota",
+  "titulo": "Diputados y dirigentes latinoamericanos apoyan a Cristina Kirchner en su reclamo a la ONU: por qué no firmaron Kicillof, ni Massa",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnRUVlJldzBERmtLOWRIZjBHTmgxSjRXSDZrQndKcFN4Q0ZCdU5HMlpUbDdDMHdyLURzWEFsUzNRZkxXUTlNUEdmT0xBLTQ3NEN1WThZbThuVW0tc3RVb3BIXzkzQVBXUTBzR1JJeDQ2Y2NyejZGVHpKTkkzYWlGcEVNcFBjdWpmWVYxUXJOX1N6WFhlT3pFcjljWEJUNUZiRktBUlRaUHlSdV9jU2Ria29reUpvOUlJQWQ2T21vSE9kUUNiWFUyeVVCOUYxRVJCb1doUzF3aC1xZWczUGpVTkZn?oc=5",
+  "publicado": "2026-12-12T21:37:44+00:00",
+  "id": "745c701824858c39",
+  "titulo_norm": "diputados y dirigentes latinoamericanos apoyan a cristina kirchner en su reclamo a la onu por qué no firmaron kicillof n",
+  "resumen": "Nota sobre legisladores y dirigentes latinoamericanos que respaldan el reclamo de Cristina Kirchner ante la ONU. Señala que Sergio Massa no firmó el apoyo, al igual que Axel Kicillof, y explica por qué.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T21:41:31+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-12T21:26:12+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Sergio Massa usó un video hecho con IA para advertir sobre la manipulación electoral: \"A quien acaban de ver no es a mi\"",
+  "texto": "El exministro utilizó un video generado con inteligencia artificial en el encuentro realizado en La Rioja, que reunió a casi mil personas de 13 países.",
+  "url": "https://elintransigente.com/2026/12/12/sergio-massa-uso-video-hecho-ia-advertir-sobre-manipulacion-electoral-quien-acaban-ver-no-es-mi/",
+  "publicado": "2026-12-12T21:22:11+00:00",
+  "id": "f09492459c373f84",
+  "titulo_norm": "sergio massa usó un video hecho con ia para advertir sobre la manipulación electoral a quien acaban de ver no es a mi",
+  "resumen": "Sergio Massa usó un video generado con inteligencia artificial en un encuentro en La Rioja, con casi mil personas de 13 países, para advertir sobre la manipulación electoral. En el video dice: \"A quien acaban de ver no es a mí\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T21:41:31+00:00"
  },
  {
   "plataforma": "nacional",
