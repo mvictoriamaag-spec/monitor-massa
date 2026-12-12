@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera asumió la presidencia de la Cámara de Diputados bonaerense",
+  "texto": "Alexis Guerrera retomó la presidencia de la Cámara de Diputados de Buenos Aires. La comisión de Presupuesto emitió dictamen favorable para el Presupuesto 2027, la Ley Fiscal Impositiva y el…",
+  "url": "https://flipr.com.ar/buenos-aires/laprovinciaenvivo/alexis-guerrera-asumio-la-presidencia-de-la-camara-de-diputados-bonaerense/",
+  "publicado": "2026-12-12T01:44:55+00:00",
+  "id": "cbbe6aaa0b64c025",
+  "titulo_norm": "alexis guerrera asumió la presidencia de la cámara de diputados bonaerense",
+  "resumen": "Alexis Guerrera retomó la presidencia de la Cámara de Diputados bonaerense, en una nota que también informa el dictamen favorable de la comisión de Presupuesto sobre el Presupuesto 2027 y la Ley Fiscal Impositiva.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T04:54:46+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoBAN",
   "autor": "InfoBAN",
@@ -222,6 +238,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-11T20:53:49+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Infomiba",
+  "autor": "Infomiba",
+  "tipo": "nota",
+  "titulo": "Massa y la foto con radicales y referentes del kicillofismo",
+  "texto": "",
+  "url": "https://infomiba.com.ar/nota/60146/massa-y-la-foto-con-radicales-y-referentes-del-kicillofismo/",
+  "publicado": "2026-12-11T20:16:50+00:00",
+  "id": "200611cac90bdf51",
+  "titulo_norm": "massa y la foto con radicales y referentes del kicillofismo",
+  "resumen": "Destaca una foto de Sergio Massa junto a referentes radicales y del kicillofismo, mostrando un encuentro entre sectores políticos distintos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-12T04:54:46+00:00"
  },
  {
   "plataforma": "interior",
