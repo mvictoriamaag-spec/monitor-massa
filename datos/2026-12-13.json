@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "infocronos.com.ar",
+  "autor": "infocronos.com.ar",
+  "tipo": "nota",
+  "titulo": "Con más de 5.000 vecinos capacitados, la ONG de Malena Galmarini celebró un cierre de año histórico",
+  "texto": "",
+  "url": "https://infocronos.com.ar/nota/59331/con-mas-de-5-000-vecinos-capacitados-la-ong-de-malena-galmarini-celebro-un-cierre-de-ano-historico/",
+  "publicado": "2026-12-13T12:00:24+00:00",
+  "id": "9148e47eab6b7f25",
+  "titulo_norm": "con más de 5 000 vecinos capacitados la ong de malena galmarini celebró un cierre de año histórico",
+  "resumen": "La ONG de Malena Galmarini informó un cierre de año histórico con más de 5.000 vecinos capacitados. Es una noticia institucional que destaca el alcance de su trabajo de formación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T12:28:00+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Primer Plano Online",
   "autor": "Primer Plano Online",
   "tipo": "nota",
