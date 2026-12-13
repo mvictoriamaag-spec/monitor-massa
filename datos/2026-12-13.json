@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Diario Uno (Mendoza)",
+  "autor": "Diario Uno (Mendoza)",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió con productores rurales para analizar la realidad del sector",
+  "texto": "El líder del Frente Renovador, Sergio Massa, continuó con su recorrida por el país y ahora estuvo en la ciudad de Chacabuco",
+  "url": "https://www.diariouno.com.ar/politica/sergio-massa-se-reunio-productores-rurales-analizar-la-realidad-del-sector-n1625366",
+  "publicado": "2026-12-13T16:02:00+00:00",
+  "id": "6bffb753be58d742",
+  "titulo_norm": "sergio massa se reunió con productores rurales para analizar la realidad del sector",
+  "resumen": "Sergio Massa, líder del Frente Renovador, continuó su recorrida por el país y se reunió con productores rurales en Chacabuco para analizar la situación del sector agropecuario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T16:14:01+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "HOY ROJAS",
   "autor": "HOY ROJAS",
   "tipo": "nota",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-13T15:58:40+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "» Cholila Online",
+  "autor": "» Cholila Online",
+  "tipo": "nota",
+  "titulo": "¡Interna peronista! El reclamo por Cristina Kirchner que ignoraron Kicillof y Massa",
+  "texto": "Dirigentes latinoamericanos pidieron a la ONU por los derechos políticos de Cristina Kirchner, pero Kicillof y Massa no firmaron la carta.",
+  "url": "https://cholilaonline.ar/2026/12/interna-peronista-el-reclamo-por-cristina-kirchner-que-ignoraron-kicillof-y-massa.html",
+  "publicado": "2026-12-13T15:46:31+00:00",
+  "id": "4e17815e6435cfc9",
+  "titulo_norm": "interna peronista el reclamo por cristina kirchner que ignoraron kicillof y massa",
+  "resumen": "Nota sobre una interna peronista: dirigentes latinoamericanos pidieron a la ONU por los derechos políticos de Cristina Kirchner, pero Kicillof y Sergio Massa no firmaron la carta.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T16:14:01+00:00"
  },
  {
   "plataforma": "interior",
