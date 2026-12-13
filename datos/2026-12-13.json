@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "En medio de la interna del peronismo, Kicillof y Massa coincidieron en un evento del progresismo latinoamericano",
+  "texto": "El gobernador bonaerense y el excandidato presidencial enviaron mensajes al encuentro del Grupo de Puebla en La Rioja. Massa sorprendió con un video hecho con inteligencia artificial para advertir sobre las campañas falsas. Leer más",
+  "url": "https://www.perfil.com/politica/en-medio-de-la-interna-del-peronismo-kicillof-y-massa-coincidieron-en-un-evento-del-progresismo-latinoamericano-aqFeT5O3c5yd",
+  "publicado": "2026-12-13T21:40:58+00:00",
+  "id": "6c354ff2db01efd5",
+  "titulo_norm": "en medio de la interna del peronismo kicillof y massa coincidieron en un evento del progresismo latinoamericano",
+  "resumen": "Perfil informa que, en medio de la interna peronista, Kicillof y Massa enviaron mensajes al encuentro del Grupo de Puebla en La Rioja. Massa sorprendió con un video hecho con inteligencia artificial sobre campañas falsas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T21:59:12+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Democracia",
   "autor": "Diario Democracia",
