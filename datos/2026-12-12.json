@@ -496,6 +496,22 @@
   "recolectado": "2026-12-12T21:56:34+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "89 A Rádio Rock",
+  "autor": "89 A Rádio Rock",
+  "tipo": "nota",
+  "titulo": "Massa gana sprint de Stock Car con Barrichello y Cacá en el podio",
+  "texto": "Felipe Massa ganó el sprint del sábado de Stock Car, en Interlagos, con Rubens Barrichello 2º y Cacá Bueno 3º. El título se define el domingo 13.",
+  "url": "https://www.radiorock.com.br/es/noticias/massa-gana-sprint-stock-car-interlagos-barrichello-caca-bueno",
+  "publicado": "2026-12-12T18:05:04+00:00",
+  "id": "2fc9a4d04ca678d7",
+  "titulo_norm": "massa gana sprint de stock car con barrichello y cacá en el podio",
+  "resumen": "Nota deportiva sobre el sprint de Stock Car en Interlagos, ganado por Felipe Massa, con Rubens Barrichello segundo y Cacá Bueno tercero. El título se define el domingo 13. No es el dirigente Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T04:42:10+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Política Online",
   "autor": "La Política Online",
