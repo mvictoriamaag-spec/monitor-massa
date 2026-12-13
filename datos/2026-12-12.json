@@ -273,6 +273,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "PBA: Marinucci anunció la incorporación de drones con inteligencia artificial para los controles viales",
+  "texto": "Martín Marinucci anunció la incorporación de drones con inteligencia artificial para detectar infracciones y reforzar los controles viales durante el verano.",
+  "url": "https://norteonline.com.ar/marinucci-drones-inteligencia-artificial-rutas-pba/",
+  "publicado": "2026-12-12T21:39:54+00:00",
+  "id": "bb3b57761273a71d",
+  "titulo_norm": "pba marinucci anunció la incorporación de drones con inteligencia artificial para los controles viales",
+  "resumen": "Martín Marinucci anunció la incorporación de drones con inteligencia artificial para detectar infracciones y reforzar los controles viales en la provincia de Buenos Aires durante el verano.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T12:12:59+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
   "tipo": "nota",
