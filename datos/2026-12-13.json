@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Democracia",
+  "autor": "Diario Democracia",
+  "tipo": "nota",
+  "titulo": "Massa recorrió Chacabuco y escuchó a productores: reclamos por costos y pérdida de rentabilidad",
+  "texto": "Dirigentes del agro, la ganadería y el transporte de cargas le plantearon que los gastos suben mientras los ingresos no acompañan.",
+  "url": "https://www.diariodemocracia.com/ciudad/chacabuco/349343-massa-recorrio-chacabuco-y-escucho-a-productores-r/",
+  "publicado": "2026-12-13T21:31:53+00:00",
+  "id": "c669cc455163892e",
+  "titulo_norm": "massa recorrió chacabuco y escuchó a productores reclamos por costos y pérdida de rentabilidad",
+  "resumen": "Sergio Massa recorrió Chacabuco y escuchó a productores. Dirigentes del agro, la ganadería y el transporte de cargas le plantearon que los costos suben mientras los ingresos no acompañan.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T21:44:10+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "InfoPlatense",
+  "autor": "InfoPlatense",
+  "tipo": "nota",
+  "titulo": "Massa impulsa a Juan Andreotti y Alexis Guerrera como fórmula del Frente Renovador para la Gobernación",
+  "texto": "La fórmula del Frente Renovador para la Gobernación: Massa impulsa a Juan Andreotti y Alexis Guerrera. Con Katopodis y La Cámpora, el peronismo ya tiene tres sectores en carrera.",
+  "url": "https://www.infoplatense.com.ar/massa-impulsa-a-juan-andreotti-y-alexis-guerrera-como-formula-del-frente-renovador-para-la-gobernacion/",
+  "publicado": "2026-12-13T21:27:57+00:00",
+  "id": "3e533789b4931f2e",
+  "titulo_norm": "massa impulsa a juan andreotti y alexis guerrera como fórmula del frente renovador para la gobernación",
+  "resumen": "Sergio Massa impulsa a Juan Andreotti y Alexis Guerrera como fórmula del Frente Renovador para la Gobernación. La nota señala que, junto a Katopodis y La Cámpora, el peronismo ya tiene tres sectores en carrera.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T21:44:10+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario El Norte - San Nicolás",
   "autor": "Diario El Norte - San Nicolás",
