@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Agencia Noticias Argentinas",
+  "autor": "Agencia Noticias Argentinas",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores rurales en Chacabuco por la suba de costos",
+  "texto": "Pequeños y medianos productores advirtieron que sus ingresos no acompañan el aumento de los gastos fijos y que el menor margen afecta al empleo y al comercio local.",
+  "url": "https://noticiasargentinas.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-por-la-suba-de-costos_a6b1df91e2548d64eb9aebff8",
+  "publicado": "2026-12-13T01:51:59+00:00",
+  "id": "3c00c686d5ec11eb",
+  "titulo_norm": "massa se reunió con productores rurales en chacabuco por la suba de costos",
+  "resumen": "Sergio Massa se reunió con productores rurales de Chacabuco, quienes advirtieron que sus ingresos no acompañan el aumento de costos fijos. El menor margen afecta el empleo y el comercio local.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T01:57:04+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "0343 Noticias",
   "autor": "0343 Noticias",
