@@ -129,6 +129,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Informe Digital",
+  "autor": "Informe Digital",
+  "tipo": "nota",
+  "titulo": "Massa escuchó al agro en Chacabuco y expuso la crisis de rentabilidad",
+  "texto": "",
+  "url": "https://informedigital.com.ar/massa-escucho-al-agro-en-chacabuco-y-expuso-la-crisis-de-rentabilidad/",
+  "publicado": "2026-12-12T22:50:50+00:00",
+  "id": "274ff0d5c1ebbdb2",
+  "titulo_norm": "massa escuchó al agro en chacabuco y expuso la crisis de rentabilidad",
+  "resumen": "Sergio Massa escuchó a productores agropecuarios en Chacabuco y planteó la crisis de rentabilidad que atraviesa el campo. La nota destaca su posicionamiento frente al reclamo del sector.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T22:29:13+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Radio y Televisión Riojana",
   "autor": "Radio y Televisión Riojana",
   "tipo": "nota",
