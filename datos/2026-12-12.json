@@ -576,6 +576,22 @@
   "recolectado": "2026-12-12T16:41:02+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Infomiba",
+  "autor": "Infomiba",
+  "tipo": "nota",
+  "titulo": "Reelecciones indefinidas: Kicillof quiere, Ishii se adelanta y el massismo se planta",
+  "texto": "",
+  "url": "https://infomiba.com.ar/nota/60164/reelecciones-indefinidas-kicillof-quiere-ishii-se-adelanta-y-el-massismo-se-planta/",
+  "publicado": "2026-12-12T16:33:56+00:00",
+  "id": "102164c428d40ed7",
+  "titulo_norm": "reelecciones indefinidas kicillof quiere ishii se adelanta y el massismo se planta",
+  "resumen": "La nota trata sobre el debate por las reelecciones indefinidas: Kicillof las impulsaría, Ishii se adelanta en el tema y el massismo se planta frente a la iniciativa, según el titular.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T08:12:51+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
