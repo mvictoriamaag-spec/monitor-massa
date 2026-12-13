@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió con productores agropecuarios y le advirtieron que en cada campaña se reduce la rentabilidad",
+  "texto": "Productores advierten que los costos suben sin que acompañen los ingresos y golpean al empleo local tras un encuentro con Massa y dirigentes en Chacabuco.",
+  "url": "https://www.eldestapeweb.com/politica/sergio-massa-reunio-productores-agropecuarios-le-advirtieron-cada-campana-reduce-rentabilidad-20261213114522",
+  "publicado": "2026-12-13T14:49:39+00:00",
+  "id": "1f62aa71d3e99d8c",
+  "titulo_norm": "sergio massa se reunió con productores agropecuarios y le advirtieron que en cada campaña se reduce la rentabilidad",
+  "resumen": "Productores agropecuarios se reunieron con Sergio Massa y dirigentes en Chacabuco y le advirtieron que los costos suben sin que acompañen los ingresos, lo que reduce la rentabilidad en cada campaña y golpea al empleo local.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T14:58:25+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "dataene.com.ar",
   "autor": "dataene.com.ar",
