@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "www.examedia.com.ar",
+  "autor": "www.examedia.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa se sentó con productores y conversaron sobre la realidad del sector | Análisis",
+  "texto": "El líder del Frente Renovador, Sergio Massa, se reunió en Chacabuco con productores y referentes de la ganadería, la agricultura y el transporte de cargas de…",
+  "url": "https://www.examedia.com.ar/portada/post/88414487",
+  "publicado": "2026-12-13T01:49:13+00:00",
+  "id": "c478dbceb5d2891a",
+  "titulo_norm": "massa se sentó con productores y conversaron sobre la realidad del sector análisis",
+  "resumen": "Nota de Examedia sobre una reunión de Sergio Massa, líder del Frente Renovador, con productores y referentes de la ganadería, la agricultura y el transporte de cargas en Chacabuco. Aparece en un tono de noticia sobre su agenda con el sector productivo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T06:57:25+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Flipr.news",
   "autor": "Flipr.news",
   "tipo": "nota",
