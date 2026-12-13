@@ -161,6 +161,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "esposta.com.ar",
+  "autor": "esposta.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa se junta con los productores del campo en Chacabuco porque los costos se van al techo",
+  "texto": "",
+  "url": "https://esposta.com.ar/contenido/5409/massa-se-junta-con-los-productores-del-campo-en-chacabuco-porque-los-costos-se-van-al-techo",
+  "publicado": "2026-12-13T12:01:10+00:00",
+  "id": "6f0e924be7037c7e",
+  "titulo_norm": "massa se junta con los productores del campo en chacabuco porque los costos se van al techo",
+  "resumen": "Nota de esposta.com.ar que titula que Massa se reúne con productores del campo en Chacabuco por la suba de costos. Aparece como actor político visitando al sector agropecuario, sin texto adicional disponible.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T17:43:41+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "infocronos.com.ar",
   "autor": "infocronos.com.ar",
   "tipo": "nota",
