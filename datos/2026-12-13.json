@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Mendoza Today",
+  "autor": "Mendoza Today",
+  "tipo": "nota",
+  "titulo": "¿En modo candidato? Sergio Massa se reunió con productores rurales y transportistas",
+  "texto": "Durante el encuentro, pequeños y medianos referentes del sector agropecuario advirtieron que el aumento sostenido de los costos fijos y el estancamiento de los ingresos reducen los márgenes de cada campaña.",
+  "url": "https://mendozatoday.com.ar/nacionales/en-modo-candidato-sergio-massa-se-reunio-con-productores-rurales-y-transportistas/",
+  "publicado": "2026-12-13T09:49:18+00:00",
+  "id": "e730f8111a5086db",
+  "titulo_norm": "en modo candidato sergio massa se reunió con productores rurales y transportistas",
+  "resumen": "Sergio Massa se reunió con productores rurales y transportistas, y el medio pregunta si está en modo candidato. Referentes del sector agropecuario advirtieron que el aumento de costos fijos y el estancamiento de ingresos reducen los márgenes de cada campaña.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T10:27:46+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
