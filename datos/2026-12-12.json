@@ -16,6 +16,22 @@
   "recolectado": "2026-12-13T01:57:04+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini encabezó una histórica entrega de más de 2.000 diplomas en Tigre",
+  "texto": "Con más de 5.000 vecinos capacitados a lo largo del 2026, la ONG de Malena Galmarini celebró un cierre de año histórico.",
+  "url": "https://flipr.com.ar/buenos-aires/elteclado/malena-galmarini-encabezo-una-historica-entrega-de-mas-de-2-000-diplomas-en-tigre/",
+  "publicado": "2026-12-13T01:23:56+00:00",
+  "id": "dd1db8b3c1b7c2d5",
+  "titulo_norm": "malena galmarini encabezó una histórica entrega de más de 2 000 diplomas en tigre",
+  "resumen": "Malena Galmarini encabezó en Tigre la entrega de más de 2.000 diplomas. Su ONG celebró un cierre de año histórico, con más de 5.000 vecinos capacitados a lo largo de 2026.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T03:57:07+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "0343 Noticias",
   "autor": "0343 Noticias",
@@ -542,6 +558,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-12T16:10:54+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Cronos noticias",
+  "autor": "Cronos noticias",
+  "tipo": "nota",
+  "titulo": "El massismo vuelve a la cabeza de la Cámara de Diputados bonaerense: Guerrera asumió como presidente del recinto",
+  "texto": "",
+  "url": "https://infocronos.com.ar/nota/59325/el-massismo-vuelve-a-la-cabeza-de-la-camara-de-diputados-bonaerense-guerrera-asumio-como-presidente-del-recinto/",
+  "publicado": "2026-12-12T15:51:00+00:00",
+  "id": "0c00c688c8e0f526",
+  "titulo_norm": "el massismo vuelve a la cabeza de la cámara de diputados bonaerense guerrera asumió como presidente del recinto",
+  "resumen": "El massismo recupera la presidencia de la Cámara de Diputados bonaerense, con la asunción de Alexis Guerrera como presidente del recinto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T03:57:07+00:00"
  },
  {
   "plataforma": "portal",
