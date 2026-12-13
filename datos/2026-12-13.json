@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Identidad Correntina",
+  "autor": "Identidad Correntina",
+  "tipo": "nota",
+  "titulo": "Massa define su fórmula bonaerense y acelera el armado del FR",
+  "texto": "Sergio Massa ya tiene en carpeta una fÃ³rmula pura del Frente Renovador para competir en las PASO bonaerenses. La apuesta combina territorialidad, fidelidad polÃ­tica y una seÃ±al de fuerza hacia la discusiÃ³n interna del peronismo.âEn polÃ­tica, e...",
+  "url": "https://www.identidadcorrentina.com.ar/noticia/48939_massa-define-su-frmula-bonaerense-y-acelera-el-armado-del-fr.htm",
+  "publicado": "2026-12-13T18:05:05+00:00",
+  "id": "eac4301d439423ee",
+  "titulo_norm": "massa define su fórmula bonaerense y acelera el armado del fr",
+  "resumen": "Sergio Massa tiene lista una fórmula pura del Frente Renovador para competir en las PASO bonaerenses, combinando territorialidad, fidelidad política y una señal de fuerza hacia la discusión interna del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T18:14:08+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Diario Uno (Mendoza)",
   "autor": "Diario Uno (Mendoza)",
   "tipo": "nota",
