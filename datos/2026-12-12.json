@@ -224,6 +224,22 @@
   "recolectado": "2026-12-12T22:56:32+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "Tigre: Malena Galmarini reunió a más de 2.000 egresados en el cierre anual de Compromiso con Tigre",
+  "texto": "Malena Galmarini entregó más de 2.000 diplomas en General Pacheco, junto a Sergio Massa. Compromiso con Tigre superó los 5.000 vecinos capacitados en 2026.",
+  "url": "https://norteonline.com.ar/malena-galmarini-compromiso-tigre-diplomas/",
+  "publicado": "2026-12-12T21:59:31+00:00",
+  "id": "f6db8c24aef3708e",
+  "titulo_norm": "tigre malena galmarini reunió a más de 2 000 egresados en el cierre anual de compromiso con tigre",
+  "resumen": "Nota sobre el cierre anual de Compromiso con Tigre, donde Malena Galmarini entregó más de 2.000 diplomas en General Pacheco junto a Sergio Massa. El programa superó los 5.000 vecinos capacitados en 2026.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T10:57:49+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Contexto Tucumán",
   "autor": "Contexto Tucumán",
