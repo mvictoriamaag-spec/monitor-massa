@@ -624,6 +624,22 @@
   "recolectado": "2026-12-13T02:42:04+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Infocielo",
+  "autor": "Infocielo",
+  "tipo": "nota",
+  "titulo": "Marinucci y Granados impulsan la modernización y la seguridad de los aeródromos bonaerenses",
+  "texto": "El Ministerio de Transporte bonaerense y la Universidad Provincial de Ezeiza presentaron una herramienta pionera para fortalecer la gestión municipal de la actividad aeroportuaria.",
+  "url": "https://www.infocielo.com/politica-y-economia/marinucci-y-granados-impulsan-la-modernizacion-y-la-seguridad-de-los-aerodromos-bonaerenses",
+  "publicado": "2026-12-12T13:03:48+00:00",
+  "id": "3b63a86a271eac6b",
+  "titulo_norm": "marinucci y granados impulsan la modernización y la seguridad de los aeródromos bonaerenses",
+  "resumen": "Martín Marinucci, junto a Granados, impulsa con el Ministerio de Transporte bonaerense y la Universidad Provincial de Ezeiza una herramienta para modernizar la seguridad y la gestión de los aeródromos de la provincia, fortaleciendo la gestión municipal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T03:12:05+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "2Urbanos",
   "autor": "2Urbanos",
