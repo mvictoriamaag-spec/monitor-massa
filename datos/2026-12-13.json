@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Radio El Condor",
+  "autor": "Radio El Condor",
+  "tipo": "nota",
+  "titulo": "Massa Dialoga con Productores Rurales sobre el Aumento de Costos",
+  "texto": "El líder del Frente Renovador, Sergio Massa, mantuvo un encuentro con productores rurales y transportistas de cereales para abordar la creciente suba de costos fijos que afecta al sector agropecuario. Durante la reunión, los representantes del campo expresaron su preocupación por el estancamiento de los ingresos, lo que ha reducido significativamente el margen de ganancia",
+  "url": "https://fmradioelcondor.com.ar/massa-dialoga-con-productores-rurales-sobre-el-aumento-de-costos/",
+  "publicado": "2026-12-13T03:22:28+00:00",
+  "id": "5909e0ecf5821476",
+  "titulo_norm": "massa dialoga con productores rurales sobre el aumento de costos",
+  "resumen": "Sergio Massa, líder del Frente Renovador, se reunió con productores rurales y transportistas de cereales para tratar el aumento de costos fijos del agro. Los representantes del campo expresaron preocupación por el estancamiento de sus ingresos y la caída de sus márgenes de ganancia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T06:27:27+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "HolaSalta Noticias",
   "autor": "HolaSalta Noticias",
