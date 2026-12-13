@@ -65,6 +65,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Semanario Actualidad",
+  "autor": "Semanario Actualidad",
+  "tipo": "nota",
+  "titulo": "Marinucci presentó drones con inteligencia artificial para reforzar la seguridad vial durante el verano",
+  "texto": "El ministro de Transporte bonaerense, Martín Marinucci, anunció la incorporación de tecnología de avanzada para el rastreo de conductas viales que pongan en riesgo la vida. \"Trabajamos para que cada persona que circule por los corredores viales de la Provincia lo haga con tranquilidad\", sostuvo Marinucci. Desde Hudson, sobre la autopista Buenos Aires - La...",
+  "url": "https://semanarioactualidad.com.ar/marinucci-presento-drones-con-inteligencia-artificial-para-reforzar-la-seguridad-vial-durante-el-verano/",
+  "publicado": "2026-12-12T23:52:24+00:00",
+  "id": "a669341e50b53756",
+  "titulo_norm": "marinucci presentó drones con inteligencia artificial para reforzar la seguridad vial durante el verano",
+  "resumen": "El ministro de Transporte bonaerense, Martín Marinucci, anunció drones con inteligencia artificial para detectar conductas viales de riesgo y reforzar la seguridad en los corredores provinciales durante el verano. Son declaraciones propias del funcionario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T10:12:53+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "elsello.info",
   "autor": "elsello.info",
   "tipo": "nota",
