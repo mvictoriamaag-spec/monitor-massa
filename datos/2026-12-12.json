@@ -145,6 +145,22 @@
  },
  {
   "plataforma": "interior",
+  "fuente": "Semanario de Junín",
+  "autor": "Semanario de Junín",
+  "tipo": "nota",
+  "titulo": "El pintense Alexis Guerrera asumió la Presidencia de la Cámara de Diputados",
+  "texto": "",
+  "url": "https://semanariodejunin.com.ar/nota/77486/el-pintense-alexis-guerrera-asumio-la-presidencia-de-la-camara-de-diputados/",
+  "publicado": "2026-12-12T22:30:36+00:00",
+  "id": "ec1d12a437eedb47",
+  "titulo_norm": "el pintense alexis guerrera asumió la presidencia de la cámara de diputados",
+  "resumen": "Alexis Guerrera, dirigente nombrado en la lista del Frente Renovador y señalado como pintense, asumió la Presidencia de la Cámara de Diputados. La noticia es de un semanario de Junín.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T18:28:55+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "0223 (Mar del Plata)",
   "autor": "0223 (Mar del Plata)",
   "tipo": "nota",
