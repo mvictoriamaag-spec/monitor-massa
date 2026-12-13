@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Impacto Castex",
+  "autor": "Impacto Castex",
+  "tipo": "nota",
+  "titulo": "Sergio Massa escuchó a productores sobre la caída de rentabilidad",
+  "texto": "En una reunión en Chacabuco, pequeños y medianos productores describieron el aumento de los costos y la reducción de los márgenes en cada campaña. También alertaron por el impacto en el empleo y la actividad comercial vinculada al agro.",
+  "url": "https://impactocastex.com.ar/politica/22101/sergio-massa-escucho-a-productores-sobre-la-caida-de-rentabilidad",
+  "publicado": "2026-12-13T21:00:18+00:00",
+  "id": "06b52d86e1f539f0",
+  "titulo_norm": "sergio massa escuchó a productores sobre la caída de rentabilidad",
+  "resumen": "Sergio Massa se reunió en Chacabuco con pequeños y medianos productores, que describieron el aumento de costos y la reducción de márgenes en cada campaña. También alertaron sobre el impacto en el empleo y la actividad comercial del agro.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T21:14:05+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "HDP Noticias",
   "autor": "HDP Noticias",
   "tipo": "nota",
