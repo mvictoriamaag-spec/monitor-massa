@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "0343 Noticias",
+  "autor": "0343 Noticias",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores rurales para escuchar la realidad del sector: preocupación por el aumento de costos y la caída de la rentabilidad",
+  "texto": "El líder del Frente Renovador mantuvo un encuentro con pequeños y medianos productores agropecuarios y representantes del transporte de cereales. Advirtieron que los costos de producción siguen aumentando mientras los ingresos no acompañan, una situación que afecta al empleo, las familias y las economías regionales. También analizaron el escenario político de cara a 2027.",
+  "url": "https://0343.com.ar/nacionales/massa-se-reunio-con-productores-rurales-para-escuchar-la-realidad-del-sector-preocupacion-por-el-aumento-de-costos-y-la-caida-de-la-rentabilidad_1797121020",
+  "publicado": "2026-12-13T00:17:00+00:00",
+  "id": "5585e75e9e87439d",
+  "titulo_norm": "massa se reunió con productores rurales para escuchar la realidad del sector preocupación por el aumento de costos y la ",
+  "resumen": "Sergio Massa, líder del Frente Renovador, se reunió con pequeños y medianos productores agropecuarios y transportistas de cereales. Advirtieron sobre el aumento de costos y la caída de la rentabilidad, y analizaron el escenario político de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T00:56:45+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "elsello.info",
   "autor": "elsello.info",
