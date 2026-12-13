@@ -446,5 +446,21 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-13T03:27:22+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores rurales en Chacabuco",
+  "texto": "",
+  "url": "https://flipr.com.ar/buenos-aires/laprovinciaenvivo/massa-se-reunio-con-productores-rurales-en-chacabuco/",
+  "publicado": "2026-12-13T03:12:40+00:00",
+  "id": "768d91e923e1229f",
+  "titulo_norm": "massa se reunió con productores rurales en chacabuco",
+  "resumen": "Sergio Massa se reunió con productores rurales de Chacabuco. Se trata de una noticia sobre un encuentro político con el sector agropecuario local.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T23:44:30+00:00"
  }
 ]
