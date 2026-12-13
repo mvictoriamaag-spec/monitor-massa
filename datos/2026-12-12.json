@@ -704,6 +704,22 @@
   "recolectado": "2026-12-12T20:56:24+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Zona Norte Hoy",
+  "autor": "Zona Norte Hoy",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores rurales en Chacabuco ante la suba de costos",
+  "texto": "Sergio Massa mantuvo un encuentro con productores agropecuarios y transportistas de Chacabuco, quienes advirtieron sobre el aumento de los costos, la caída de la rentabilidad y su impacto en el empleo y el comercio local. También dialogaron sobre la construcción de una alternativa política de cara a 2027.",
+  "url": "https://www.zonanortehoy.com/politica/massa-se-reunio-con-productores-rurales-en-chacabuco-ante-la-suba-de-costos/",
+  "publicado": "2026-12-12T15:11:00+00:00",
+  "id": "d8cfb189113d1b2a",
+  "titulo_norm": "massa se reunió con productores rurales en chacabuco ante la suba de costos",
+  "resumen": "Sergio Massa se reunió con productores agropecuarios y transportistas de Chacabuco, que advirtieron sobre la suba de costos, la caída de la rentabilidad y el impacto en el empleo y el comercio local. También hablaron de construir una alternativa política de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T13:28:17+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
