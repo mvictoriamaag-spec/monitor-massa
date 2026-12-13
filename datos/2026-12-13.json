@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "NewsDigitales",
+  "autor": "NewsDigitales",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió con productores rurales y escuchó reclamos por los costos",
+  "texto": "",
+  "url": "https://www.newsdigitales.com/agro/352419-sergio-massa-se-reunio-con-productores-rurales-y-escucho-reclamos-por-los-costos/",
+  "publicado": "2026-12-13T19:00:00+00:00",
+  "id": "cc9faefaca960aaf",
+  "titulo_norm": "sergio massa se reunió con productores rurales y escuchó reclamos por los costos",
+  "resumen": "Sergio Massa se reunió con productores rurales y escuchó sus reclamos por el aumento de los costos. La nota lo muestra en un encuentro con el sector agropecuario, en el que se plantearon las preocupaciones del campo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T19:13:57+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Identidad Correntina",
   "autor": "Identidad Correntina",
