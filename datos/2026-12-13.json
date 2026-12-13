@@ -16,6 +16,22 @@
   "recolectado": "2026-12-13T11:27:54+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "primeraplana.com.ar",
+  "autor": "primeraplana.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores y escuchó los reclamos por el aumento de los costos",
+  "texto": "Pequeños y medianos productores de la región advirtieron que los gastos de producción siguen creciendo mientras los ingresos no acompañan. El encuentro contó con la participación del intendente Darío Golía y del titular de la Cámara de Diputados bonaerense, Alexis Guerrera.",
+  "url": "https://primeraplana.com.ar/94677-politica-massa-se-reunio-con-productores-y-escucho-los-reclamos-por-el-aumento-de-los-costos",
+  "publicado": "2026-12-13T11:17:02+00:00",
+  "id": "6c14eedf70a1243a",
+  "titulo_norm": "massa se reunió con productores y escuchó los reclamos por el aumento de los costos",
+  "resumen": "Sergio Massa se reunió con pequeños y medianos productores de la región, que advirtieron que sus costos de producción siguen creciendo mientras los ingresos no acompañan. Participaron el intendente Darío Golía y Alexis Guerrera.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T11:57:58+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Mendoza Today",
   "autor": "Mendoza Today",
