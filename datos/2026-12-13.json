@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Clarin.com",
+  "autor": "Clarin.com",
+  "tipo": "nota",
+  "titulo": "Nueva encuesta electoral: midieron para primera vuelta y balotaje a Milei vs. Bullrich vs. Massa vs. Kicillof",
+  "texto": "Es el último estudio nacional de la consultora Explanans, que evalúa al Presidente cada 100 días de gestión. Cinco escenarios de cara al 2027: datos clave para las internas del Gobierno y del peronismo.",
+  "url": "https://www.clarin.com/politica/nueva-encuesta-electoral-midieron-primera-vuelta-balotaje-milei-vs-bullrich-vs-massa-vs-kicillof_0_QEnZfwCl7K.html",
+  "publicado": "2026-12-13T09:00:15+00:00",
+  "id": "7a452c1f1133e0a4",
+  "titulo_norm": "nueva encuesta electoral midieron para primera vuelta y balotaje a milei vs bullrich vs massa vs kicillof",
+  "resumen": "Nota de Clarín sobre una nueva encuesta de la consultora Explanans que mide escenarios para 2027 con Milei, Bullrich, Massa y Kicillof. Massa aparece como posible candidato en primera vuelta y balotaje.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T09:12:40+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Radio El Condor",
   "autor": "Radio El Condor",
