@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Mendoza Today",
+  "autor": "Mendoza Today",
+  "tipo": "nota",
+  "titulo": "Cinco expresidentes respaldaron el reclamo de Cristina Kirchner ante la ONU, pero Kicillof y Massa no firmaron",
+  "texto": "Rafael Correa, Evo Morales y Ernesto Samper figuran entre los dirigentes que solicitaron la restitución de los derechos políticos de la expresidenta. Desde el entorno del gobernador bonaerense y del líder del Frente Renovador aseguraron que no fueron convocados.",
+  "url": "https://mendozatoday.com.ar/nacionales/cinco-expresidentes-respaldaron-el-reclamo-de-cristina-kirchner-ante-la-onu-pero-kicillof-y-massa-no-firmaron/",
+  "publicado": "2026-12-13T22:16:16+00:00",
+  "id": "195e452241533163",
+  "titulo_norm": "cinco expresidentes respaldaron el reclamo de cristina kirchner ante la onu pero kicillof y massa no firmaron",
+  "resumen": "Cinco expresidentes, entre ellos Rafael Correa, Evo Morales y Ernesto Samper, pidieron a la ONU restituir los derechos políticos de Cristina Kirchner. Desde el entorno de Sergio Massa aseguraron que no fueron convocados para firmar el reclamo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T23:14:14+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
