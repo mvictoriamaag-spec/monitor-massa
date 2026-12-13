@@ -224,6 +224,22 @@
   "recolectado": "2026-12-12T21:41:31+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "Massa reunió a productores agropecuarios y amplió su agenda política de cara a 2027",
+  "texto": "Sergio Massa se reunió con productores agropecuarios en Chacabuco, analizó la situación económica del sector y amplió su agenda política de cara a 2027.",
+  "url": "https://norteonline.com.ar/sergio-massa-productores-chacabuco/",
+  "publicado": "2026-12-12T21:34:15+00:00",
+  "id": "863234a4b20bbf10",
+  "titulo_norm": "massa reunió a productores agropecuarios y amplió su agenda política de cara a 2027",
+  "resumen": "Sergio Massa se reunió con productores agropecuarios en Chacabuco para analizar la situación económica del sector. La nota lo presenta ampliando su agenda política de cara a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T02:12:14+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
