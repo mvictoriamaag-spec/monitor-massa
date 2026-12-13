@@ -224,6 +224,22 @@
   "recolectado": "2026-12-12T21:41:31+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "Diputados y dirigentes latinoamericanos apoyan con una carta el reclamo de Cristina Kirchner a la ONU: por qué no firmaron Kicillof, ni Massa",
+  "texto": "La condena a seis años de prisión por corrupción en la causa Vialidad contra la expresidenta fue ratificada por la Corte Suprema de Justicia tras dieciocho años de trámites judiciales. En la sentencia le prohíben volver a ejercer cargos públicos. Un comité de Naciones Unidas ya había dejado pasar su pedido y en febrero empieza otro juicio en su contra por la causa de sus hoteles Hotesur y Los Sauces.",
+  "url": "https://www.clarin.com/politica/diputados-dirigentes-latinoamericanos-apoyan-cristina-kirchner-reclamo-onu-firmaron-kicillof-massa_0_a1alpnyZau.html",
+  "publicado": "2026-12-12T21:37:44+00:00",
+  "id": "aa8f5a16da61ec60",
+  "titulo_norm": "diputados y dirigentes latinoamericanos apoyan con una carta el reclamo de cristina kirchner a la onu por qué no firmaro",
+  "resumen": "Nota sobre una carta de diputados y dirigentes latinoamericanos que apoya el reclamo de Cristina Kirchner ante la ONU, tras la confirmación de su condena en la causa Vialidad. El titular señala que Massa no firmó la carta, junto a Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T02:57:11+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "NorteOnline",
   "autor": "NorteOnline",
