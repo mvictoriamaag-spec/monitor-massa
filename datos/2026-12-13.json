@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "dataene.com.ar",
+  "autor": "dataene.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa se reunió en Chacabuco con productores por el alza de costos",
+  "texto": "Pequeños y medianos productores advirtieron que los ingresos no mejoran. Participaron Darío Golía y Alexis Guerrera.",
+  "url": "https://dataene.com.ar/nota/17445/massa-se-reunio-en-chacabuco-con-productores-por-el-alza-de-costos",
+  "publicado": "2026-12-13T14:04:21+00:00",
+  "id": "0d5368d67efc67b5",
+  "titulo_norm": "massa se reunió en chacabuco con productores por el alza de costos",
+  "resumen": "Massa se reunió en Chacabuco con pequeños y medianos productores, que advirtieron que sus ingresos no mejoran pese al aumento de costos. También participó Alexis Guerrera, dirigente del espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T14:13:19+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "regionmardelplata.com",
+  "autor": "regionmardelplata.com",
+  "tipo": "nota",
+  "titulo": "Marinucci anuncia drones con IA para reforzar la seguridad vial en verano",
+  "texto": "",
+  "url": "https://regionmardelplata.com/noticias/marinucci-anuncia-drones-con-ia-para-reforzar-la-seguridad-vial-en-verano-27495",
+  "publicado": "2026-12-13T13:41:29+00:00",
+  "id": "3406a1de4b760dc4",
+  "titulo_norm": "marinucci anuncia drones con ia para reforzar la seguridad vial en verano",
+  "resumen": "Marinucci anuncia el uso de drones con inteligencia artificial para reforzar la seguridad vial durante la temporada de verano.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T14:13:19+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
