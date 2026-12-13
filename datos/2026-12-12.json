@@ -368,6 +368,22 @@
   "recolectado": "2026-12-12T20:26:22+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Nueva Rioja",
+  "autor": "Nueva Rioja",
+  "tipo": "nota",
+  "titulo": "Sergio Massa alertó sobre los riesgos de la inteligencia artificial y la desinformación en los procesos electorales",
+  "texto": "En un mensaje transmitido durante la jornada inaugural del XI Encuentro del Grupo de Puebla en La Rioja, el exministro de Economía y excandidato presidencial argentino sorprendió a los asistentes al iniciar su alocución con un \"deepfake\" generado por inteligencia artificial, utilizando el recurso para advertir sobre la manipulación informativa y la tergiversación de la realidad en las democracias contemporáneas.",
+  "url": "https://nuevarioja.com.ar/politica/sergio-massa-alerto-sobre-los-riesgos-de-la-inteligencia-artificial-y-la-desinformacion-en-los-procesos-electorales.htm",
+  "publicado": "2026-12-12T20:09:22+00:00",
+  "id": "2ca43a61ee8551e5",
+  "titulo_norm": "sergio massa alertó sobre los riesgos de la inteligencia artificial y la desinformación en los procesos electorales",
+  "resumen": "Sergio Massa, en un mensaje al XI Encuentro del Grupo de Puebla en La Rioja, abrió su alocución con un deepfake generado por inteligencia artificial para advertir sobre la manipulación informativa y los riesgos de la desinformación en procesos electorales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T00:41:52+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Tribuna de Periodistas",
   "autor": "Tribuna de Periodistas",
