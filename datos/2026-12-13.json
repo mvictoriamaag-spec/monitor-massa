@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "HOY ROJAS",
+  "autor": "HOY ROJAS",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió con productores rurales y transportistas en Chacabuco para analizar la caída de rentabilidad del sector",
+  "texto": "Acompañado por el intendente Darío Golía y el presidente de la Cámara de Diputados bonaerense, Alexis Guerrera, el líder del Frente Renovador escuchó los reclamos por la suba sostenida de los costos fijos y el impacto económico en toda la cadena agropecuaria de la región.",
+  "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52553",
+  "publicado": "2026-12-13T15:53:53+00:00",
+  "id": "72023485f434ad3e",
+  "titulo_norm": "sergio massa se reunió con productores rurales y transportistas en chacabuco para analizar la caída de rentabilidad del ",
+  "resumen": "Sergio Massa se reunió en Chacabuco con productores rurales y transportistas para analizar la caída de rentabilidad del sector. Lo acompañaron el intendente Darío Golía y Alexis Guerrera, y escuchó reclamos por la suba de costos fijos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T15:58:40+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "LA17",
   "autor": "LA17",
   "tipo": "nota",
