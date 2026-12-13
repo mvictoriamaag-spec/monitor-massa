@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario El Norte - San Nicolás",
+  "autor": "Diario El Norte - San Nicolás",
+  "tipo": "nota",
+  "titulo": "Massa se reunió en Chacabuco con productores por los costos",
+  "texto": "",
+  "url": "https://diarioelnorte.com.ar/massa-se-reunio-en-chacabuco-con-productores-por-los-costos/",
+  "publicado": "2026-12-13T21:14:00+00:00",
+  "id": "3ee81a05d7eafca9",
+  "titulo_norm": "massa se reunió en chacabuco con productores por los costos",
+  "resumen": "Sergio Massa se reunió en Chacabuco con productores para tratar los costos de producción que les preocupan. La nota da cuenta del encuentro del dirigente con el sector.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T21:29:06+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
