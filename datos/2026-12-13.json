@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Primer Plano Online",
+  "autor": "Primer Plano Online",
+  "tipo": "nota",
+  "titulo": "El massismo y el kirchnerismo avanzan en un acuerdo para presentar opción electoral en Ituzaingó",
+  "texto": "El dirigente Carlos Acuña y la periodista Gisela Marziotta se encontraron en un café de Parque Leloir para intercambiar ideas sobre la realidad local.",
+  "url": "https://primerplanoonline.com.ar/el-massismo-y-el-kirchnerismo-avanzan-en-un-acuerdo-para-presentar-opcion-electoral-en-ituzaingo/",
+  "publicado": "2026-12-13T11:17:35+00:00",
+  "id": "1a96f9e3ec2f0ee2",
+  "titulo_norm": "el massismo y el kirchnerismo avanzan en un acuerdo para presentar opción electoral en ituzaingó",
+  "resumen": "La nota informa que el massismo y el kirchnerismo avanzan hacia un acuerdo para presentar una opción electoral conjunta en Ituzaingó. Según el texto, el dirigente Carlos Acuña y la periodista Gisela Marziotta se reunieron en un café de Parque Leloir para intercambiar ideas sobre la realidad local.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-13T11:27:54+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Mendoza Today",
   "autor": "Mendoza Today",
