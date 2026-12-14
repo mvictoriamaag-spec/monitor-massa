@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Chacabuquero",
+  "autor": "Chacabuquero",
+  "tipo": "nota",
+  "titulo": "\"Massa y Golía: como siempre, como si nada\"",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTEt2bVV5VmZKNUdQb3NLY3RhenJVNXp1VnNoaFdZTVFFSjlrRlNvTThydzBVSmNkeWJwNjh5T1JaRk1FZzU5T05GWU5oSXdOLUNfTFhxREE3WWtHUzFYNzJSbWw0NDRZenE1elEwdVVnV1dwZlFfTW43YmstbElJTkh5eWs3Y2h2N0dFcQ?oc=5",
+  "publicado": "2026-12-14T17:13:00+00:00",
+  "id": "7a86e32804470b00",
+  "titulo_norm": "massa y golía como siempre como si nada",
+  "resumen": "Nota de Chacabuquero que vincula a Sergio Massa con Golía, con un título irónico que sugiere que ambos siguen igual, \"como siempre, como si nada\". El tono parece crítico, aunque el cuerpo no está disponible.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T17:16:46+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "OesteBA",
   "autor": "OesteBA",
   "tipo": "nota",
