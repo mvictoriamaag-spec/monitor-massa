@@ -1,6 +1,23 @@
 [
  {
   "plataforma": "instagram",
+  "alcance": "nacional",
+  "fuente": "Canal 26 (@canal26ok)",
+  "autor": "Canal 26",
+  "tipo": "post",
+  "titulo": "",
+  "texto": "🎙️ FACUNDO NEJAMKIS ANALIZÓ LA INTERNA DEL PERONISMO Y LAS DIFERENCIAS ENTRE CRISTINA, KICILLOF Y MASSA\n\n🗳️ En diálogo con Javier García en el programa La Mirada, el analista político Facundo Nejamkis planteó que las tensiones entre Cristina Kirchner, Axel Kicillof y Sergio Massa podrían profundizarse de cara al próximo escenario electoral.\n\n⚖️ Sin embargo, advirtió que una eventual fragmentación del peronismo podría ir en contra de las expectativas de sus propios votantes. Según su análisis, las disputas personales y las ambiciones de poder de los dirigentes podrían terminar favoreciendo al oficialismo si no logran construir una propuesta electoral unificada.",
+  "url": "https://www.instagram.com/reel/Dg7umCTyjbA/",
+  "publicado": "2026-12-14T15:01:39+00:00",
+  "id": "28cd57bd0eda2596",
+  "titulo_norm": "",
+  "resumen": "El analista político Facundo Nejamkis, en el programa La Mirada de Canal 26, analiza las tensiones entre Cristina Kirchner, Axel Kicillof y Sergio Massa. Advierte que una fragmentación del peronismo podría favorecer al oficialismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T15:13:44+00:00"
+ },
+ {
+  "plataforma": "instagram",
   "alcance": "interior",
   "fuente": "Diario Digital Conclusión (@diarioconclusion)",
   "autor": "Diario Digital Conclusión",
