@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "elcomercioonline.com.ar",
+  "autor": "elcomercioonline.com.ar",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini entregó diplomas y cerró el año de Compromiso con Tigre con más de 5.000 vecinos capacitados",
+  "texto": "La organización fundada por Malena Galmarini entregó más de 2000 diplomas en General Pacheco Durante el año ofreció capacitaciones en oficios herramientas digitales inteligencia artificial robótica y actividades culturales",
+  "url": "https://www.elcomercioonline.com.ar/articulos/60109368-Malena-Galmarini-entrego-diplomas-y-cerro-el-ano-de-Compromiso-con-Tigre-con-mas-de-5000-vecinos-capacitados.html",
+  "publicado": "2026-12-14T03:09:00+00:00",
+  "id": "101375f5fa779b72",
+  "titulo_norm": "malena galmarini entregó diplomas y cerró el año de compromiso con tigre con más de 5 000 vecinos capacitados",
+  "resumen": "Malena Galmarini entregó más de 2000 diplomas en General Pacheco al cerrar el año de Compromiso con Tigre, organización que ofreció capacitaciones en oficios, herramientas digitales, inteligencia artificial, robótica y actividades culturales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T03:59:49+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Ámbito",
   "autor": "Ámbito",
