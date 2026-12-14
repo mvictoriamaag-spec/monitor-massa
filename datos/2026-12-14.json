@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "En otra señal confrontativa con Milei, Lula invitó a Cristina Kirchner a la asunción de su nuevo mandato",
+  "texto": "La expresidenta no podrá asistir porque está detenida y no tendrá autorización de la Justicia; el presidente de Brasil sigue sin convocar a su par argentino; en cambio van Massa y Kicillof",
+  "url": "https://www.lanacion.com.ar/politica/en-otro-gesto-confrontativo-con-milei-lula-invito-a-cristina-kirchner-a-la-asuncion-de-su-nuevo-nid14122026/",
+  "publicado": "2026-12-14T21:23:16+00:00",
+  "id": "edfce5c57bd44514",
+  "titulo_norm": "en otra señal confrontativa con milei lula invitó a cristina kirchner a la asunción de su nuevo mandato",
+  "resumen": "Nota de La Nación sobre la invitación de Lula a Cristina Kirchner a la asunción de su nuevo mandato, presentada como señal confrontativa con Milei. Cristina no podrá asistir por estar detenida; en cambio irán Massa y Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T21:32:07+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Los Andes (Mendoza)",
   "autor": "Los Andes (Mendoza)",
