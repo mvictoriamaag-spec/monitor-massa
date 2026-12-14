@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Cuarto Político",
+  "autor": "Cuarto Político",
+  "tipo": "nota",
+  "titulo": "La apuesta de Massa para la vice: Alexis Guerrera, en la fórmula con Andreotti",
+  "texto": "El actual presidente de Diputados bonaerense acompa&ntilde;ar&iacute;a a Juan Andreotti en una f&oacute;rmula impulsada por el FR para disputar la Gobernaci&oacute;n.",
+  "url": "https://www.cuartopolitico.com/nota/2026-12-14-12-27-0-la-apuesta-de-massa-para-la-vice-alexis-guerrera-en-la-formula-con-andreotti",
+  "publicado": "2026-12-14T15:34:15+00:00",
+  "id": "ad523322569504a4",
+  "titulo_norm": "la apuesta de massa para la vice alexis guerrera en la fórmula con andreotti",
+  "resumen": "Cuarto Político informa que Alexis Guerrera, presidente de la Cámara de Diputados bonaerense, acompañaría a Juan Andreotti en una fórmula impulsada por el Frente Renovador para disputar la Gobernación. Se presenta como una apuesta de Sergio Massa para la vicegobernación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T15:46:25+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini, entre el desafío de 2027 y la construcción territorial: “Hay que darle a la gente seguridad”",
+  "texto": "",
+  "url": "https://www.lanoticiaweb.com.ar/malena-galmarini-entre-el-desafio-de-2027-y-la-construccion-territorial-hay-que-darle-a-la-gente-seguridad/",
+  "publicado": "2026-12-14T14:58:29+00:00",
+  "id": "b2e81a78492bfcf7",
+  "titulo_norm": "malena galmarini entre el desafío de 2027 y la construcción territorial hay que darle a la gente seguridad",
+  "resumen": "Entrevista con Malena Galmarini sobre el desafío político de 2027 y la construcción territorial del espacio. Galmarini plantea que hay que darle seguridad a la gente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T15:46:25+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
