@@ -48,6 +48,22 @@
   "recolectado": "2026-12-13T23:14:14+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Semanario de Junín",
+  "autor": "Semanario de Junín",
+  "tipo": "nota",
+  "titulo": "Sergio Massa escuchó los reclamos del campo en un encuentro en Chacabuco",
+  "texto": "",
+  "url": "https://semanariodejunin.com.ar/nota/77514/sergio-massa-escucho-los-reclamos-del-campo-en-un-encuentro-en-chacabuco/",
+  "publicado": "2026-12-13T21:44:16+00:00",
+  "id": "4821d3ddd368b1eb",
+  "titulo_norm": "sergio massa escuchó los reclamos del campo en un encuentro en chacabuco",
+  "resumen": "Nota del Semanario de Junín: Sergio Massa escuchó los reclamos del campo en un encuentro en Chacabuco. El texto disponible es sólo el título, sin detalles adicionales sobre los reclamos planteados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T13:46:04+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",

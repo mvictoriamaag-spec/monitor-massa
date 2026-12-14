@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "portaleltoro.com",
+  "autor": "portaleltoro.com",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió en Chacabuco con productores rurales y advirtió sobre el deterioro de la rentabilidad del sector",
+  "texto": "El líder del Frente Renovador, Sergio Massa, encabezó una jornada de trabajo en la ciudad de Chacabuco junto a productores agropecuarios y referentes de la ganadería, la agricultura y el transporte…",
+  "url": "https://portaleltoro.com/2026/campo/sergio-massa-se-reunio-en-chacabuco-con-productores-rurales-y-advirtio-sobre-el-deterioro-de-la-rentabilidad-del-sector/",
+  "publicado": "2026-12-14T13:35:35+00:00",
+  "id": "b651b51cb8bbe496",
+  "titulo_norm": "sergio massa se reunió en chacabuco con productores rurales y advirtió sobre el deterioro de la rentabilidad del sector",
+  "resumen": "Nota de portaleltoro.com: Sergio Massa, líder del Frente Renovador, encabezó una jornada de trabajo en Chacabuco con productores agropecuarios y referentes de ganadería, agricultura y transporte, y advirtió sobre el deterioro de la rentabilidad del sector.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T13:46:04+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Deuda Prometida",
   "autor": "Deuda Prometida",
   "tipo": "nota",
