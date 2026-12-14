@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "OesteBA",
+  "autor": "OesteBA",
+  "tipo": "nota",
+  "titulo": "El nombre de Alexis Guerrera empezó a ganar lugar en el tablero electoral bonaerense. El Frente Renovador lo proyecta como posible candidato a vicegobernador, en una fórmula encabezada por el intendente de San Fernando, Juan Andreotti, que busca p",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQR3F4WGRPUjl3ZkZUMDY5Nlo0MW12Tm55VU1qSDhpaC1wU1B1dW1Sak5JZ1l3SFRoSDJUVTFEU2NfT0xhclJjVVltZncwdkUtN3QtME1zMVJyVkRqLWxPYnp5d1FzT18zUWlza1VQZnJROEdYakJEN2NCVldXYmpHUTlCTjFvT1Uzd1N1VS04SGY3Yk82UXlLRkVvc09uZjdUR2wyUVB6RzBCNHUtTU4xRHhIZHdXOFR1MWdFZTMwYkNrcmZkcXhNUk5yNldOSXV5Y0Z5R1BlZVhZZUEtU0Q0djhLOXc5Z2kzSDFGVWdVcWgwWElDMjlFbmFaUDNULWVXS084YThOWDFsVFNBczdBRGVadzdxcGVDTExKVDZZUjFpNnVXZy1BUTFLYkVIcGNDSmF1TWZSZlZoM0VZRkRqekRzbWxMVngxYmpIWHJGSXkxZTQ?oc=5",
+  "publicado": "2026-12-14T16:46:41+00:00",
+  "id": "3e0ce70684baf5e4",
+  "titulo_norm": "el nombre de alexis guerrera empezó a ganar lugar en el tablero electoral bonaerense el frente renovador lo proyecta com",
+  "resumen": "Alexis Guerrera aparece como posible candidato a vicegobernador bonaerense, en una fórmula encabezada por el intendente de San Fernando, Juan Andreotti. El Frente Renovador es quien lo proyecta para el tablero electoral de la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T17:01:34+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "25 se Informa",
   "autor": "25 se Informa",
   "tipo": "nota",
