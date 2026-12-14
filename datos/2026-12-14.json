@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "NewsDigitales",
+  "autor": "NewsDigitales",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini: del rol de Massa al \"es muy difícil que Milei llegue a los 40 puntos\"",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbjY3RnRBdTZQSjlpVG8tMTZac2EzM2daNXZNM09mcGt1aE52RlM1LUMwY0c0eFdBWk1Ua3EwbEpqUUV6NUR6RU1XMnp4b09nblA5MTNQVFNESDN2MG1ORVo0Z3ZhbXc3WHU5YTNQa3FvM3E5SHNtMk5jTHh3NTlNekl5clBReWVfc2k1d1JSd3FNeFRuZ0lTeExzaWFIV2c2aUxXN3RKOGlLRkMwTGJyX2RkQkV6ZjB4eU5YQmhVVFdxcFItRDRfaUpMSDJ1bnc?oc=5",
+  "publicado": "2026-12-14T14:00:00+00:00",
+  "id": "4fe8dda4da83d74c",
+  "titulo_norm": "sebastián galmarini del rol de massa al es muy difícil que milei llegue a los 40 puntos",
+  "resumen": "Sebastián Galmarini se refiere al rol de Sergio Massa y sostiene que es muy difícil que Milei llegue a los 40 puntos. La cita aparece como declaración del dirigente del Frente Renovador.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T14:16:14+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "portaleltoro.com",
   "autor": "portaleltoro.com",
   "tipo": "nota",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T14:01:17+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diario Democracia",
+  "autor": "Diario Democracia",
+  "tipo": "nota",
+  "titulo": "Sergio Massa encabezó una reunión con productores rurales en Chacabuco",
+  "texto": "El referente del Frente Renovador encabezó una reunión en la Región junto al intendente Darío Golía y el titular de la Cámara de Diputados, Alexis Guerrera.",
+  "url": "https://www.diariodemocracia.com/nacionales/349359-sergio-massa-encabezo-una-reunion-con-productores/",
+  "publicado": "2026-12-14T13:29:10+00:00",
+  "id": "ac34fe0cb5329b6d",
+  "titulo_norm": "sergio massa encabezó una reunión con productores rurales en chacabuco",
+  "resumen": "Sergio Massa encabezó una reunión con productores rurales en Chacabuco, en la Región, junto al intendente Darío Golía y el titular de Diputados, Alexis Guerrera. Es una noticia de actividad política de Massa en territorio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T14:16:14+00:00"
  },
  {
   "plataforma": "portal",
