@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Agrofy News",
+  "autor": "Agrofy News",
+  "tipo": "nota",
+  "titulo": "Quiénes son los productores que recibieron a Massa en el campo",
+  "texto": "",
+  "url": "https://news.agrofy.com.ar/noticia/217201/son-productores-recibieron-massa-campo",
+  "publicado": "2026-12-14T21:32:00+00:00",
+  "id": "1dbc28c8eca80d62",
+  "titulo_norm": "quiénes son los productores que recibieron a massa en el campo",
+  "resumen": "Nota de Agrofy News que informa sobre los productores agropecuarios que recibieron a Sergio Massa en sus campos. Aparece como noticia sobre el encuentro del dirigente con el sector rural.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T21:47:10+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
