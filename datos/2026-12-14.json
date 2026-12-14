@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Impacto Castex",
+  "autor": "Impacto Castex",
+  "tipo": "nota",
+  "titulo": "Lula asumirá en Brasilia con Kicillof, Massa y Máximo Kirchner",
+  "texto": "Los principales referentes del peronismo fueron invitados al acto del 5 de enero, junto con los ex cancilleres Jorge Taiana y Santiago Cafiero. Cristina Kirchner también recibió una invitación, aunque no podrá asistir porque cumple prisión domiciliaria.",
+  "url": "https://impactocastex.com.ar/politica/22223/lula-asumira-en-brasilia-con-kicillof-massa-y-maximo-kirchner",
+  "publicado": "2026-12-14T23:30:07+00:00",
+  "id": "e4a7a48374fba6b4",
+  "titulo_norm": "lula asumirá en brasilia con kicillof massa y máximo kirchner",
+  "resumen": "Informa que los principales referentes del peronismo fueron invitados al acto de asunción de Lula en Brasilia del 5 de enero, entre ellos Kicillof, Sergio Massa y Máximo Kirchner. Cristina Kirchner también recibió invitación, pero no podrá asistir por su prisión domiciliaria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T23:47:26+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Radio Hache 97.7",
   "autor": "Radio Hache 97.7",
   "tipo": "nota",
