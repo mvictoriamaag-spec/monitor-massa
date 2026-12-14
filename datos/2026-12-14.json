@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "25 se Informa",
+  "autor": "25 se Informa",
+  "tipo": "nota",
+  "titulo": "Berni cuestionó la estrategia de Kicillof en la interna peronista, calificó al MDF de “engendro” y proyectó a Massa para 2027",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM05mWVp6Z2pwSUxxamJfVXpqU29YTV9TVFJaYjlYR2dSVGdicjVKSU9fUnM3UEljVkR5UHlUOS1iQlRVQS05TG9YTk53ZTZqX2p4enlZZEgteTQ5YmlJM3lyQVNKeUNWNFlpdnlxR3NDT3hvb3ZIQ3E1aFE2UGtZM3VXc3NoQkcwLWc5NFU4dXZsZ2M5MUdzVlBNR20xWF9nUE5xanFwbFRBMEpnUkduZlQ3aVZhMklreTkyODRjdnJkdWtPdWhBeEhqOXZ1SXg2TW9LUGpuWDM5eE9WZlhPcGFTSjQ?oc=5",
+  "publicado": "2026-12-14T16:44:44+00:00",
+  "id": "9fc4959773eaa4d7",
+  "titulo_norm": "berni cuestionó la estrategia de kicillof en la interna peronista calificó al mdf de engendro y proyectó a massa para 20",
+  "resumen": "Sergio Massa aparece como figura proyectada para 2027: Berni cuestiona la estrategia de Kicillof en la interna peronista, llama “engendro” al MDF y lo ubica como posible candidato.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T16:46:34+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Junín Digital",
   "autor": "Junín Digital",
   "tipo": "nota",
@@ -286,6 +302,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T12:16:06+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "DataClave",
+  "autor": "DataClave",
+  "tipo": "nota",
+  "titulo": "Cambio de llave: massismo recupera rol clave y marcará pulso de rosca legislativa en año electoral",
+  "texto": "El Frente Renovador quedará otra vez al frente de la Cámara baja de la Legislatura provincial en la previa de lo que será el debate por el Presupuesto 2027, la Fiscal Impositiva y endeudamiento.",
+  "url": "https://www.dataclave.com.ar/poder/cambio-de-llave--massismo-recupera-rol-clave-y-marcara-pulso-de-rosca-legislativa-en-ano-electoral_a6b1f262b6ce6768918f22cf2",
+  "publicado": "2026-12-14T10:56:39+00:00",
+  "id": "fbda09ad84fabd89",
+  "titulo_norm": "cambio de llave massismo recupera rol clave y marcará pulso de rosca legislativa en año electoral",
+  "resumen": "El massismo recupera la presidencia de la Cámara de Diputados bonaerense, con el Frente Renovador al frente de la Cámara baja antes del debate del Presupuesto 2027, la Fiscal Impositiva y el endeudamiento.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T16:46:34+00:00"
  },
  {
   "plataforma": "interior",
