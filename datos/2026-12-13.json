@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "Patricia Bullrich advirtió: “Hay que atender mucho el metro cuadrado”",
+  "texto": "La jefa del bloque oficialista en el Senado destacó la importancia de escuchar a la sociedad y no concentrarse únicamente en el poder; también analizó el papel que podrían desempeñar Sergio Massa y Axel Kicillof en 2027 y los comicios en Independiente",
+  "url": "https://www.lanacion.com.ar/politica/patricia-bullrich-advirtio-hay-que-atender-mucho-el-metro-cuadrado-nid13122026/",
+  "publicado": "2026-12-14T02:08:56+00:00",
+  "id": "68f69a5ba2f58a59",
+  "titulo_norm": "patricia bullrich advirtió hay que atender mucho el metro cuadrado",
+  "resumen": "Patricia Bullrich, jefa del bloque oficialista en el Senado, destacó la importancia de escuchar a la sociedad y no concentrarse solo en el poder. También analizó el papel que podrían desempeñar Sergio Massa y Axel Kicillof en 2027 y los comicios en Independiente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T02:15:10+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Mendoza Today",
   "autor": "Mendoza Today",
