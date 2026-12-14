@@ -14,5 +14,21 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T03:14:55+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diario Hoy En la noticia",
+  "autor": "Diario Hoy En la noticia",
+  "tipo": "nota",
+  "titulo": "Massa continúa con su perfil alto",
+  "texto": "El exministro mantuvo una reunión con productores y referentes del sector agropecuario.",
+  "url": "https://diariohoy.net/n291263",
+  "publicado": "2026-12-14T03:00:00+00:00",
+  "id": "7869b85882ed7dab",
+  "titulo_norm": "massa continúa con su perfil alto",
+  "resumen": "Nota que señala que Sergio Massa mantiene un perfil político alto. Según el texto, el exministro se reunió con productores y referentes del sector agropecuario, lo que muestra su agenda y actividad pública.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T03:44:52+00:00"
  }
 ]
