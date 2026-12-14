@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Junín Digital",
+  "autor": "Junín Digital",
+  "tipo": "nota",
+  "titulo": "La apuesta de Massa para la vicegobernación: Alexis Guerrera, en la fórmula con Andreotti",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZERKd2pPeEkzamcxU01UNlRQRFNBdG5TU3I3RXdGNTB5aUJRMjJFMVhYSW9tNDZyM2k3bzB5OVhGYVRNVWZMNmU5RmdoTTk1aENsR0NSbXFtdVdRcjIwRnNJbmxPM3NKSlA4azVtaFFfN29PRlZYb1JsRW0yOC1rMlF4OGNBaXdaMXdObXlBT3BKcXVVUXd1c3RwRE9lTXMxY040Zi1OcTBvV1JIYi02VFRqWkpxZWFzUnZaYWRuSDl2eVN6dVVZbnphQ2Y?oc=5",
+  "publicado": "2026-12-14T16:08:48+00:00",
+  "id": "fb7f85dbb5d512ef",
+  "titulo_norm": "la apuesta de massa para la vicegobernación alexis guerrera en la fórmula con andreotti",
+  "resumen": "Nota sobre una estrategia atribuida a Sergio Massa para la vicegobernación bonaerense: Alexis Guerrera integraría la fórmula encabezada por Andreotti. Es una noticia de armado político.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T16:16:28+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Cronos noticias",
   "autor": "Cronos noticias",
   "tipo": "nota",
