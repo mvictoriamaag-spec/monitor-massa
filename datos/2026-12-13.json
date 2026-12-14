@@ -48,6 +48,22 @@
   "recolectado": "2026-12-13T23:14:14+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Semanario de Junín",
+  "autor": "Semanario de Junín",
+  "tipo": "nota",
+  "titulo": "Marinucci y Granados presentaron un manual de seguridad para aeródromos bonaerenses",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWV90TVh3RXhSWXRoMDdIUlZvUlZKYlpoWUJBUTNHeEFnWUc2bzk4NnU0WERuVVBpTG5oaXpyM2ozR1g3a3ltN1l3V1I0TzAyOWlLcmdEWE4yWFphZjZOYlhTWDBIa0dEby1lV3VLaExfTE84RDRDMUVqbGdtc3ZrbERXVG9ubkJ2anZCTUxsY0loaUFVci1JRWVDTDRxZjRBQ3R2MTR2aDVYMm83aVROTldXUEMzczlZaXBoMVhmMUVQM25WZVE?oc=5",
+  "publicado": "2026-12-13T22:02:27+00:00",
+  "id": "e6a235e95815bbba",
+  "titulo_norm": "marinucci y granados presentaron un manual de seguridad para aeródromos bonaerenses",
+  "resumen": "Marinucci, junto a Granados, presentó un manual de seguridad para aeródromos bonaerenses. La nota informa sobre la iniciativa y no menciona una postura específica de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T18:01:42+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Semanario de Junín",
   "autor": "Semanario de Junín",
