@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Tras las críticas de Milei y Galperin, revelaron quiénes son los productores que se reunieron con Sergio Massa",
+  "texto": "El intendente de Chacabuco, Darío Golía, respondió a la polémica detallando uno por uno los nombres, rubros y hectáreas de quienes recibieron a Massa. La nota Tras las críticas de Milei y Galperin, revelaron quiénes son los productores que se reunieron con Sergio Massa se publicó primero en Infocielo . Escrita por Redacción Infocielo Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/tras-las-criticas-de-milei-y-galperin-revelaron-quienes-son-los-productores-que-se-reunieron-con-sergio-massa",
+  "publicado": "2026-12-14T18:06:33+00:00",
+  "id": "7476cdd445e82fa6",
+  "titulo_norm": "tras las críticas de milei y galperin revelaron quiénes son los productores que se reunieron con sergio massa",
+  "resumen": "El intendente de Chacabuco, Darío Golía, responde a las críticas de Milei y Galperin detallando nombres, rubros y hectáreas de los productores que se reunieron con Sergio Massa. Es una nota sobre la polémica por esa reunión.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T18:16:41+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Chacabuquero",
   "autor": "Chacabuquero",
