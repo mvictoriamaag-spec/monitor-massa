@@ -369,6 +369,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Katopodis y Cascallares, los kicillofistas enviados al acto de Chascomus con Massa",
+  "texto": "",
+  "url": "https://www.lanoticiaweb.com.ar/katopodis-y-cascallares-los-kicillofistas-enviados-al-acto-de-chascomus-con-massa/",
+  "publicado": "2026-12-13T12:18:24+00:00",
+  "id": "a5cd90d342a9606b",
+  "titulo_norm": "katopodis y cascallares los kicillofistas enviados al acto de chascomus con massa",
+  "resumen": "Los kicillofistas Katopodis y Cascallares fueron enviados al acto de Chascomús junto a Sergio Massa, en una señal de acercamiento entre el espacio de Kicillof y el massismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T03:14:55+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "esposta.com.ar",
   "autor": "esposta.com.ar",
   "tipo": "nota",
@@ -462,6 +478,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-13T09:12:40+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "HOY ROJAS",
+  "autor": "HOY ROJAS",
+  "tipo": "nota",
+  "titulo": "Proyecciones electorales rumbo a 2027: una encuesta nacional ubica a Kicillof y a Massa por encima de Milei en un eventual balotaje",
+  "texto": "Un estudio realizado por la consultora Analogías sobre 2.786 casos en todo el país muestra una paridad técnica en primera vuelta entre el Presidente y un peronismo unificado, mientras que en segunda vuelta el gobernador bonaerense se impone por seis puntos y el exministro de Economía por 2,4 puntos. Además, el 53,7% de los consultados se inclina por un cambio de gobierno.",
+  "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52336",
+  "publicado": "2026-12-13T08:04:13+00:00",
+  "id": "799ba929b7ea7d9a",
+  "titulo_norm": "proyecciones electorales rumbo a 2027 una encuesta nacional ubica a kicillof y a massa por encima de milei en un eventua",
+  "resumen": "Encuesta de la consultora Analogías (2.786 casos) que ubica a Kicillof y a Massa por encima de Milei en un eventual balotaje rumbo a 2027. En primera vuelta hay paridad técnica, y el 53,7% quiere un cambio de gobierno.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T03:14:55+00:00"
  },
  {
   "plataforma": "portal",
