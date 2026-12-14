@@ -176,6 +176,22 @@
   "recolectado": "2026-12-14T14:46:17+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "elconurbano.com.ar",
+  "autor": "elconurbano.com.ar",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini: el desafío de 2027 y la construcción territorial",
+  "texto": "En el acto de entrega de diplomas de Compromiso con Tigre, Malena Galmarini repasó el año y señaló la importancia de fortalecer los vínculos comunitarios ante la incertidumbre económica y social. “No pueden quitarnos la alegría ni esos pequeños momentos de felicidad, incluso en años difíciles y ante un 2027 que se presenta complicado”, expresó.",
+  "url": "https://elconurbano.com.ar/malena-galmarini-entre-el-desafio-de-2027-y-la-construccion-territorial-hay-que-darle-a-la-gente-seguridad/88751/",
+  "publicado": "2026-12-14T14:32:57+00:00",
+  "id": "0e6d0794a3b9f54e",
+  "titulo_norm": "malena galmarini el desafío de 2027 y la construcción territorial",
+  "resumen": "En el acto de entrega de diplomas de Compromiso con Tigre, Malena Galmarini habló sobre la importancia de fortalecer los vínculos comunitarios ante la incertidumbre económica y social, y proyectó un 2027 complicado.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T18:47:01+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Agencia NOVA",
   "autor": "Agencia NOVA",
