@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Bichos de Campo",
+  "autor": "Bichos de Campo",
+  "tipo": "nota",
+  "titulo": "Educando a Guillermo Michel: Canadá no representa peligro alguno para el trigo argentino (el verdadero “kuko” reside en el gobierno que él integró)",
+  "texto": "Guillermo Michel, diputado nacional y extitular de la Dirección General de Aduanas (DGA) durante el gobierno kirchnerista de Alberto Fernández,",
+  "url": "https://bichosdecampo.com/educando-a-guillermo-michel-canada-no-representa-peligro-alguno-para-el-trigo-argentino-el-verdadero-kuko-reside-en-el-gobierno-que-el-integro/",
+  "publicado": "2026-12-14T04:53:20+00:00",
+  "id": "777214642d6094be",
+  "titulo_norm": "educando a guillermo michel canadá no representa peligro alguno para el trigo argentino el verdadero kuko reside en el g",
+  "resumen": "Columna crítica de Bichos de Campo contra Guillermo Michel, diputado y extitular de la DGA, por sostener que Canadá representa un peligro para el trigo argentino. La nota afirma que el problema real está en el gobierno que él integró.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T05:14:57+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "elcomercioonline.com.ar",
   "autor": "elcomercioonline.com.ar",
   "tipo": "nota",
