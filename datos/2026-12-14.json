@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Encuesta electoral 2027: cuánto miden Milei, Kicillof, Massa y Bullrich rumbo a la Presidencia",
+  "texto": "Un relevamiento nacional de casi 8.000 casos analizó la intención de voto para las próximas elecciones presidenciales. El estudio registró un empate técnico entre Milei y Kicillof en un eventual balotaje, mientras que Córdoba presenta diferencias significativas respecto del promedio nacional.",
+  "url": "https://www.perfil.com/cordoba/encuesta-electoral-2027-cuanto-miden-milei-kicillof-massa-y-bullrich-rumbo-a-la-presidencia-a5l773D4a9XF",
+  "publicado": "2026-12-14T14:40:24+00:00",
+  "id": "1ff24ea67a0b40da",
+  "titulo_norm": "encuesta electoral 2027 cuánto miden milei kicillof massa y bullrich rumbo a la presidencia",
+  "resumen": "Encuesta nacional de casi 8.000 casos que mide la intención de voto para la Presidencia en 2027 y compara a Milei, Kicillof, Massa y Bullrich. Registra empate técnico entre Milei y Kicillof en un eventual balotaje y diferencias en Córdoba.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T14:46:17+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Berni cruzó a Kicillof y puso a Massa en carrera para 2027",
+  "texto": "",
+  "url": "https://diputadosbsas.com.ar/sergio-berni-cuestiona-armado-kicillof-mdf/",
+  "publicado": "2026-12-14T14:40:00+00:00",
+  "id": "061f2f264e9a5fdf",
+  "titulo_norm": "berni cruzó a kicillof y puso a massa en carrera para 2027",
+  "resumen": "Berni cruzó a Kicillof en declaraciones que ubican a Sergio Massa como posible candidato para las elecciones de 2027. La nota lo menciona en el marco de la disputa dentro del peronismo bonaerense.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T14:46:17+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Agencia NOVA",
   "autor": "Agencia NOVA",
@@ -126,6 +158,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T14:01:17+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "La Letra Chica",
+  "autor": "La Letra Chica",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores agropecuarios y transportistas por la caída de la rentabilidad",
+  "texto": "",
+  "url": "https://laletrachica.com.ar/nota/27125/massa-se-reunio-con-productores-agropecuarios-y-transportistas-por-la-caida-de-la-rentabilidad/",
+  "publicado": "2026-12-14T12:32:18+00:00",
+  "id": "425dfe9dbd6a17d7",
+  "titulo_norm": "massa se reunió con productores agropecuarios y transportistas por la caída de la rentabilidad",
+  "resumen": "Sergio Massa se reunió con productores agropecuarios y transportistas por la caída de la rentabilidad del sector. Aparece como interlocutor de esos sectores afectados por la crisis de ingresos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T14:46:17+00:00"
  },
  {
   "plataforma": "interior",
