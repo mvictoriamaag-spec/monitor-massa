@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Berni volvió a cuestionar a Kicillof y puso a Massa en carrera para la presidencia",
+  "texto": "Sergio Berni volvió a marcar diferencias con Axel Kicillof y reavivó las tensiones dentro del peronismo bonaerense, en medio de las discusiones sobre el armado político y las candidaturas para 2027. El senador provincial cuestionó la construcción del Movimiento Derecho al Futuro (MDF), el espacio que impulsa el gobernador, y sostuvo que su decisión de … Continuar leyendo \"Berni volvió a cuestionar a Kicillof y puso a Massa en carrera para la presidencia\"",
+  "url": "https://www.lanoticiaweb.com.ar/berni-volvio-a-cuestionar-a-kicillof-y-puso-a-massa-en-carrera-para-la-presidencia/",
+  "publicado": "2026-12-14T19:52:37+00:00",
+  "id": "1f3c4978b469c8b4",
+  "titulo_norm": "berni volvió a cuestionar a kicillof y puso a massa en carrera para la presidencia",
+  "resumen": "Sergio Berni volvió a cuestionar a Axel Kicillof y criticó el Movimiento Derecho al Futuro, en medio de tensiones en el peronismo bonaerense rumbo a 2027. La nota plantea a Massa como posible candidato presidencial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T20:01:55+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "eldiariodeoliva.com",
+  "autor": "eldiariodeoliva.com",
+  "tipo": "nota",
+  "titulo": "Javier Rodríguez proyectó el armado nacional hacia 2027, destacó el diálogo con el massismo y cuestionó el rumbo económico de Milei",
+  "texto": "Entrevista a Javier Rodríguez sobre el Movimiento Derecho al Futuro, Axel Kicillof, el diálogo con Massa, la recesión nacional.",
+  "url": "https://eldiariodeoliva.com/regionales/javier-rodriguez-en-cordoba-el-armado-hacia-2027-el-dialogo-con-massa-y-la-critica-a-milei/",
+  "publicado": "2026-12-14T19:49:37+00:00",
+  "id": "94950dff5089b9fe",
+  "titulo_norm": "javier rodríguez proyectó el armado nacional hacia 2027 destacó el diálogo con el massismo y cuestionó el rumbo económic",
+  "resumen": "Entrevista a Javier Rodríguez sobre el armado del Movimiento Derecho al Futuro hacia 2027 y su relación con Kicillof. Menciona el diálogo con el massismo y critica el rumbo económico de Milei y la recesión.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T20:01:55+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
