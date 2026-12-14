@@ -369,6 +369,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Región Mar del Plata",
+  "autor": "Región Mar del Plata",
+  "tipo": "nota",
+  "titulo": "Regionales | Marinucci anuncia drones con IA para reforzar la seguridad vial en verano",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3dUa1BCRXhFNXVrRXFxcWZrLTRSMFYyNVFaY1dYdlIwRTBDdTFibmZGa2ZFMzI2VHlHZW5Qa1psbVYtcmV0MmZBVHpyamdWYkYtMTF3MmlyX3FNTXJpVFo5cWhaS1ZRMWpXc0tJZDRFMzdjUEpfNGJsbWIzdUVaSDI2VzhTMWtNdzhLVWU3SEx0U19TN0RhWFJ0RC1tLTlNQkFVYkRUWXdNYnQ5NWJpbzl1T2FBZmtXLVE?oc=5",
+  "publicado": "2026-12-13T13:41:29+00:00",
+  "id": "2fb57be6150a0fd9",
+  "titulo_norm": "regionales marinucci anuncia drones con ia para reforzar la seguridad vial en verano",
+  "resumen": "Martín Marinucci anuncia la incorporación de drones con inteligencia artificial para reforzar la seguridad vial durante el verano. Es un anuncio de gestión realizado por el dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T13:03:52+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Infomiba",
   "autor": "Infomiba",
   "tipo": "nota",
