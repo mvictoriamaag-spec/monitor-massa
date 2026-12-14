@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Cronos noticias",
+  "autor": "Cronos noticias",
+  "tipo": "nota",
+  "titulo": "Berni volvió a acusar a Kicillof de romper al peronismo, tildó de “engendro” al MDF y alentó una candidatura de Massa",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3UzWUp6a1lod3NieFdEcm1kVmhrQldmLWtVbjVybEh0OVR2NkEweEY2MFB1OHEtN3BBRENJemdOU1c5eWlHZzF5UWlPTXpzWEtoRlJwWkV2Zy1KeHZvZXBaWkpVSXdUME91cmlWQnZEVmJoS1N4TmlRODZRSXBnNnQ2dDRQNVc5YzJmZFdDM0V1ZlBscHFNU3B0WWxSVU1nSHJyWkx1OXV0WHR3NXFKajdpeE9aOTZCc2czUUdMdElrNzZTM05FNk9obmsxeURfRFZJaDQ5TU54RFJVWGZ4U2VZcDIwcU0?oc=5",
+  "publicado": "2026-12-14T15:41:11+00:00",
+  "id": "9efac69a1510e5a5",
+  "titulo_norm": "berni volvió a acusar a kicillof de romper al peronismo tildó de engendro al mdf y alentó una candidatura de massa",
+  "resumen": "Sergio Berni volvió a acusar a Axel Kicillof de romper el peronismo y calificó al MDF de “engendro”. Además, alentó una candidatura de Sergio Massa, en una nota de tono de disputa interna del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T16:01:37+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Cuarto Político",
   "autor": "Cuarto Político",
   "tipo": "nota",
