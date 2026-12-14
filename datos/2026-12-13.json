@@ -129,6 +129,22 @@
  },
  {
   "plataforma": "interior",
+  "fuente": "Primera Página",
+  "autor": "Primera Página",
+  "tipo": "nota",
+  "titulo": "Massa usó un clon de IA para mostrar cómo se fabrica una mentira electoral | VIDEO",
+  "texto": "En el Grupo de Puebla, el exministro abrió su mensaje con imágenes falsas y luego reveló el truco ante los asistentes en La Rioja.",
+  "url": "https://primerapagina.info/politica/massa-uso-un-clon-de-ia-para-mostrar-como-se-fabrica-una-mentira-electoral---video_a6b1ee0051d4d3b009365c4f2",
+  "publicado": "2026-12-13T18:31:18+00:00",
+  "id": "d2ff6753fd5e9223",
+  "titulo_norm": "massa usó un clon de ia para mostrar cómo se fabrica una mentira electoral video",
+  "resumen": "Sergio Massa abrió su mensaje en el Grupo de Puebla, en La Rioja, con imágenes falsas generadas por IA y luego reveló el truco a los asistentes. Usó el recurso para mostrar cómo se fabrica una mentira electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T00:59:34+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Identidad Correntina",
   "autor": "Identidad Correntina",
   "tipo": "nota",
@@ -414,6 +430,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-13T09:12:40+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "ElSello.Info",
+  "autor": "ElSello.Info",
+  "tipo": "nota",
+  "titulo": "Massa analizó la situación del sector rural en una conversación con productores en Chacabuco",
+  "texto": "La Provincia | Massa analizó la situación del sector rural en una conversación con productores en Chacabuco",
+  "url": "https://elsello.info/2026/12/13/massa-analizo-la-situacion-del-sector-rural-en-una-conversacion-con-productores-en-chacabuco/",
+  "publicado": "2026-12-13T06:32:04+00:00",
+  "id": "a6e6ba9688c40d54",
+  "titulo_norm": "massa analizó la situación del sector rural en una conversación con productores en chacabuco",
+  "resumen": "Sergio Massa mantuvo una conversación con productores de Chacabuco en la que analizó la situación del sector rural. La nota es una cobertura de su encuentro con el campo bonaerense.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T00:59:34+00:00"
  },
  {
   "plataforma": "portal",
