@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "TN",
+  "autor": "TN",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Cristina Kirchner, Kicillof y Massa a su asunción, pero dejó afuera a Javier Milei",
+  "texto": "La lista no incluye a ningún miembro del Gobierno pero sí a Mauricio Macri, Alberto Fernández y otros exfuncionarios. La jura está prevista para el 1° de enero.",
+  "url": "https://tn.com.ar/politica/2026/12/14/lula-invito-a-cristina-kirchner-kicillof-y-massa-a-su-asuncion-pero-dejo-afuera-a-javier-milei/",
+  "publicado": "2026-12-14T19:46:27+00:00",
+  "id": "a24a952d9f27fa68",
+  "titulo_norm": "lula invitó a cristina kirchner kicillof y massa a su asunción pero dejó afuera a javier milei",
+  "resumen": "TN reporta que Lula invitó a Cristina Kirchner, Kicillof y Massa a su asunción, excluyendo a Milei y a miembros del Gobierno argentino. La jura estaría prevista para el 1 de enero.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T19:46:50+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Infobae",
+  "autor": "Infobae",
+  "tipo": "nota",
+  "titulo": "Fuerte gesto de Lula: excluyó a Milei de su jura, pero invitó a Cristina Kirchner, Macri, Kicillof y Massa",
+  "texto": "Fuentes del gobierno brasileño y cercanas a la ex presidenta confirmaron a Infobae que tanto ella como su hijo Máximo fueron convocados a la ceremonia del próximo 5 de enero en Brasilia. CFK no podrá asistir porque cumple prisión domiciliaria. También fueron invitados Eduardo Duhalde y Alberto Fernández",
+  "url": "https://www.infobae.com/politica/2026/12/14/fuerte-gesto-de-lula-excluyo-a-milei-de-su-jura-pero-invito-a-cristina-kirchner-macri-kicillof-y-massa/",
+  "publicado": "2026-12-14T19:36:50+00:00",
+  "id": "a0e382448f362e1a",
+  "titulo_norm": "fuerte gesto de lula excluyó a milei de su jura pero invitó a cristina kirchner macri kicillof y massa",
+  "resumen": "Infobae informa que Lula invitó a Cristina Kirchner, Máximo Kirchner, Macri, Kicillof y Massa a su jura del 5 de enero en Brasilia, dejando afuera a Milei. Massa aparece sólo como invitado.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T19:46:50+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
   "tipo": "nota",
