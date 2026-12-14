@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Agencia NOVA",
+  "autor": "Agencia NOVA",
+  "tipo": "nota",
+  "titulo": "El enano keynesiano, entre la espada y la pared: Massa pueden darle una derrota a Kicillof en la Legislatura",
+  "texto": "El gobernador bonaerense, Axel Kicillof, instruyó a sus legisladores a acelerar las tratativas dentro del peronismo y con bloques opositores para habilitar las reelecciones indefinidas de intendentes, en una negociación a contrarreloj que se cruza con el tratamiento del Presupuesto 2027 y en la que la definición del Frente Renovador (FR) conducido por Sergio Massa aparece como determinante.",
+  "url": "https://www.agencianova.com/nota.asp?n=2026_12_14&id=176570&id_tiponota=30",
+  "publicado": "2026-12-14T14:19:26+00:00",
+  "id": "d7ecb52b189aeb2d",
+  "titulo_norm": "el enano keynesiano entre la espada y la pared massa pueden darle una derrota a kicillof en la legislatura",
+  "resumen": "Nota de Agencia NOVA sobre la negociación en la Legislatura bonaerense para habilitar reelecciones indefinidas de intendentes, en la que el Frente Renovador de Sergio Massa aparece como factor determinante para que el gobernador Axel Kicillof pueda o no imponer su postura.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T14:31:13+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "NewsDigitales",
   "autor": "NewsDigitales",
