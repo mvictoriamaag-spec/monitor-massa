@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "ECO MEDIOS",
+  "autor": "ECO MEDIOS",
+  "tipo": "nota",
+  "titulo": "Sergio Massa confirmó su asistencia a la asunción presidencial de Lula da Silva en Brasil",
+  "texto": "",
+  "url": "https://ecomedios.com/sergio-massa-confirmo-su-asistencia-a-la-asuncion-presidencial-de-lula-da-silva-en-brasil/",
+  "publicado": "2026-12-14T22:16:44+00:00",
+  "id": "a42e95e5855bd67f",
+  "titulo_norm": "sergio massa confirmó su asistencia a la asunción presidencial de lula da silva en brasil",
+  "resumen": "Sergio Massa confirmó que asistirá a la asunción presidencial de Lula da Silva en Brasil. La nota es una noticia sobre su agenda internacional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T22:32:43+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Data Diario",
   "autor": "Data Diario",
   "tipo": "nota",
@@ -96,6 +112,22 @@
   "recolectado": "2026-12-14T22:17:26+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "A24.com",
+  "autor": "A24.com",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Cristina Kirchner, Massa y Kicillof a su asunción y excluyó a Milei",
+  "texto": "La ceremonia se realizará el 1° de enero en Brasilia. La nómina incluye a Alberto Fernández, Eduardo Duhalde y Sergio Massa, pero no contempla a funcionarios de la administración libertaria.",
+  "url": "https://www.a24.com/mundo/lula-invito-cristina-kirchner-massa-y-kicillof-su-asuncion-y-excluyo-milei-n1625761",
+  "publicado": "2026-12-14T21:59:00+00:00",
+  "id": "3f6d977f54a4741d",
+  "titulo_norm": "lula invitó a cristina kirchner massa y kicillof a su asunción y excluyó a milei",
+  "resumen": "Lula invitó a Cristina Kirchner, Massa y Kicillof a su asunción en Brasilia el 1° de enero y excluyó a Milei. La lista incluye a Alberto Fernández, Eduardo Duhalde y Massa, pero no a funcionarios libertarios.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T22:32:43+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La 100",
   "autor": "La 100",
@@ -126,6 +158,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T22:02:26+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "RDEco: Ignacio de Mendiguren y Gerardo della Paolera analizaron los extremos de la política económica",
+  "texto": "En Ronda de Economistas (RDEco), Gerardo della Paolera e Ignacio De Mendiguren debatieron sobre las dificultades para sostener un rumbo económico, aprovechar los recursos naturales y evitar que los cambios políticos vuelvan a generar crisis.",
+  "url": "https://www.perfil.com/mas-perfil/rdeco-ignacio-de-mendiguren-y-gerardo-della-paolera-analizaron-los-extremos-de-la-politica-economica-aqhq13P0POcd",
+  "publicado": "2026-12-14T21:42:20+00:00",
+  "id": "2e9eda2f7518085d",
+  "titulo_norm": "rdeco ignacio de mendiguren y gerardo della paolera analizaron los extremos de la política económica",
+  "resumen": "Ignacio De Mendiguren debatió con Gerardo della Paolera en Ronda de Economistas sobre los extremos de la política económica, el aprovechamiento de recursos naturales y cómo evitar crisis tras cambios políticos. Aparece como panelista, no como tema central.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T22:32:43+00:00"
  },
  {
   "plataforma": "portal",
