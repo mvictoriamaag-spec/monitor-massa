@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Noticias Urbanas",
+  "autor": "Noticias Urbanas",
+  "tipo": "nota",
+  "titulo": "Lula envió una señal: sin Milei, pero con Cristina, Massa, Kicillof y Macri",
+  "texto": "",
+  "url": "https://www.noticiasurbanas.com.ar/lula-envio-una-senal-sin-milei-pero-con-cristina-massa-kicillof-y-macri",
+  "publicado": "2026-12-14T21:04:36+00:00",
+  "id": "a6491cd917d0f10f",
+  "titulo_norm": "lula envió una señal sin milei pero con cristina massa kicillof y macri",
+  "resumen": "Nota que interpreta un gesto de Lula da Silva en el que aparecen Cristina Kirchner, Sergio Massa, Axel Kicillof y Mauricio Macri, dejando afuera a Javier Milei. Massa figura como uno de los dirigentes argentinos mencionados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T21:08:40+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Chacabuquero",
+  "autor": "Chacabuquero",
+  "tipo": "nota",
+  "titulo": "Golía contó quienes se reunieron con Massa en Chacabuco",
+  "texto": "",
+  "url": "https://www.chacabuquero.com.ar/2026/12/golia-conto-quienes-se-reunieron-con.html",
+  "publicado": "2026-12-14T21:02:00+00:00",
+  "id": "a8fbb92447339942",
+  "titulo_norm": "golía contó quienes se reunieron con massa en chacabuco",
+  "resumen": "Nota sobre Golía, que revela quiénes se reunieron con Sergio Massa en Chacabuco. Massa aparece como figura central del encuentro político local.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T21:08:40+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Hoy Día Córdoba",
   "autor": "Hoy Día Córdoba",
