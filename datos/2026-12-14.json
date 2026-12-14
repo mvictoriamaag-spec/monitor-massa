@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Voz del Interior",
+  "autor": "La Voz del Interior",
+  "tipo": "nota",
+  "titulo": "Encuentro. Lula invitó a Cristina Kirchner, Kicillof y Massa a su asunción, pero excluyó a Javier Milei",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYXhwZVc5T2Rmb2xvelhKTHBDYm82TVVCMHFhRkVjU3VYb3dyWVJNdnNGeFRlRzhhZXFhV2RBN1VOb2pCRFlGU3RKMVVhbzNaSmxST08taEk3NVQyRU9rU090UWZKNjEtVHpIcXFhcHlRZ0FTbFVyLWc5RlR0SGpTRTR0S3YzVVQ1QXBZX0F4Q2VtSG1qQzN6LU8zZE1aMXU0YXd4d19TQnN5OTA2SExXMndNSkdnWXlLbDRGY0dHWE4?oc=5",
+  "publicado": "2026-12-14T20:11:30+00:00",
+  "id": "16ac52620ddf21ae",
+  "titulo_norm": "encuentro lula invitó a cristina kirchner kicillof y massa a su asunción pero excluyó a javier milei",
+  "resumen": "Lula invitó a Cristina Kirchner, Axel Kicillof y Sergio Massa a su asunción presidencial, pero excluyó a Javier Milei. La nota destaca qué dirigentes argentinos fueron convocados al acto de Brasil.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T20:16:55+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
   "tipo": "nota",
