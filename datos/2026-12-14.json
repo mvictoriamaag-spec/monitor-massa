@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Los Andes (Mendoza)",
+  "autor": "Los Andes (Mendoza)",
+  "tipo": "nota",
+  "titulo": "Lula invitó a su asunción a Cristina y Máximo Kirchner, Massa y Kicillof: Milei, afuera de la lista",
+  "texto": "La ceremonia está prevista para el 5 de enero en Brasilia. La exmandataria no podrá asistir porque cumple prisión domiciliaria. También fueron invitados Axel Kicillof y Sergio Massa, mientras que Javier Milei no figura entre los convocados, según trascendió.",
+  "url": "https://www.losandes.com.ar/politica/lula-invito-su-asuncion-cristina-y-maximo-kirchner-massa-y-kicillof-milei-afuera-la-lista-n6017878",
+  "publicado": "2026-12-14T21:15:06+00:00",
+  "id": "f5d2b679510c5fa8",
+  "titulo_norm": "lula invitó a su asunción a cristina y máximo kirchner massa y kicillof milei afuera de la lista",
+  "resumen": "Nota de Los Andes que informa que Lula invitó a Sergio Massa, Axel Kicillof, Cristina y Máximo Kirchner a su asunción en Brasilia el 5 de enero. Cristina no podrá asistir por prisión domiciliaria, y Milei no figura entre los convocados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T21:17:19+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Noticias Urbanas",
   "autor": "Noticias Urbanas",
