@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Canal26",
+  "autor": "Canal26",
+  "tipo": "nota",
+  "titulo": "Lula da Silva invitó a Cristina Kirchner, Axel Kicillof, Sergio Massa y otros dirigentes argentinos a su asunción presidencial, pero excluyó a Javier Milei",
+  "texto": "La convocatoria también incluye a Sergio Massa Alberto Fernández y Eduardo Duhalde, en medio de las diferencias diplomáticas entre ambos países.",
+  "url": "https://www.canal26.com/politica/2026/12/14/lula-da-silva-dejo-afuera-a-javier-milei-de-su-asuncion-presidencial-invito-a-cristina-kirchner-mauricio-macri-y-axel-kicillof/",
+  "publicado": "2026-12-14T20:29:02+00:00",
+  "id": "ae920d47f291c36b",
+  "titulo_norm": "lula da silva invitó a cristina kirchner axel kicillof sergio massa y otros dirigentes argentinos a su asunción presiden",
+  "resumen": "Lula da Silva invitó a Cristina Kirchner, Axel Kicillof, Sergio Massa y otros dirigentes argentinos a su asunción presidencial, excluyendo a Javier Milei. La convocatoria también alcanza a Alberto Fernández y Eduardo Duhalde, en medio de tensiones diplomáticas entre ambos países.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T20:47:00+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Voz del Interior",
   "autor": "La Voz del Interior",
