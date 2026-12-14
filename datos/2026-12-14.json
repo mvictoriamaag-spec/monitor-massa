@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario El Norte - San Nicolás",
+  "autor": "Diario El Norte - San Nicolás",
+  "tipo": "nota",
+  "titulo": "Massa fue invitado a la asunción presidencial de Lula en Brasilia",
+  "texto": "",
+  "url": "https://diarioelnorte.com.ar/massa-fue-invitado-a-la-asuncion-presidencial-de-lula-en-brasilia/",
+  "publicado": "2026-12-14T23:09:42+00:00",
+  "id": "dbf9248d176280ab",
+  "titulo_norm": "massa fue invitado a la asunción presidencial de lula en brasilia",
+  "resumen": "La nota informa que Sergio Massa fue invitado a la asunción presidencial de Lula da Silva en Brasilia. Aparece como noticia sobre su presencia en un acto oficial del vecino país.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T23:17:19+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Política Online",
   "autor": "La Política Online",
