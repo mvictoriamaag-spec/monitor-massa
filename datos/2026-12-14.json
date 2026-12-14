@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La 100",
+  "autor": "La 100",
+  "tipo": "nota",
+  "titulo": "Lula da Silva invitó a Cristina Kirchner, Axel Kicilloff y Sergio Massa a su asunción pero excluyó a Javier Milei",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS3JiNHV6Vl9ld1NoZmNTSWJIaDVZbkZTejE1WXpwX1RLS0Q1UEJVeEwwM0VKSEN6NlgxbDZhN0pHaEVHOTVGajJjWF9Sa3FzSGRneXJrU3hSMFRicWNOdHZHanhYQVBNcTlVT00xUTFOdTczV055RXprQTgxZG8wNFY4cHByZXp1ZVZoeHljV3Nnc2VBajRSN2hUMzhzME54NVFEenZKZkxQUlJ0X1ZPYTl5YU9tSEYxQm5wbDdMMUpKd1ZIUEZpRkd1clhCVTJkRkEtbXdpVTBjUGZXV2I1M3ZpYVdqUlJzblQzVXZqcw?oc=5",
+  "publicado": "2026-12-14T21:54:23+00:00",
+  "id": "a96d76edb8c84560",
+  "titulo_norm": "lula da silva invitó a cristina kirchner axel kicilloff y sergio massa a su asunción pero excluyó a javier milei",
+  "resumen": "Lula da Silva invitó a Cristina Kirchner, Axel Kicilloff y Sergio Massa a su asunción presidencial, pero dejó afuera a Javier Milei. Noticia sobre la lista de invitados, sin declaraciones de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T22:02:26+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Mendoza Post",
+  "autor": "Mendoza Post",
+  "tipo": "nota",
+  "titulo": "Lula invitó a su reasunción presidencial a CFK, a Máximo y a Massa",
+  "texto": "El mandatario brasileño convocó a la ex presidenta para su jura en Brasilia. No podrá asistir por su prisión domiciliaria, pero viajará Máximo Kirchner",
+  "url": "https://www.mendozapost.com/mundo/lula-invito-a-su-reasuncion-a-cfk-a-maximo-y-a-massa/",
+  "publicado": "2026-12-14T21:51:10+00:00",
+  "id": "d3bf980d2d627858",
+  "titulo_norm": "lula invitó a su reasunción presidencial a cfk a máximo y a massa",
+  "resumen": "Lula invitó a Cristina Kirchner, Máximo Kirchner y Sergio Massa a su reasunción presidencial en Brasilia. CFK no podrá asistir por su prisión domiciliaria, pero Máximo viajará. Noticia sobre la lista de invitados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T22:02:26+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Agrofy News",
   "autor": "Agrofy News",
   "tipo": "nota",
@@ -30,6 +62,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T21:32:07+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel cuestionó a Pablo Quirno por el Mercosur y el trigo canadiense",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZVFpZDFVN1dIVGFKNzA3Tll4THFrWVFpVWwyTWpYR0JmcG85eThsTngxR3RoQlJ5bzktQl9UVmZnS2plSWNMX2xmLWcwSHNINkRhbndoTkgxWDdxWnl4TUVwbjU1bEh5bHZwNVZ3bjg1WnVuNmtVSThQdDkycVdnYXhVZmhuQ01SYm5VVkxOMDE4bVF4cmg5MW9rSWozWEdjUi1Hc3RPZ2o?oc=5",
+  "publicado": "2026-12-14T21:20:32+00:00",
+  "id": "c91b5e1d03f58705",
+  "titulo_norm": "guillermo michel cuestionó a pablo quirno por el mercosur y el trigo canadiense",
+  "resumen": "Guillermo Michel cuestionó a Pablo Quirno por la política sobre el Mercosur y la importación de trigo canadiense. Crítica del dirigente del Frente Renovador hacia el funcionario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T22:02:26+00:00"
  },
  {
   "plataforma": "interior",
