@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "El peronismo de Entre Ríos avanza en la candidatura de Bahilo con el apoyo de Michel y Bordet",
+  "texto": "Los principales intendentes de la provincia respaldan al ex secretario de Agricultura de Massa para competir con Frigerio. El caso de Rossi.",
+  "url": "https://www.lapoliticaonline.com/politica/el-peronismo-de-entre-rios-avanza-en-la-candidatura-de-bahilo-con-el-apoyo-de-michel-y-bordet/",
+  "publicado": "2026-12-14T22:50:28+00:00",
+  "id": "11e06f06e40fab1e",
+  "titulo_norm": "el peronismo de entre ríos avanza en la candidatura de bahilo con el apoyo de michel y bordet",
+  "resumen": "Los principales intendentes entrerrianos respaldan a Bahilo, exsecretario de Agricultura de Massa, como candidato del peronismo para enfrentar a Frigerio. Guillermo Michel figura entre los apoyos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T23:02:21+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "Lula abraza a Cristina y le cierra la puerta a Milei",
+  "texto": "La exmandataria valora el gesto de respaldo, aunque no podrá viajar por las restricciones judiciales. Kicillof y Massa también estarán presentes. En medio de la crisis diplomática, ningún funcionario del gobierno argentino fue invitado.",
+  "url": "https://www.pagina12.com.ar/2026/12/14/lula-abraza-a-cristina-y-le-cierra-la-puerta-a-milei/",
+  "publicado": "2026-12-14T22:48:16+00:00",
+  "id": "b07d8431e349949e",
+  "titulo_norm": "lula abraza a cristina y le cierra la puerta a milei",
+  "resumen": "Lula muestra respaldo a Cristina Fernández, que no podrá viajar por restricciones judiciales. Sergio Massa estará presente junto a Kicillof, mientras ningún funcionario del gobierno argentino fue invitado en medio de la crisis diplomática.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T23:02:21+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
   "tipo": "nota",
