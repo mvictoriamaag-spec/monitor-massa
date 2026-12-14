@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Clarin.com",
+  "autor": "Clarin.com",
+  "tipo": "nota",
+  "titulo": "Kicillof, Massa y Máximo Kirchner coincidirán en la asunción de Lula: también invitó a Cristina, en un gesto de apoyo",
+  "texto": "El presidente brasileño iniciará su cuarto mandato el 5 de enero, en Brasilia.Con prisión domiciliaria, la ex mandataria agradeció la invitación.",
+  "url": "https://www.clarin.com/politica/kicillof-massa-maximo-kirchner-coincidiran-asuncion-lula-invito-cristina-gesto-apoyo_0_HyxqSoBRPe.html",
+  "publicado": "2026-12-14T19:26:25+00:00",
+  "id": "6e9753980a55bebf",
+  "titulo_norm": "kicillof massa y máximo kirchner coincidirán en la asunción de lula también invitó a cristina en un gesto de apoyo",
+  "resumen": "Clarín informa que Axel Kicillof, Sergio Massa y Máximo Kirchner asistirán a la asunción de Lula en Brasilia el 5 de enero. Lula también invitó a Cristina Kirchner, con prisión domiciliaria, quien agradeció la invitación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T19:32:12+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoBAN",
   "autor": "InfoBAN",
