@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Codigo Baires",
+  "autor": "Codigo Baires",
+  "tipo": "nota",
+  "titulo": "Golía respondió a las críticas de Galperín por la reunión de Massa con productores",
+  "texto": "El intendente de Chacabuco salió al cruce de los cuestionamientos al encuentro con representantes del campo y enumeró quiénes participaron, a qué se dedican y cuántas hectáreas trabajan.",
+  "url": "https://www.codigobaires.com.ar/2026-12-14/golia-respondio-a-las-criticas-de-galperin-por-la-reunion-de-massa-con-productores-252382/",
+  "publicado": "2026-12-14T17:58:00+00:00",
+  "id": "0b7d1294be58e823",
+  "titulo_norm": "golía respondió a las críticas de galperín por la reunión de massa con productores",
+  "resumen": "El intendente de Chacabuco, Golía, responde a las críticas de Galperín por la reunión de Sergio Massa con productores del campo. Detalla quiénes asistieron, a qué se dedican y cuántas hectáreas trabajan.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T18:31:41+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Chacabuquero",
   "autor": "Chacabuquero",
   "tipo": "nota",
