@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Fuerte rechazo del Frente Renovador a los seis aumentos de tasas previstos en San Isidro para 2027",
+  "texto": "Política | El espacio opositor cuestionó las seis instancias de actualización previstas para el próximo año, la incorporación de nuevos cobros y el gasto",
+  "url": "https://www.infoban.com.ar/14/12/2026/fuerte-rechazo-del-frente-renovador-a-los-seis-aumentos-de-tasas-previstos-en-san-isidro-para-2027/",
+  "publicado": "2026-12-14T18:46:40+00:00",
+  "id": "740df5387de74515",
+  "titulo_norm": "fuerte rechazo del frente renovador a los seis aumentos de tasas previstos en san isidro para 2027",
+  "resumen": "El Frente Renovador rechazó los seis aumentos de tasas previstos en San Isidro para 2027, la incorporación de nuevos cobros y el nivel de gasto municipal. Es una crítica del espacio opositor a la gestión local.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T19:16:50+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Cadena Nueve - Diario Digital",
+  "autor": "Cadena Nueve - Diario Digital",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera suena para acompañar a Juan Andreotti en la fórmula del Frente Renovador para la Gobernación bonaerense",
+  "texto": "El Frente Renovador comenzó a mover sus fichas en el escenario político bonaerense y puso sobre la mesa los nombres de Juan Andreotti y Alexis Guerrera para competir por la Gobernación de la provincia de Buenos Aires. La alternativa contempla al intendente de San Fernando como candidato a gobernador y al actual presidente de la...",
+  "url": "https://www.cadenanueve.com/2026/12/14/alexis-guerrera-suena-para-acompanar-a-juan-andreotti-en-la-formula-del-frente-renovador-para-la-gobernacion-bonaerense/",
+  "publicado": "2026-12-14T18:45:00+00:00",
+  "id": "13623061d0a8d1e8",
+  "titulo_norm": "alexis guerrera suena para acompañar a juan andreotti en la fórmula del frente renovador para la gobernación bonaerense",
+  "resumen": "El Frente Renovador evalúa a Juan Andreotti como candidato a gobernador bonaerense y a Alexis Guerrera como integrante de la fórmula. Es una nota sobre el armado político de cara a la contienda provincial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T19:16:50+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
   "tipo": "nota",
