@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Radio Hache 97.7",
+  "autor": "Radio Hache 97.7",
+  "tipo": "nota",
+  "titulo": "“Para mí no hay plan”: Ignacio de Mendiguren cuestionó en RDEco la estrategia económica de Milei",
+  "texto": "En diálogo con Ronda de Economistas (RDEco) por +Perfil, el empresario Ignacio de Mendiguren cuestionó la estrategia económica del Gobierno y sostuvo que, más allá de las medidas contra la...",
+  "url": "https://radiohache.com/articulo/para-mi-no-hay-plan-ignacio-de-mendiguren-cuestiono-en-rdeco-la-estrategia-economica-de-milei.php",
+  "publicado": "2026-12-14T23:20:28+00:00",
+  "id": "d5763755ed4a9c67",
+  "titulo_norm": "para mí no hay plan ignacio de mendiguren cuestionó en rdeco la estrategia económica de milei",
+  "resumen": "Ignacio de Mendiguren cuestiona en RDEco la estrategia económica del Gobierno de Milei y afirma que no hay un plan, más allá de las medidas contra la inflación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T23:32:35+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario El Norte - San Nicolás",
   "autor": "Diario El Norte - San Nicolás",
@@ -14,6 +30,38 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T23:17:19+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Ignacio de Mendiguren en RDEco: “Mi salida es peleando los ingresos, subiendo los ingresos de Argentina”",
+  "texto": "En Ronda de Economistas (RDEco) por +Perfil, Ignacio de Mendiguren y Gerardo della Paolera debatieron sobre las alternativas para impulsar el crecimiento argentino. Mientras el empresario propuso aumentar los ingresos y agregar valor a las exportaciones, el economista puso el foco en la educación, la reforma fiscal y la calidad de los servicios públicos.",
+  "url": "https://www.perfil.com/mas-perfil/ignacio-de-mendiguren-en-rdeco-mi-salida-es-peleando-los-ingresos-subiendo-los-ingresos-de-argentina-ahK3j1E0TLw5",
+  "publicado": "2026-12-14T22:57:20+00:00",
+  "id": "0fae7b39221d0206",
+  "titulo_norm": "ignacio de mendiguren en rdeco mi salida es peleando los ingresos subiendo los ingresos de argentina",
+  "resumen": "Ignacio de Mendiguren participa en un debate de Ronda de Economistas (RDEco) con Gerardo della Paolera sobre cómo impulsar el crecimiento. Mendiguren propone subir los ingresos y agregar valor a las exportaciones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T23:32:35+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "RDEco: Gerardo della Paolera e Ignacio de Mendiguren analizaron las dos velocidades de la economía argentina",
+  "texto": "En diálogo con Ronda de Economistas (RDEco), el economista y el empresario cuestionaron las limitaciones del programa económico de Javier Milei y plantearon la necesidad de recuperar el financiamiento, impulsar la producción y generar mayor valor agregado en las exportaciones.",
+  "url": "https://www.perfil.com/mas-perfil/rdeco-gerardo-della-paolera-e-ignacio-de-mendiguren-analizaron-las-dos-velocidades-de-la-economia-argentina-a3Jlz3Z6gf3n",
+  "publicado": "2026-12-14T22:53:05+00:00",
+  "id": "af1e4952085971e8",
+  "titulo_norm": "rdeco gerardo della paolera e ignacio de mendiguren analizaron las dos velocidades de la economía argentina",
+  "resumen": "Mendiguren y della Paolera, en RDEco, critican las limitaciones del programa económico de Javier Milei. Plantean recuperar el financiamiento, impulsar la producción y generar mayor valor agregado en las exportaciones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T23:32:35+00:00"
  },
  {
   "plataforma": "nacional",
@@ -46,6 +94,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T23:02:21+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "RDEco: Ignacio de Mendiguren y Gerardo della Paolera analizaron los desafíos del RIGI",
+  "texto": "En Ronda de Economistas (RDEco) por +Perfil, Gerardo della Paolera y José Ignacio de Mendiguren analizaron los desafíos para convertir los recursos naturales en desarrollo económico. Ambos plantearon la necesidad de generar cadenas de valor, incorporar trabajo argentino y evitar que las inversiones profundicen las desigualdades.",
+  "url": "https://www.perfil.com/mas-perfil/rdeco-ignacio-de-mendiguren-y-gerardo-della-paolera-analizaron-los-desafios-del-rigi-a0lky8g48ooT",
+  "publicado": "2026-12-14T22:47:53+00:00",
+  "id": "a13a1da07ba5c0a4",
+  "titulo_norm": "rdeco ignacio de mendiguren y gerardo della paolera analizaron los desafíos del rigi",
+  "resumen": "Ignacio de Mendiguren y Gerardo della Paolera analizan en RDEco los desafíos del RIGI. Plantean generar cadenas de valor, incorporar trabajo argentino y evitar que las inversiones profundicen las desigualdades.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T23:32:35+00:00"
  },
  {
   "plataforma": "nacional",
