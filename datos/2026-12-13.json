@@ -192,6 +192,22 @@
   "recolectado": "2026-12-13T18:14:08+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "CONFIRMADO NECOCHEA",
+  "autor": "CONFIRMADO NECOCHEA",
+  "tipo": "nota",
+  "titulo": "Sergio Massa sigue de campaña: se reunió con productores agropecuarios en Chacabuco",
+  "texto": "Referentes del campo y del transporte advirtieron sobre la pérdida de rentabilidad ante el aumento sostenido de los costos fijos.",
+  "url": "https://www.confirmadonecochea.com/sergio-massa-se-reunio-con-productores-agropecuarios-en-chacabuco",
+  "publicado": "2026-12-13T16:30:00+00:00",
+  "id": "869916926bc2a4a6",
+  "titulo_norm": "sergio massa sigue de campaña se reunió con productores agropecuarios en chacabuco",
+  "resumen": "Sergio Massa continúa su recorrida de campaña y se reunió con productores agropecuarios en Chacabuco. Referentes del campo y del transporte advirtieron sobre la pérdida de rentabilidad por el aumento sostenido de los costos fijos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-14T12:16:06+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Uno (Mendoza)",
   "autor": "Diario Uno (Mendoza)",
