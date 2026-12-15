@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Clarin.com",
+  "autor": "Clarin.com",
+  "tipo": "nota",
+  "titulo": "Un ministro de Kicillof y un intendente de Massa se cruzaron por el caso del nene baleado en San Fernando",
+  "texto": "El intendente Juan Andreotti exigió la instalación permanente de una delegación de la UTOI en el barrio San Jorge, donde sucedió el ataque. El ministro de Seguridad de PBA, Javier Alonso, desestimó el pedido y criticó haberlo hecho por redes sociales.",
+  "url": "https://www.clarin.com/politica/ministro-kicillof-intendente-massa-cruzaron-caso-nene-baleado-san-fernando_0_BJ1DE36ZXH.html",
+  "publicado": "2026-12-15T00:29:32+00:00",
+  "id": "a094228b00e15918",
+  "titulo_norm": "un ministro de kicillof y un intendente de massa se cruzaron por el caso del nene baleado en san fernando",
+  "resumen": "El intendente de San Fernando Juan Andreotti, identificado como massista, pidió una delegación permanente de la UTOI en el barrio San Jorge tras un ataque a un nene. El ministro Javier Alonso rechazó el pedido y criticó que se hiciera por redes sociales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T00:32:37+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T00:17:29+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "0223 (Mar del Plata)",
+  "autor": "0223 (Mar del Plata)",
+  "tipo": "nota",
+  "titulo": "“El que hizo un rancho aparte fue él”: Berni volvió a cuestionar a Kicillof y puso a Massa en carrera para 2027",
+  "texto": "El senador bonaerense criticó al Movimiento Derecho al Futuro (MDF), acusó al gobernador de buscar una disputa con Cristina Kirchner y consideró que el líder del Frente Renovador está bien posicionado para competir por la Presidencia.",
+  "url": "https://www.0223.com.ar/nota/2026-12-14-20-53-0-el-que-hizo-un-rancho-aparte-fue-el-berni-volvio-a-cuestionar-a-kicillof-y-puso-a-massa-en-carrera-para-2027",
+  "publicado": "2026-12-14T23:53:00+00:00",
+  "id": "d5b14cb3fcf579d1",
+  "titulo_norm": "el que hizo un rancho aparte fue él berni volvió a cuestionar a kicillof y puso a massa en carrera para 2027",
+  "resumen": "El senador bonaerense Sergio Berni criticó al MDF, acusó a Kicillof de buscar una disputa con Cristina Kirchner y sostuvo que Sergio Massa está bien posicionado para competir por la Presidencia en 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T00:32:37+00:00"
  },
  {
   "plataforma": "interior",
@@ -366,6 +398,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T22:02:26+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Border Periodismo",
+  "autor": "Border Periodismo",
+  "tipo": "nota",
+  "titulo": "Lula convocó a Cristina Kirchner, Macri, Kicillof y Massa para su asunción y excluyó a Milei",
+  "texto": "El presidente brasileño invitó a dirigentes de distintos espacios políticos argentinos a la ceremonia de inicio de su nuevo mandato, prevista para el 5 de enero en Brasilia.",
+  "url": "https://borderperiodismo.com/politica/lula-convoco-a-cristina-kirchner-macri-kicillof-y-massa-para-su-asuncion-y-excluyo-a-milei/",
+  "publicado": "2026-12-14T21:47:40+00:00",
+  "id": "081474228c13f167",
+  "titulo_norm": "lula convocó a cristina kirchner macri kicillof y massa para su asunción y excluyó a milei",
+  "resumen": "El presidente de Brasil, Lula, invitó a Cristina Kirchner, Mauricio Macri, Axel Kicillof y Sergio Massa a su asunción del 5 de enero en Brasilia, dejando afuera a Javier Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T00:32:37+00:00"
  },
  {
   "plataforma": "nacional",
