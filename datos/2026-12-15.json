@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Ámbito",
+  "autor": "Ámbito",
+  "tipo": "nota",
+  "titulo": "Quién es Jorge O'Reilly, el empresario del Opus Dei que eligió Javier Milei para Chile",
+  "texto": "Fundador de Eidico y cercano al Presidente, reemplazará a Jorge Faurie en la embajada argentina en Santiago. Fue asesor de Sergio Massa y respaldó a La Libertad Avanza en el balotaje de 2023.",
+  "url": "https://www.ambito.com/politica/quien-es-jorge-oreilly-el-empresario-del-opus-dei-que-eligio-javier-milei-chile-n6356134",
+  "publicado": "2026-12-15T18:38:00+00:00",
+  "id": "774b6fe4357642c4",
+  "titulo_norm": "quién es jorge o reilly el empresario del opus dei que eligió javier milei para chile",
+  "resumen": "Nota sobre Jorge O'Reilly, empresario del Opus Dei y fundador de Eidico, cercano a Javier Milei, que reemplazará a Jorge Faurie como embajador en Chile. Se menciona que fue asesor de Sergio Massa, dato incidental en el perfil.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T18:49:39+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Cuarto Político",
   "autor": "Cuarto Político",
