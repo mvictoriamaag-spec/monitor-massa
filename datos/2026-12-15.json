@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Cuarto Político",
+  "autor": "Cuarto Político",
+  "tipo": "nota",
+  "titulo": "Golía destacó la visita de Massa a Chacabuco: “Vino a escuchar, a tomar nota y a conocer la realidad de los productores”",
+  "texto": "El intendente resalt&oacute; el encuentro del dirigente nacional con representantes del sector productivo y cuestion&oacute; las cr&iacute;ticas que gener&oacute; su recorrida. &ldquo;Para tomar decisiones, primero hay que conocer&rdquo;, remarc&oacute;.",
+  "url": "https://www.cuartopolitico.com/nota/2026-12-15-15-29-0-golia-destaco-la-visita-de-massa-a-chacabuco-vino-a-escuchar-a-tomar-nota-y-a-conocer-la-realidad-de-los-productores",
+  "publicado": "2026-12-15T18:33:12+00:00",
+  "id": "cbd1800a1f114969",
+  "titulo_norm": "golía destacó la visita de massa a chacabuco vino a escuchar a tomar nota y a conocer la realidad de los productores",
+  "resumen": "El intendente de Chacabuco, Golía, destacó la visita de Massa, que se reunió con productores para conocer la realidad del sector. Golía respondió a las críticas que generó la recorrida y dijo que para decidir hay que conocer primero.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T18:34:46+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "NewsDigitales",
+  "autor": "NewsDigitales",
+  "tipo": "nota",
+  "titulo": "De Federación Agraria a contratistas: quiénes son los productores de la reunión con Massa",
+  "texto": "",
+  "url": "https://www.newsdigitales.com/agro/352560-de-federacion-agraria-a-contratistas-quienes-son-los-productores-de-la-reunion-con-massa/",
+  "publicado": "2026-12-15T18:00:00+00:00",
+  "id": "57823827e9571130",
+  "titulo_norm": "de federación agraria a contratistas quiénes son los productores de la reunión con massa",
+  "resumen": "Una nota presenta quiénes son los productores de Federación Agraria y de contratistas que participaron de la reunión con Sergio Massa. El texto no está disponible, por lo que el resumen se basa solo en el título.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T18:34:46+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Elintra.com.ar",
   "autor": "Elintra.com.ar",
   "tipo": "nota",
@@ -46,6 +78,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T16:34:30+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Diario de Cuyo (San Juan)",
+  "autor": "Diario de Cuyo (San Juan)",
+  "tipo": "nota",
+  "titulo": "Presupuesto 2027: el oficialismo no consiguió dictamen y deberá llevar el proyecto al recinto sobre tablas",
+  "texto": "El massista Franco Aranda no acompañó el despacho en la Comisión de Hacienda. Tampoco lo hicieron los representantes del Justicialismo y San Juan Vuelve.",
+  "url": "https://www.diariodecuyo.com.ar/politica/presupuesto-2027-el-oficialismo-no-consiguio-dictamen-y-debera-llevar-el-proyecto-al-recinto-tablas-n6591267",
+  "publicado": "2026-12-15T16:09:00+00:00",
+  "id": "09c8e6d94291c1a9",
+  "titulo_norm": "presupuesto 2027 el oficialismo no consiguió dictamen y deberá llevar el proyecto al recinto sobre tablas",
+  "resumen": "El oficialismo no logró dictamen del Presupuesto 2027 en la Comisión de Hacienda y deberá llevarlo sobre tablas al recinto. El massista Franco Aranda no acompañó el despacho, como tampoco el Justicialismo ni San Juan Vuelve.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T18:34:46+00:00"
  },
  {
   "plataforma": "portal",
