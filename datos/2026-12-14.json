@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "El Ancasti",
+  "autor": "El Ancasti",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Massa, Kicillof y CFK para su asunción",
+  "texto": "",
+  "url": "https://www.elancasti.com.ar/politica-y-economia/lula-invito-massa-kicillof-y-cfk-su-asuncion-n628025",
+  "publicado": "2026-12-15T02:46:31+00:00",
+  "id": "41a0ce2ce5f1e2c2",
+  "titulo_norm": "lula invitó a massa kicillof y cfk para su asunción",
+  "resumen": "Según el titular de El Ancasti, Lula invitó a Sergio Massa, Axel Kicillof y Cristina Fernández de Kirchner a su asunción. La nota aparece como noticia sobre la invitación; no incluye más detalles.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T05:03:03+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Río Negro",
   "autor": "Río Negro",
   "tipo": "nota",
