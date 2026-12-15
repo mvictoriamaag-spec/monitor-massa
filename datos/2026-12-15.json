@@ -32,6 +32,22 @@
   "recolectado": "2026-12-15T14:04:12+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Duro cruce entre un ministro de Kicillof y un intendente de Massa por el nene baleado en San Fernando",
+  "texto": "La discusión se dio tras confirmarse la muerte de Ramiro Josué Sosa, de 10 años. Javier Alonso y Juan Andreotti se cruzaron en redes y el ministro pidió menos \"comunicados para la tribuna\". Leer más",
+  "url": "https://www.perfil.com/politica/pelea-entre-un-ministro-de-kicillof-y-un-intendente-de-massa-por-el-nene-baleado-en-san-fernando-aImpi3M8cRIX",
+  "publicado": "2026-12-15T13:50:32+00:00",
+  "id": "e70628d77d8d516e",
+  "titulo_norm": "duro cruce entre un ministro de kicillof y un intendente de massa por el nene baleado en san fernando",
+  "resumen": "Cruce entre el ministro bonaerense Javier Alonso y el intendente de San Fernando Juan Andreotti, presentado como intendente de Massa, tras la muerte del niño Ramiro Sosa, de 10 años, baleado. Alonso pidió menos «comunicados para la tribuna».",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T14:34:14+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Aquí La Noticia",
   "autor": "Aquí La Noticia",
@@ -78,6 +94,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T13:19:11+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "elDiarioAR.com",
+  "autor": "elDiarioAR.com",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Cristina Kirchner, Macri, Kicillof y Massa a su asunción en Brasil en medio de la tensión con Milei",
+  "texto": "El presidente brasileño mantiene un enfrentamiento público con el Gobierno libertario. En contrapartida, dejó en claro su vínculo estrecho con el peronismo y reconoció al líder del PRO como exmandatario luego de que Macri le enviara su saludo de felcitación tras obtener la reelección. Lula también invitó a Alberto Fernández y Eduardo Duhalde.",
+  "url": "https://www.eldiarioar.com/politica/lula-invito-cristina-kirchner-macri-kicillof-massa-asuncion-brasil-medio-tension-milei_1_13737554.html",
+  "publicado": "2026-12-15T12:18:46+00:00",
+  "id": "97302b5538566b5e",
+  "titulo_norm": "lula invitó a cristina kirchner macri kicillof y massa a su asunción en brasil en medio de la tensión con milei",
+  "resumen": "Lula invitó a Cristina Kirchner, Macri, Kicillof y Massa a su asunción en Brasil, en medio de su enfrentamiento con Milei. Así muestra su cercanía con el peronismo y reconoce a Macri como exmandatario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T14:34:14+00:00"
  },
  {
   "plataforma": "portal",
