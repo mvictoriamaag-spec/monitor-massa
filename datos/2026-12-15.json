@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Río Negro",
+  "autor": "Río Negro",
+  "tipo": "nota",
+  "titulo": "Pesatti usará la estructura del Frente Renovador para ser candidato a gobernador: «Con el peronismo no hablé», aseguró",
+  "texto": "El vicegobernador reafirmó que será postulante a la gobernación y que lo hará por el partido de Sergio Massa. Aseguró que no habló con la dirigencia del peronismo tras la renuncia a ser candidata de María Emilia Soria, pero que aspira a formar un frente amplio.",
+  "url": "https://www.rionegro.com.ar/politica/pesatti-usara-la-estructura-del-frente-renovador-para-ser-candidato-a-gobernador-con-el-peronismo-no-hable-aseguro-4837608/",
+  "publicado": "2026-12-15T16:39:35+00:00",
+  "id": "0fbda8cbc1147f4a",
+  "titulo_norm": "pesatti usará la estructura del frente renovador para ser candidato a gobernador con el peronismo no hablé aseguró",
+  "resumen": "El vicegobernador rionegrino Pesatti anunció que será candidato a gobernador por el Frente Renovador, el partido de Sergio Massa. Dijo no haber hablado con el peronismo tras la renuncia de María Emilia Soria y aspira a un frente amplio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T16:49:27+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "NewsDigitales",
   "autor": "NewsDigitales",
