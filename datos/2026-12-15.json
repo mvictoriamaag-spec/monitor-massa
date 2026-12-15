@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "Omar Plaini: “Cristina Kirchner y Sergio Massa son estadistas”",
+  "texto": "El secretario general de los Canillitas y vocero de la CGT, habló con Radio 750 y se manifestó confiado de que en el 2027 el peronismo va a volver al gobierno.",
+  "url": "https://www.pagina12.com.ar/2026/12/15/omar-plaini-cristina-kirchner-y-sergio-massa-son-estadistas/",
+  "publicado": "2026-12-15T14:06:15+00:00",
+  "id": "26da89fb621c7cb4",
+  "titulo_norm": "omar plaini cristina kirchner y sergio massa son estadistas",
+  "resumen": "El secretario general de los Canillitas y vocero de la CGT, Omar Plaini, define a Cristina Kirchner y Sergio Massa como estadistas. Además, se muestra confiado en que el peronismo vuelva al gobierno en 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T14:19:03+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
@@ -78,6 +94,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T12:18:51+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Aries On Line",
+  "autor": "Aries On Line",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Cristina Kirchner, Macri, Kicillof y Massa a su asunción, pero dejó afuera a Milei",
+  "texto": "",
+  "url": "https://ariesonline.com.ar/contenido/219254/lula-invito-a-cristina-kirchner-macri-kicillof-y-massa-a-su-asuncion-pero-dejo-a",
+  "publicado": "2026-12-15T09:51:00+00:00",
+  "id": "12e30a6b71bd4ae4",
+  "titulo_norm": "lula invitó a cristina kirchner macri kicillof y massa a su asunción pero dejó afuera a milei",
+  "resumen": "Lula invitó a Cristina Kirchner, Mauricio Macri, Axel Kicillof y Sergio Massa a su asunción presidencial, pero no a Javier Milei. La nota destaca la exclusión del mandatario argentino.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T14:19:03+00:00"
  },
  {
   "plataforma": "nacional",
