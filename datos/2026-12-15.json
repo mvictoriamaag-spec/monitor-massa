@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Reelecciones eternas: el plan del peronismo para aprobarlas en diciembre",
+  "texto": "Con el texto del kicillofismo congelado en comisión y el paquete del Presupuesto 2027 monopolizando las sesiones de este jueves, en los pasillos de la Legislatura gana fuerza la idea de activar una convocatoria entre el 28 y el 30 de diciembre. El complejo poroteo de ausencias y el rechazo del massismo. La nota Reelecciones eternas: el plan del peronismo para aprobarlas en diciembre se publicó primero en Infocielo . Escrita por Gonzalo Seoane Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/reelecciones-eternas-el-plan-del-peronismo-para-aprobarlas-en-diciembre",
+  "publicado": "2026-12-15T21:59:26+00:00",
+  "id": "378b34b02396b267",
+  "titulo_norm": "reelecciones eternas el plan del peronismo para aprobarlas en diciembre",
+  "resumen": "Infocielo informa que en la Legislatura bonaerense el peronismo evalúa aprobar en diciembre las reelecciones indefinidas, con el texto kicillofista congelado en comisión. Menciona el rechazo del massismo, espacio del Frente Renovador, al plan.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T22:05:09+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Ámbito",
   "autor": "Ámbito",
