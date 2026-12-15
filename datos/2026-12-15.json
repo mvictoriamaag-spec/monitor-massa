@@ -49,6 +49,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Infobrisas",
+  "autor": "Infobrisas",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel cuestionó la venta de AySA: “El precio no resiste ningún análisis técnico”",
+  "texto": "El Diputado cuestionó la adjudicación del 90% de las acciones de Agua y Saneamientos Argentinos por USD 340,2 millones. Para fundamentar su planteo, comparó el monto de la operación con los resultados económicos de la compañía, la facturación mensual y el valor de sus activos.",
+  "url": "https://www.infobrisas.com/noticias/2026/12/15/118201-guillermo-michel-cuestiono-la-venta-de-aysa-el-precio-no-resiste-ningun-analisis-tecnico",
+  "publicado": "2026-12-15T15:31:49+00:00",
+  "id": "90e9378c67a428bf",
+  "titulo_norm": "guillermo michel cuestionó la venta de aysa el precio no resiste ningún análisis técnico",
+  "resumen": "El diputado Guillermo Michel cuestionó la venta del 90% de las acciones de AySA por USD 340,2 millones. Comparó el monto con los resultados económicos, la facturación mensual y el valor de los activos de la compañía.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T18:04:31+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "CONFIRMADO NECOCHEA",
   "autor": "CONFIRMADO NECOCHEA",
   "tipo": "nota",
