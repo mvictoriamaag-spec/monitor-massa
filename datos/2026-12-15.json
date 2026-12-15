@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Impacto Castex",
+  "autor": "Impacto Castex",
+  "tipo": "nota",
+  "titulo": "Lula invita a Kicillof, Massa y Máximo Kirchner a su asunción",
+  "texto": "El presidente reelecto de Brasil convocó a dirigentes peronistas y a Cristina Kirchner, quien no podrá viajar por su prisión domiciliaria. Javier Milei quedó fuera de la lista de invitados, en medio de una relación bilateral deteriorada.",
+  "url": "https://impactocastex.com.ar/politica/22272/lula-invita-a-kicillof-massa-y-maximo-kirchner-a-su-asuncion",
+  "publicado": "2026-12-15T12:00:11+00:00",
+  "id": "36c1dd45da219ea2",
+  "titulo_norm": "lula invita a kicillof massa y máximo kirchner a su asunción",
+  "resumen": "El presidente reelecto de Brasil, Lula, invitó a Kicillof, Sergio Massa y Máximo Kirchner a su asunción, y dejó fuera a Javier Milei en medio de una relación bilateral deteriorada. Cristina Kirchner no podrá viajar por su prisión domiciliaria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T12:18:51+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",

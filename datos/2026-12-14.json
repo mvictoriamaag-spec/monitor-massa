@@ -400,6 +400,22 @@
   "recolectado": "2026-12-14T22:47:24+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "TradingView",
+  "autor": "TradingView",
+  "tipo": "nota",
+  "titulo": "SpaceX di Musk affronta un contenzioso di massa per immagini di abusi sessuali su minori generate dall’IA",
+  "texto": "di Diana Novak JonesUn collegio giudiziario federale ha detto lunedì che riunirà in Arkansas le cause in cui si sostiene che SpaceX Super Intelligence Corp di Elon Musk (SPCX.O) (link) abbia prodotto immagini di abusi sessuali su minori tramite il suo chatbot di IA Grok.Il Collegio giudiziario degl…",
+  "url": "https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47P25G:0/",
+  "publicado": "2026-12-14T22:26:11+00:00",
+  "id": "d3347c587efd4316",
+  "titulo_norm": "spacex di musk affronta un contenzioso di massa per immagini di abusi sessuali su minori generate dall ia",
+  "resumen": "Nota en italiano sobre un litigio colectivo (\"contenzioso di massa\") contra SpaceX de Elon Musk por imágenes de abuso sexual infantil generadas por el chatbot Grok. La palabra \"massa\" es un término en italiano y no se refiere a Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T12:18:51+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
