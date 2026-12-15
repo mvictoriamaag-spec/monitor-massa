@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Última encuesta de Giacobbe para 2027: cómo quedaron ubicados Bullrich, Milei, Kicillof y Cristina Kirchner y Massa",
+  "texto": "Encuestas elecciones 2027 imagen positiva Javier Milei Axel Kicillof Cristina Fernández. Cuáles son los dirigentes con mejor imagen de cara al 2027.",
+  "url": "https://www.eldestapeweb.com/politica/ultima-encuesta-giacobbe-2027-quedaron-ubicados-bullrich-milei-kicillof-cristina-kirchner-massa-20261215122155",
+  "publicado": "2026-12-15T15:29:35+00:00",
+  "id": "c24b583db649ed76",
+  "titulo_norm": "última encuesta de giacobbe para 2027 cómo quedaron ubicados bullrich milei kicillof y cristina kirchner y massa",
+  "resumen": "Encuesta de Giacobbe rumbo a 2027 que ubica a Bullrich, Milei, Kicillof, Cristina Kirchner y Massa según su imagen positiva. Mide qué dirigentes tienen mejor imagen de cara a esa elección.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T18:19:54+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
   "tipo": "nota",
@@ -222,6 +238,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T12:18:51+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Grupo La Provincia",
+  "autor": "Grupo La Provincia",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador instala su fórmula bonaerense y busca ampliar su peso en la interna peronista",
+  "texto": "",
+  "url": "https://grupolaprovincia.com/contenido/604336/el-frente-renovador-instala-su-formula-bonaerense-y-busca-ampliar-su-peso-en-la-",
+  "publicado": "2026-12-15T11:16:00+00:00",
+  "id": "f5198a4bcd73a637",
+  "titulo_norm": "el frente renovador instala su fórmula bonaerense y busca ampliar su peso en la interna peronista",
+  "resumen": "Nota sobre el Frente Renovador, que instala su fórmula bonaerense con el objetivo de ampliar su peso dentro de la interna peronista.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T18:19:54+00:00"
  },
  {
   "plataforma": "portal",
