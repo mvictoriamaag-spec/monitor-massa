@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "NewsDigitales",
+  "autor": "NewsDigitales",
+  "tipo": "nota",
+  "titulo": "La muerte de un nene en San Fernando desató el cruce de PBA con un intendente de Massa",
+  "texto": "",
+  "url": "https://www.newsdigitales.com/politica/352576-la-muerte-de-un-nene-en-san-fernando-desato-el-cruce-de-pba-con-un-intendente-de-massa/",
+  "publicado": "2026-12-15T16:30:00+00:00",
+  "id": "a9898740cf5d8cb6",
+  "titulo_norm": "la muerte de un nene en san fernando desató el cruce de pba con un intendente de massa",
+  "resumen": "La muerte de un niño en San Fernando provocó un enfrentamiento entre la Provincia de Buenos Aires y un intendente identificado con Sergio Massa. La nota pone el foco en el cruce político tras el hecho.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T16:34:30+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
