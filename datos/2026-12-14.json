@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Río Negro",
+  "autor": "Río Negro",
+  "tipo": "nota",
+  "titulo": "Lula Da Silva excluyó a Javier Milei de su asunción e invitó a Cristina Kirchner, Mauricio Macri, Axel Kicillof y Sergio Massa",
+  "texto": "El presidente de Brasil definió la lista de invitados para la ceremonia del próximo 5 de enero sin representación oficial de la Casa Rosada. La exmandataria no podrá asistir por su prisión domiciliaria, pero fue convocado su hijo Máximo.",
+  "url": "https://www.rionegro.com.ar/politica/lula-da-silva-excluyo-a-javier-milei-de-su-asuncion-e-invito-a-cristina-kirchner-mauricio-macri-axel-kicillof-y-sergio-massa-4837076/",
+  "publicado": "2026-12-15T01:19:32+00:00",
+  "id": "5c869bd7d1b386ee",
+  "titulo_norm": "lula da silva excluyó a javier milei de su asunción e invitó a cristina kirchner mauricio macri axel kicillof y sergio m",
+  "resumen": "Lula da Silva definió los invitados a su asunción del 5 de enero, sin Javier Milei, e incluyó a Sergio Massa junto a Cristina Kirchner, Mauricio Macri y Axel Kicillof. Cristina no podrá asistir por su prisión domiciliaria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T01:32:46+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "En medio del dolor por el nene baleado en San Fernando, aparecieron cruces entre el Kicilliofismo y el massismo",
+  "texto": "Ramiro, de 10 años, tiene muerte cerebral tras recibir un disparo mientras jugaba al fútbol. El intendente Juan Andreotti, le reclamó a la Provincia más presencia policial, y el ministro Javier Alonso le respondió que la seguridad \"no se resuelve formulando exigencias a través de los medios\". Leer más",
+  "url": "https://www.perfil.com/politica/en-medio-del-dolor-por-el-nene-baleado-en-san-fernando-aparecieron-cruces-entre-el-kicilliofismo-y-el-massismo-azBmo2E4XEWZ",
+  "publicado": "2026-12-15T01:18:47+00:00",
+  "id": "f9913ec38a3026a3",
+  "titulo_norm": "en medio del dolor por el nene baleado en san fernando aparecieron cruces entre el kicilliofismo y el massismo",
+  "resumen": "Tras el disparo a un nene de 10 años en San Fernando, el intendente Juan Andreotti reclamó más presencia policial a la Provincia y el ministro Javier Alonso le respondió. La nota señala cruces entre el kicillofismo y el massismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T01:32:46+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Fm La Boca",
   "autor": "Fm La Boca",
@@ -30,6 +62,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T01:17:42+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "0343.com.ar",
+  "autor": "0343.com.ar",
+  "tipo": "nota",
+  "titulo": "Berni aseguró que Kicillof \"hizo rancho aparte\", lo responsabilizó por la interna y posicionó a Massa para 2027",
+  "texto": "El senador bonaerense Sergio Berni cuestionó la estrategia política de Axel Kicillof y aseguró que el gobernador se alejó del peronismo al impulsar el Movimiento Derecho al Futuro. Además, criticó su relación con Cristina Kirchner y destacó a Sergio Massa como una de las figuras con proyección presidencial para 2027.",
+  "url": "https://0343.com.ar/nacionales/berni-sostuvo-que-kicillof-hizo-rancho-aparte-le-responsabilizo-por-la-interna-y-posiciono-a-massa-para-2027_1797295740",
+  "publicado": "2026-12-15T00:49:00+00:00",
+  "id": "b25b601ad75adb34",
+  "titulo_norm": "berni aseguró que kicillof hizo rancho aparte lo responsabilizó por la interna y posicionó a massa para 2027",
+  "resumen": "El senador bonaerense Sergio Berni criticó a Axel Kicillof por alejarse del peronismo con el Movimiento Derecho al Futuro y lo responsabilizó por la interna. Destacó a Sergio Massa como figura con proyección presidencial para 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T01:32:46+00:00"
  },
  {
   "plataforma": "nacional",
@@ -110,6 +158,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T00:17:29+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Massa prefiere abrazarse a Vidal antes que permitir la reelección de los intendentes peronistas",
+  "texto": "Mientras Axel Kicillof y Máximo Kirchner avanzan en la reorganización del PJ bonaerense, el Frente Renovador volvió a cruzarse con más de 80 intendentes peronistas que buscan modificar la ley que…",
+  "url": "https://flipr.com.ar/nacionales/info135/massa-prefiere-abrazarse-a-vidal-antes-que-permitir-la-reeleccion-de-los-intendentes-peronistas-2/",
+  "publicado": "2026-12-14T23:33:26+00:00",
+  "id": "afdbaa64c02a4cd8",
+  "titulo_norm": "massa prefiere abrazarse a vidal antes que permitir la reelección de los intendentes peronistas",
+  "resumen": "Nota que critica a Massa por acercarse a Vidal antes que permitir la reelección de intendentes peronistas. El Frente Renovador se cruzó con más de 80 intendentes que buscan modificar una ley, en medio de la reorganización del PJ bonaerense.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T01:32:46+00:00"
  },
  {
   "plataforma": "portal",
@@ -430,6 +494,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T22:02:26+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Primera Página",
+  "autor": "Primera Página",
+  "tipo": "nota",
+  "titulo": "Massa impulsaría a Andreotti y Guerrera para disputarle la provincia al axelismo",
+  "texto": "El Frente Renovador pondría al intendente de San Fernando para gobernador y al titular de Diputados como vice. ¿Qué busca negociar rumbo a 2027?",
+  "url": "https://primerapagina.info/politica/massa-impulsaria-a-andreotti-y-guerrera-para-disputarle-la-provincia-al-axelismo_a6b202c50431223b0c69d5920",
+  "publicado": "2026-12-14T21:54:11+00:00",
+  "id": "4742029916c6a640",
+  "titulo_norm": "massa impulsaría a andreotti y guerrera para disputarle la provincia al axelismo",
+  "resumen": "Según la nota, el Frente Renovador de Sergio Massa impulsaría a Juan Andreotti como candidato a gobernador y a Alexis Guerrera como vice para disputar la provincia al axelismo rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T01:32:46+00:00"
  },
  {
   "plataforma": "portal",
