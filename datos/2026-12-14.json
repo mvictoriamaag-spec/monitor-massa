@@ -1153,6 +1153,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Diario Núcleo",
+  "autor": "Diario Núcleo",
+  "tipo": "nota",
+  "titulo": "Massa encabezó una reunión con productores rurales en Chacabuco",
+  "texto": "El referente del Frente Renovador encabezó una reunión en la Región junto al intendente Darío Golía y el titular de la Cámara de Diputados, Alexis Guerrera.",
+  "url": "https://diarionucleo.com/medio-del-campo/293179-massa-encabezo-reunion-productores-rurales-chacabu/",
+  "publicado": "2026-12-14T13:58:40+00:00",
+  "id": "0430e6c17f2d9b29",
+  "titulo_norm": "massa encabezó una reunión con productores rurales en chacabuco",
+  "resumen": "Informa que Sergio Massa, referente del Frente Renovador, encabezó una reunión con productores rurales en Chacabuco. Participaron el intendente Darío Golía y Alexis Guerrera, titular de la Cámara de Diputados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T13:34:02+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "portaleltoro.com",
   "autor": "portaleltoro.com",
   "tipo": "nota",

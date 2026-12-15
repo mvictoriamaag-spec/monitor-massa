@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "Cumbre peronista en la asunción de Lula: los asistentes y la reunión pendiente de Axel con Cristina",
+  "texto": "Axel Kicillof, Sergio Massa y Máximo Kirchner podrían coincidir en la cuarta asunción del presidente brasileño. Mientras tanto, en el peronismo circulan versiones sobre un posible encuentro entre el gobernador bonaerense y la expresidenta antes de fin de año. Qué dicen de ambos lados.",
+  "url": "https://www.cronista.com/economia-politica/cumbre-peronista-en-la-asuncion-de-lula-los-asistentes-y-la-reunion-pendiente-de-axel-con-cristina/",
+  "publicado": "2026-12-15T13:21:39+00:00",
+  "id": "591829f363d52f6a",
+  "titulo_norm": "cumbre peronista en la asunción de lula los asistentes y la reunión pendiente de axel con cristina",
+  "resumen": "Nota que anticipa la posible presencia de Axel Kicillof, Sergio Massa y Máximo Kirchner en la cuarta asunción de Lula en Brasil. También recoge versiones sobre un posible encuentro entre Kicillof y Cristina Kirchner antes de fin de año.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T13:34:02+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "SM Noticias",
   "autor": "SM Noticias",
