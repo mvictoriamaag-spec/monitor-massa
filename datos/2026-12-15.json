@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Andreotti-Guerrera, la fórmula que empuja Massa para la provincia",
+  "texto": "También definieron impulsar a Cecilia Moreau para encabezar la lista de diputados.",
+  "url": "https://flipr.com.ar/nacionales/ultimo-momento/lapoliticaonline/andreotti-guerrera-la-formula-que-empuja-massa-para-la-provincia/",
+  "publicado": "2026-12-15T04:24:12+00:00",
+  "id": "505892906c36b163",
+  "titulo_norm": "andreotti guerrera la fórmula que empuja massa para la provincia",
+  "resumen": "Nota que informa que Sergio Massa impulsa la fórmula Andreotti-Guerrera para la provincia. Además, se definió impulsar a Cecilia Moreau para encabezar la lista de diputados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T05:33:05+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "MercoPress",
   "autor": "MercoPress",
   "tipo": "nota",
