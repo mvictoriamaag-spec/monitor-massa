@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "Las grandes incógnitas para 2027",
+  "texto": "El fin de las PASO: el juego de Milei, Kicillof y Massa; ¿Santilli candidato en CABA?; la gran incógnita: Cristina Kirchner; riesgos para la libertad en un gobierno libertario; la alianza Mahiques-Lijo",
+  "url": "https://www.lanacion.com.ar/politica/las-grandes-incognitas-para-2027-nid15122026/",
+  "publicado": "2026-12-15T06:52:12+00:00",
+  "id": "e24ad1b8b37f092a",
+  "titulo_norm": "las grandes incógnitas para 2027",
+  "resumen": "Nota de La Nación sobre las incógnitas políticas rumbo a 2027, con el fin de las PASO y el juego de Milei, Kicillof y Massa como ejes. Massa aparece como uno de los actores centrales del tablero electoral junto a Milei y Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T07:03:19+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Flipr.news",
   "autor": "Flipr.news",
