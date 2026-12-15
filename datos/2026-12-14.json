@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Fm La Boca",
+  "autor": "Fm La Boca",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Cristina Kirchner, Macri, Kicillof y Massa a su asunción, sin Milei",
+  "texto": "La ceremonia será el 5 de enero en Brasilia. La convocatoria incluye a Máximo Kirchner y otros expresidentes; Massa confirmó que viajará.",
+  "url": "https://fmlaboca.com.ar/lula-asuncion-invitados-argentinos-sin-milei/",
+  "publicado": "2026-12-15T01:15:14+00:00",
+  "id": "9a2d9b3f2762d24d",
+  "titulo_norm": "lula invitó a cristina kirchner macri kicillof y massa a su asunción sin milei",
+  "resumen": "Noticia sobre la invitación de Lula a Cristina Kirchner, Macri, Kicillof y Sergio Massa a su asunción el 5 de enero en Brasilia, sin Milei. Massa confirmó que viajará; la convocatoria incluye también a Máximo Kirchner.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T01:17:42+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Andreotti y… : El Frente Renovador pone sobre la mesa su fórmula para suceder a Kicillof",
+  "texto": "Con el regreso de Alexis Guerrera a la presidencia de Diputados, en el Frente Renovador ya hacen correr el binomio con el intendente de San Fernando, Juan Andreotti, para disputar la sucesión de Axel Kicillof. La jugada que empezó a tomar forma en Chascomús, el equilibrio entre el Conurbano y el interior y el rol de Cecilia Moreau. La nota Andreotti y… : El Frente Renovador pone sobre la mesa su fórmula para suceder a Kicillof se publicó primero en Infocielo . Escrita por Redacción Infocielo Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/andreoti-y-el-frente-renovador-pone-sobre-la-mesa-su-formula-para-suceder-a-kicillof",
+  "publicado": "2026-12-15T01:07:57+00:00",
+  "id": "5bcfca1649463853",
+  "titulo_norm": "andreotti y el frente renovador pone sobre la mesa su fórmula para suceder a kicillof",
+  "resumen": "Nota sobre la estrategia del Frente Renovador para suceder a Axel Kicillof en la gobernación bonaerense: analiza un binomio con el intendente de San Fernando, Juan Andreotti, tras el regreso de Alexis Guerrera a la presidencia de Diputados, y el rol de Cecilia Moreau.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T01:17:42+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
