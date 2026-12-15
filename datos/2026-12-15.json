@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Duro ida y vuelta entre un ministro de Kicillof y un intendente de Massa por el nene baleado en San Fernando",
+  "texto": "La discusión se dio tras confirmarse la muerte del nene de 10 años, que recibió un disparo en la cabeza mientras jugaba a la pelota en el barrio San Jorge. Leer más",
+  "url": "https://www.perfil.com/politica/duro-ida-y-vuelta-entre-un-ministro-de-kicillof-y-un-intendente-de-massa-por-el-caso-de-ramiro-josue-sosa-el-nene-baleado-en-san-fernando-aImpi3M8cRIX",
+  "publicado": "2026-12-15T13:50:32+00:00",
+  "id": "956bd32ac40da88f",
+  "titulo_norm": "duro ida y vuelta entre un ministro de kicillof y un intendente de massa por el nene baleado en san fernando",
+  "resumen": "Polémica entre un ministro de Kicillof y un intendente massista tras la muerte de un nene de 10 años, baleado en la cabeza mientras jugaba a la pelota en San Fernando. El cruce expone la disputa política entre el gobierno bonaerense y el espacio de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T14:04:12+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Aquí La Noticia",
+  "autor": "Aquí La Noticia",
+  "tipo": "nota",
+  "titulo": "Drones con IA: Marinucci lanzó nuevas medidas para la seguridad vial en verano",
+  "texto": "El Ministro anunció la incorporación de tecnología de avanzada para el rastreo de conductas viales que pongan en riesgo la vida: «Trabajamos para la tranquilidad de quienes circulen por los…",
+  "url": "https://aquilanoticia.com/drones-con-ia-marinucci-lanzo-nuevas-medidas-para-la-seguridad-vial-en-verano/",
+  "publicado": "2026-12-15T13:42:02+00:00",
+  "id": "cb1b636adf4dc9db",
+  "titulo_norm": "drones con ia marinucci lanzó nuevas medidas para la seguridad vial en verano",
+  "resumen": "El ministro Martín Marinucci anunció la incorporación de drones con inteligencia artificial para detectar conductas viales de riesgo y reforzar la seguridad vial durante el verano.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T14:04:12+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
   "tipo": "nota",
