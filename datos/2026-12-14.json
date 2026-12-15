@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "interior",
+  "fuente": "MisionesOnline",
+  "autor": "MisionesOnline",
+  "tipo": "nota",
+  "titulo": "Lula dejó afuera a Javier Milei de su asunción presidencial, pero invitó a Cristina Kirchner, Macri, Kicillof y Massa",
+  "texto": "",
+  "url": "https://misionesonline.net/2026/12/14/lula-dejo-afuera-a-javier-milei-de-su-asuncion-presidencial/",
+  "publicado": "2026-12-14T23:53:43+00:00",
+  "id": "c0bf3146aaffa544",
+  "titulo_norm": "lula dejó afuera a javier milei de su asunción presidencial pero invitó a cristina kirchner macri kicillof y massa",
+  "resumen": "Lula no invitó a Javier Milei a su asunción presidencial, pero sí a Cristina Kirchner, Mauricio Macri, Axel Kicillof y Sergio Massa. Es una noticia sobre los invitados al acto, con Massa mencionado entre los convocados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T00:47:31+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "0223 (Mar del Plata)",
   "autor": "0223 (Mar del Plata)",
   "tipo": "nota",
