@@ -32,6 +32,22 @@
   "recolectado": "2026-12-15T16:34:30+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "CONFIRMADO NECOCHEA",
+  "autor": "CONFIRMADO NECOCHEA",
+  "tipo": "nota",
+  "titulo": "Berni acusó a Kicillof de hacer “un rancho aparte” y destacó a Massa para 2027",
+  "texto": "El senador bonaerense contó que su sector había impulsado una candidatura presidencial del gobernador y ubicó el quiebre en la creación del Movimiento Derecho al Futuro. Sergio Berni responsabilizó a Axel Kicillof por el distanciamiento entre ambos. En el ciclo Dominbord, conducido por Tomás Rebord, el exministro de Seguridad bonaerense cuestionó la decisión del gobernador [&hellip;]",
+  "url": "https://www.confirmadonecochea.com/berni-acuso-a-kicillof-de-hacer-un-rancho-aparte-y-destaco-a-massa-para-2027",
+  "publicado": "2026-12-15T15:30:20+00:00",
+  "id": "a34ddc5272af1a4f",
+  "titulo_norm": "berni acusó a kicillof de hacer un rancho aparte y destacó a massa para 2027",
+  "resumen": "El senador bonaerense Sergio Berni responsabilizó a Axel Kicillof por el distanciamiento con su sector, que había impulsado una candidatura presidencial del gobernador. Destacó a Sergio Massa de cara a 2027 y ubicó el quiebre en la creación del Movimiento Derecho al Futuro.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T17:04:38+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
@@ -174,6 +190,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T12:18:51+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "esposta.com.ar",
+  "autor": "esposta.com.ar",
+  "tipo": "nota",
+  "titulo": "Massa recibió invitación de Lula para ir a la asunción presidencial en Brasil en enero",
+  "texto": "",
+  "url": "https://esposta.com.ar/contenido/5488/massa-recibio-invitacion-de-lula-para-ir-a-la-asuncion-presidencial-en-brasil-en-enero",
+  "publicado": "2026-12-15T10:00:41+00:00",
+  "id": "8942ccf1c9f411c8",
+  "titulo_norm": "massa recibió invitación de lula para ir a la asunción presidencial en brasil en enero",
+  "resumen": "Sergio Massa recibió una invitación de Lula para asistir a la asunción presidencial en Brasil prevista para enero.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T17:04:38+00:00"
  },
  {
   "plataforma": "portal",
