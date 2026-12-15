@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "SM Noticias",
+  "autor": "SM Noticias",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador de San Isidro rechaza el aumento de tasas impulsado por el intendente Ramón Lanús",
+  "texto": "Desde el Frente Renovador de San Isidro manifestaron su “profunda preocupación y rechazo” al esquema de aumentos de tasas y nuevos cobros que impulsa el intende",
+  "url": "https://www.smnoticias.com/noticias/293027",
+  "publicado": "2026-12-15T12:38:23+00:00",
+  "id": "57bed17623440560",
+  "titulo_norm": "el frente renovador de san isidro rechaza el aumento de tasas impulsado por el intendente ramón lanús",
+  "resumen": "El Frente Renovador de San Isidro expresa su rechazo al aumento de tasas y a nuevos cobros que impulsa el intendente Ramón Lanús. Es una crítica del espacio massista local a la gestión municipal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T13:19:11+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
   "tipo": "nota",
