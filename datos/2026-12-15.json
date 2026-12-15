@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Elintra.com.ar",
+  "autor": "Elintra.com.ar",
+  "tipo": "nota",
+  "titulo": "Sergio Massa y Juan Manuel Urtubey buscan articular un frente mientras el peronismo se fractura",
+  "texto": "Urtubey acordó con el Frente Renovador ampliar Fuerza Patria Salta; la oposición busca una alternativa al gobierno de Sáenz para 2027.",
+  "url": "https://elintra.com.ar/2026/12/15/sergio-massa-juan-manuel-urtubey-buscan-articular-frente-mientras-peronismo-fractura/",
+  "publicado": "2026-12-15T17:11:44+00:00",
+  "id": "e1ba723c35cfe1a7",
+  "titulo_norm": "sergio massa y juan manuel urtubey buscan articular un frente mientras el peronismo se fractura",
+  "resumen": "La nota informa que Juan Manuel Urtubey acordó con el Frente Renovador ampliar Fuerza Patria Salta, mientras Sergio Massa busca articular un frente opositor al gobierno de Sáenz de cara a 2027 en medio de la fractura del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T17:19:30+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Río Negro",
   "autor": "Río Negro",
