@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Cristina, Máximo Kirchner, Kicillof y Massa a su asunción y dejó afuera a Milei en medio de la tensión bilateral",
+  "texto": "La convocatoria al kirchnerismo fue interpretada como un \"gesto de hermandad\" por el entorno de la expresidenta. CFK no podrá viajar por la prisión domiciliaria, pero su hijo estará en Brasilia el 5 de enero. El gobernador bonaerense y el exministro de Economía también fueron invitados. Leer más",
+  "url": "https://www.perfil.com/politica/lula-invito-a-cristina-maximo-kirchner-kicillof-y-massa-a-su-asuncion-y-dejo-afuera-a-milei-en-medio-de-la-tension-bilateral-a7aVa9V5wCed",
+  "publicado": "2026-12-15T00:01:17+00:00",
+  "id": "7b474bd01f0cc555",
+  "titulo_norm": "lula invitó a cristina máximo kirchner kicillof y massa a su asunción y dejó afuera a milei en medio de la tensión bilat",
+  "resumen": "Lula invitó a Cristina Kirchner, Máximo Kirchner, Kicillof y Sergio Massa a su asunción en Brasil, y dejó afuera a Milei. El kirchnerismo lo leyó como un gesto de hermandad; Cristina no podrá viajar por su prisión domiciliaria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T00:17:29+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Corrientes Hoy",
+  "autor": "Corrientes Hoy",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Kicillof, Massa y los Kirchner a su asunción: Cristina no podrá viajar porque está presa",
+  "texto": "",
+  "url": "https://www.corrienteshoy.com/nacionales/lula-invito-a-kicillof-massa-y-los-kirchner-a-su-asuncion-cristina-no-podra-viajar-porque-esta-presa.htm",
+  "publicado": "2026-12-14T23:46:24+00:00",
+  "id": "108d7f139d539408",
+  "titulo_norm": "lula invitó a kicillof massa y los kirchner a su asunción cristina no podrá viajar porque está presa",
+  "resumen": "Lula invitó a Kicillof, Sergio Massa y los Kirchner a su asunción. Cristina no podrá viajar porque está presa. La nota menciona a Massa como invitado, sin opinión propia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T00:17:29+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
@@ -670,6 +702,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-14T18:31:41+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diario Tiempo Digital - 9 de Julio",
+  "autor": "Diario Tiempo Digital - 9 de Julio",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera, en la fórmula con Andreotti",
+  "texto": "LA APUESTA DE MASSA PARA LA VICE - El actual presidente de Diputados bonaerense acompañaría a Juan Andreotti en una fórmula impulsada por el FR para disputar",
+  "url": "https://www.diariotiempodigital.com/sociedad/ciudad/96122_alexis-guerrera-en-la-frmula-con-andreotti",
+  "publicado": "2026-12-14T17:37:53+00:00",
+  "id": "959e82d5c7a78a3c",
+  "titulo_norm": "alexis guerrera en la fórmula con andreotti",
+  "resumen": "Alexis Guerrera, presidente de Diputados bonaerense, sería candidato a vicepresidente en una fórmula con Juan Andreotti que impulsa el Frente Renovador. La nota describe la apuesta de Massa para la vice y el armado para disputar la elección.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T00:17:29+00:00"
  },
  {
   "plataforma": "portal",
