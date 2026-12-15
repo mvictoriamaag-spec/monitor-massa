@@ -80,6 +80,22 @@
   "recolectado": "2026-12-15T01:17:42+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "La carta con la que Brasil invitó a Massa a la asunción de Lula el 5 de enero",
+  "texto": "La carta del ceremonial brasileño lo convocó como expresidente de Diputados y extendió la invitación a su cónyuge. La ceremonia está prevista para el 5 de enero en Brasilia.",
+  "url": "https://flipr.com.ar/nacionales/elargentino/la-carta-con-la-que-brasil-invito-a-massa-a-la-asuncion-de-lula-el-5-de-enero/",
+  "publicado": "2026-12-15T01:04:57+00:00",
+  "id": "25496058a0e3c8a0",
+  "titulo_norm": "la carta con la que brasil invitó a massa a la asunción de lula el 5 de enero",
+  "resumen": "Flipr.news informa que el ceremonial brasileño invitó a Sergio Massa como expresidente de Diputados a la asunción de Lula el 5 de enero en Brasilia, e incluyó a su cónyuge en la invitación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T04:47:57+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "0343.com.ar",
   "autor": "0343.com.ar",
