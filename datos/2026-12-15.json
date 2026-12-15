@@ -49,6 +49,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Tecla",
+  "autor": "La Tecla",
+  "tipo": "nota",
+  "titulo": "La tragedia en San Fernando trajo duras críticas del massismo a Javier Alonso",
+  "texto": "La muerte de un nene de 10 años tras un tiroteo en San Fernando desató críticas de un dirigente massista al ministro de Seguridad bonaerense.",
+  "url": "https://www.latecla.info/171885-la-tragedia-en-san-fernando-trajo-duras-criticas-del-massismo-a-javier-alonso",
+  "publicado": "2026-12-15T17:26:13+00:00",
+  "id": "59b88f0d69dabb55",
+  "titulo_norm": "la tragedia en san fernando trajo duras críticas del massismo a javier alonso",
+  "resumen": "Un dirigente del massismo criticó al ministro de Seguridad bonaerense, Javier Alonso, tras la muerte de un nene de 10 años en un tiroteo en San Fernando.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T20:05:01+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Elintra.com.ar",
   "autor": "Elintra.com.ar",
   "tipo": "nota",
@@ -78,6 +94,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-15T16:49:27+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "El trigo quedó en medio de un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel",
+  "texto": "El legislador nacional (UxP), que fue el titular de Aduanas en el gobierno de Alberto Fernández, cuestionó la relación tensa del Gobierno con Brasil y advirtió sobre una eventual pérdida de competitividad de los productores argentinos ante un acuerdo comercial con Canadá; el canciller le respondió con críticas a la gestión anterior y cifras sobre el desempeño de la cadena triguera",
+  "url": "https://www.lanacion.com.ar/economia/campo/el-trigo-quedo-en-medio-de-un-fuerte-cruce-entre-pablo-quirno-y-un-exfuncionario-de-alberto-nid15122026/",
+  "publicado": "2026-12-15T16:34:00+00:00",
+  "id": "df958753142e5f39",
+  "titulo_norm": "el trigo quedó en medio de un fuerte cruce entre el canciller pablo quirno y el diputado guillermo michel",
+  "resumen": "El diputado Guillermo Michel cuestionó la tensa relación del Gobierno con Brasil y advirtió que un acuerdo con Canadá podría restar competitividad a los productores de trigo. El canciller Pablo Quirno le respondió criticando la gestión anterior.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T20:05:01+00:00"
  },
  {
   "plataforma": "portal",
