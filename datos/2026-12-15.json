@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Neuquino",
+  "autor": "Diario Neuquino",
+  "tipo": "nota",
+  "titulo": "Pesatti confirmó que será candidato a gobernador de Río Negro con el Frente Renovador",
+  "texto": "El vicegobernador anunció que utilizará la estructura política de Sergio Massa para competir en 2027. Aclaró que todavía no mantuvo conversaciones con el Partido Justicialista. El vicegobernador de Río Negro, Pedro Pesatti, confirmó que buscará competir por la gobernación provincial en las elecciones de 2027 utilizando la estructura del Frente Renovador, el espacio político encabezado […]",
+  "url": "https://diarioneuquino.com.ar/pesatti-confirmo-que-sera-candidato-a-gobernador-de-rio-negro-con-el-frente-renovador/",
+  "publicado": "2026-12-15T22:29:47+00:00",
+  "id": "1c5336ff95d76fb3",
+  "titulo_norm": "pesatti confirmó que será candidato a gobernador de río negro con el frente renovador",
+  "resumen": "El vicegobernador rionegrino Pedro Pesatti confirmó que buscará la gobernación de Río Negro en 2027 con la estructura del Frente Renovador, espacio encabezado por Sergio Massa. Aclaró que todavía no mantuvo conversaciones con el PJ.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T23:20:25+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
