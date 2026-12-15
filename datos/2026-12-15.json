@@ -113,6 +113,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Grupo La Provincia",
+  "autor": "Grupo La Provincia",
+  "tipo": "nota",
+  "titulo": "Entrevista GLP. Golía cruzó a Milei y Galperin por las críticas a Massa y planteó que algunos sectores le tienen “miedo y recelo”",
+  "texto": "",
+  "url": "https://grupolaprovincia.com/contenido/604346/entrevista-glp-golia-cruzo-a-milei-y-galperin-por-las-criticas-a-massa-y-planteo",
+  "publicado": "2026-12-15T16:03:21+00:00",
+  "id": "079bd1c62a5f68a4",
+  "titulo_norm": "entrevista glp golía cruzó a milei y galperin por las críticas a massa y planteó que algunos sectores le tienen miedo y ",
+  "resumen": "Entrevista de Grupo La Provincia en la que Golía cuestiona a Javier Milei y Marcos Galperin por sus críticas a Sergio Massa. Sostiene que algunos sectores le tienen “miedo y recelo”.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T19:19:40+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Infobrisas",
   "autor": "Infobrisas",
   "tipo": "nota",
