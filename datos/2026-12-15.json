@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "MercoPress",
+  "autor": "MercoPress",
+  "tipo": "nota",
+  "titulo": "Lula invita a su investidura a Cristina Kirchner, Macri, Kicillof y Massa, pero no a Milei",
+  "texto": "",
+  "url": "https://es.mercopress.com/2026/12/15/lula-invita-a-su-investidura-a-cristina-kirchner-macri-kicillof-y-massa-pero-no-a-milei",
+  "publicado": "2026-12-15T03:41:00+00:00",
+  "id": "e4ce4a902e2f98c3",
+  "titulo_norm": "lula invita a su investidura a cristina kirchner macri kicillof y massa pero no a milei",
+  "resumen": "Según MercoPress, Lula invitó a Cristina Kirchner, Mauricio Macri, Axel Kicillof y Sergio Massa a su investidura, dejando afuera a Javier Milei. Nota de carácter informativo sobre la lista de invitados extranjeros.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-15T03:47:57+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Deuda Prometida",
   "autor": "Deuda Prometida",
   "tipo": "nota",
