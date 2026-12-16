@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "El congreso del peronismo define el frente electoral 2027",
+  "texto": "Se reúne este sábado, para conformar una alianza con Ciudad Futura, FAS y Frente Renovador.",
+  "url": "https://www.pagina12.com.ar/2026/12/16/el-congreso-del-peronismo-define-el-frente-electoral-2027/",
+  "publicado": "2026-12-16T22:00:02+00:00",
+  "id": "a78b207323594cbd",
+  "titulo_norm": "el congreso del peronismo define el frente electoral 2027",
+  "resumen": "Nota de Página/12 que anticipa que el congreso del peronismo definirá este sábado una alianza electoral para 2027 con Ciudad Futura, FAS y el Frente Renovador. Es una noticia sobre la conformación del frente, sin declaraciones de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T22:08:29+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Izquierda Diario Chile",
   "autor": "La Izquierda Diario Chile",
