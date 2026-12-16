@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "tvperu.gob.pe",
+  "autor": "tvperu.gob.pe",
+  "tipo": "nota",
+  "titulo": "Elecciones en Argentina 2023: Se vive segunda vuelta presidencial entre Javier Milei y Sergio Massa",
+  "texto": "",
+  "url": "https://www.tvperu.gob.pe/noticias/internacionales/elecciones-en-argentina-2023-se-vive-segunda-vuelta-presidencial-entre",
+  "publicado": "2026-12-16T02:40:00+00:00",
+  "id": "8cc505b99dd0ad95",
+  "titulo_norm": "elecciones en argentina 2023 se vive segunda vuelta presidencial entre javier milei y sergio massa",
+  "resumen": "Nota de tvperu.gob.pe sobre la segunda vuelta presidencial argentina de 2023, en la que Sergio Massa compite contra Javier Milei. Massa aparece como candidato rival en la contienda.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T13:04:51+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",

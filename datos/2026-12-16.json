@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Que Pasa Jujuy",
+  "autor": "Que Pasa Jujuy",
+  "tipo": "nota",
+  "titulo": "\"Nunca lo votaría\": Milei, Bullrich, Kicillof y Massa superan el 50% de rechazo",
+  "texto": "Una encuesta nacional midió a Milei, Bullrich, Kicillof y Massa: más de la mitad de los argentinos dice que nunca votaría a ninguno de ellos.",
+  "url": "https://www.quepasajujuy.com.ar/politica/nunca-lo-votaria-milei-bullrich-kicillof-y-massa-superan-el-50-de-rechazo/",
+  "publicado": "2026-12-16T12:47:24+00:00",
+  "id": "dfe307639ed01a4f",
+  "titulo_norm": "nunca lo votaría milei bullrich kicillof y massa superan el 50 de rechazo",
+  "resumen": "Una encuesta nacional mide el rechazo a Milei, Bullrich, Kicillof y Massa. Más de la mitad de los argentinos afirma que nunca votaría a ninguno de ellos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T13:04:51+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "OesteBA",
   "autor": "OesteBA",
   "tipo": "nota",
