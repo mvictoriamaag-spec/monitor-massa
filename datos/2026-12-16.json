@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Los Primeros TV",
+  "autor": "Los Primeros TV",
+  "tipo": "nota",
+  "titulo": "Milei, Kicillof, Bullrich y Massa: el rechazo supera el 50% de cara a 2027",
+  "texto": "Una encuesta nacional de la consultora Equipo Mide muestra que más de la mitad de los consultados nunca votaría a ninguno de los cuatro. Kicillof registra el techo más alto y el Presidente, el piso más firme.",
+  "url": "https://www.losprimeros.tv/politica/milei--kicillof--bullrich-y-massa--el-rechazo-supera-el-50--de-cara-a-2027-_a6b22afe2d642ae6fefd6899a",
+  "publicado": "2026-12-16T15:36:01+00:00",
+  "id": "0b05a6fd414a3427",
+  "titulo_norm": "milei kicillof bullrich y massa el rechazo supera el 50 de cara a 2027",
+  "resumen": "Encuesta nacional de la consultora Equipo Mide: más de la mitad de los consultados nunca votaría a Milei, Kicillof, Bullrich ni Massa de cara a 2027. Kicillof tendría el techo más alto y Milei el piso más firme.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T15:52:21+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Agencia El Vigía",
   "autor": "Agencia El Vigía",
   "tipo": "nota",
