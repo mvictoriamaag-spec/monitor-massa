@@ -64,6 +64,22 @@
   "recolectado": "2026-12-15T22:35:14+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Semanario de Junín",
+  "autor": "Semanario de Junín",
+  "tipo": "nota",
+  "titulo": "El massismo mueve sus piezas y proyecta a Alexis Guerrera como vice de Juan Andreotti",
+  "texto": "",
+  "url": "https://semanariodejunin.com.ar/nota/77574/el-massismo-mueve-sus-piezas-y-proyecta-a-alexis-guerrera-como-vice-de-juan-andreotti/",
+  "publicado": "2026-12-15T21:34:06+00:00",
+  "id": "44cc820f80a77998",
+  "titulo_norm": "el massismo mueve sus piezas y proyecta a alexis guerrera como vice de juan andreotti",
+  "resumen": "El massismo impulsa a Alexis Guerrera como candidato a vicegobernador en la fórmula que encabezaría Juan Andreotti. La nota describe movimientos políticos del espacio de Sergio Massa en la conformación de esa alianza.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T00:50:23+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Ámbito",
   "autor": "Ámbito",
