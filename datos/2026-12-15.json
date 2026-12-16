@@ -384,6 +384,22 @@
   "recolectado": "2026-12-15T18:19:54+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "www.examedia.com.ar",
+  "autor": "www.examedia.com.ar",
+  "tipo": "nota",
+  "titulo": "Omar Plaini: Cristina Kirchner y Sergio Massa son estadistas Página|12",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94WW04N25qTGJoRGNiMDJiMlBaaXJ6STRGTGd2cnRJYWJ3UFVSNDd6ZTRiRGNpbkF1Qm9wWmVaajBXV1RDTmM4NWtrTVk5TzBjRTAzVTM2OFllbS1iUnc?oc=5",
+  "publicado": "2026-12-15T14:30:53+00:00",
+  "id": "c32bedfa89d8e1cf",
+  "titulo_norm": "omar plaini cristina kirchner y sergio massa son estadistas página 12",
+  "resumen": "Omar Plaini afirma que Cristina Kirchner y Sergio Massa son estadistas, un elogio explícito a ambos dirigentes del peronismo. La nota aparece en examedia.com.ar con una mención a Página|12 en el título.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T14:22:09+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
