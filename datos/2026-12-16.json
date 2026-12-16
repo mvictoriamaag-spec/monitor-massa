@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con Soria y hablan de un frente con el vice de Weretilneck",
+  "texto": "La hermana del senador cerró con el gobernador, pero exploran un frente peronista. El ex PRO Tortoriello se lanza con o sin los libertarios y podría darse un escenario de tercios.",
+  "url": "https://www.lapoliticaonline.com/politica/massa-se-reunio-con-soria-y-hablan-de-un-frente-con-el-vice-de-weretilneck/",
+  "publicado": "2026-12-16T23:34:39+00:00",
+  "id": "0b91e44255bcd530",
+  "titulo_norm": "massa se reunió con soria y hablan de un frente con el vice de weretilneck",
+  "resumen": "Sergio Massa se reunió con Soria y exploran un frente peronista con el vice de Weretilneck, mientras la hermana del senador cerró con el gobernador. El ex PRO Tortoriello se lanza con o sin libertarios, y podría darse un escenario de tercios.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T23:53:50+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
   "tipo": "nota",
