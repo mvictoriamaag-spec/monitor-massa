@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Izquierda Diario Chile",
+  "autor": "La Izquierda Diario Chile",
+  "tipo": "nota",
+  "titulo": "Todos al pie de las grandes petroleras: Milei, Kicillof y Massa apoyan la reelección en Figueroa en Neuquén",
+  "texto": "El gobierno nacional no presentará lista para las elecciones que tendrán lugar en febrero. El peronismo le da su respaldo. En estos tres años, el mandatario neuquino fue uno de los mayores colaboradores con la gestión de Milei a nivel nacional. Contribuyó con la Ley de Bases, el blindaje al DNU 70/23 y la reforma de la Ley de Glaciares, entre otras. Todos encolumnados en la agenda del negocio extractivista de Vaca Muerta.",
+  "url": "https://www.laizquierdadiario.cl/Todos-al-pie-de-las-grandes-petroleras-Milei-Kicillof-y-Massa-apoyan-la-reeleccion-en-Figueroa-en",
+  "publicado": "2026-12-16T21:40:18+00:00",
+  "id": "3e4902a89ea0f526",
+  "titulo_norm": "todos al pie de las grandes petroleras milei kicillof y massa apoyan la reelección en figueroa en neuquén",
+  "resumen": "Nota crítica de La Izquierda Diario sobre el respaldo de Milei, Kicillof y Massa a la reelección de Figueroa en Neuquén. Cuestiona que el peronismo apoye a un gobernador aliado de la gestión de Milei y de la agenda extractivista de Vaca Muerta.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T21:53:28+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Howl.Link",
   "autor": "Howl.Link",
   "tipo": "nota",
