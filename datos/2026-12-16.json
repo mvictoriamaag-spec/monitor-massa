@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Agencia El Vigía",
+  "autor": "Agencia El Vigía",
+  "tipo": "nota",
+  "titulo": "Bertolotto destacó a Massa como posible candidato del peronismo: “El que más suma es Sergio”",
+  "texto": "",
+  "url": "https://www.agenciaelvigia.com.ar/nota/7457/bertolotto-destaco-a-massa-como-posible-candidato-del-peronismo-el-que-mas-suma-es-sergio/",
+  "publicado": "2026-12-16T13:38:44+00:00",
+  "id": "aefd07bb6fb7de05",
+  "titulo_norm": "bertolotto destacó a massa como posible candidato del peronismo el que más suma es sergio",
+  "resumen": "El dirigente Alfredo Bertolotto destaca a Sergio Massa como posible candidato del peronismo, afirmando que es quien más suma para ese espacio político.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T13:52:09+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Que Pasa Jujuy",
   "autor": "Que Pasa Jujuy",
   "tipo": "nota",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-16T11:21:43+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Tribuna de Periodistas",
+  "autor": "Tribuna de Periodistas",
+  "tipo": "nota",
+  "titulo": "En cámara lenta: la causa de las SIRA de Massa, las demoras de Toto Caputo y el amigo de Mahiques que está involucrado",
+  "texto": "El fiscal Franco Picardi investigó quién autorizó las SIRA de Massa y cómo operaban los permisos de importación en medio de demoras.",
+  "url": "https://periodicotribuna.com.ar/en-camara-lenta-la-causa-de-las-sira-de-massa-las-demoras-de-toto-caputo-y-el-amigo-de-mahiques-que-esta-involucrado/",
+  "publicado": "2026-12-16T10:00:26+00:00",
+  "id": "23b468018a8800a1",
+  "titulo_norm": "en cámara lenta la causa de las sira de massa las demoras de toto caputo y el amigo de mahiques que está involucrado",
+  "resumen": "El fiscal Franco Picardi investiga quién autorizó las SIRA de Sergio Massa y cómo operaban los permisos de importación, en medio de demoras en su tramitación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T13:52:09+00:00"
  },
  {
   "plataforma": "nacional",
