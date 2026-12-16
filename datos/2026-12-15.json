@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "¿Sergio Massa candidato?: desde su entorno confirmaron que «tiene ganas»",
+  "texto": "La dirigente defendió una interna abierta para definir las candidaturas y propuso recuperar el esquema regional que impulsaba su padre para las presidenciales.",
+  "url": "https://elintransigente.com/2026/12/15/sergio-massa-candidato-entorno-confirmaron-tiene-ganas/",
+  "publicado": "2026-12-16T02:22:03+00:00",
+  "id": "d8e279e8e5193f2e",
+  "titulo_norm": "sergio massa candidato desde su entorno confirmaron que tiene ganas",
+  "resumen": "Desde el entorno de Sergio Massa confirman que «tiene ganas» de ser candidato. El cuerpo de la nota atribuye a una dirigente la defensa de una interna abierta y de recuperar el esquema regional que impulsaba su padre.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T02:35:46+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Il Mattino",
   "autor": "Il Mattino",
