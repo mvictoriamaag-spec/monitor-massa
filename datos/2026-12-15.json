@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Identidad Correntina",
+  "autor": "Identidad Correntina",
+  "tipo": "nota",
+  "titulo": "Lula convocó a Cristina, Massa y Kicillof y profundiza el distanciamiento con Milei",
+  "texto": "",
+  "url": "https://www.identidadcorrentina.com.ar/noticia/49176_lula-convoc-a-cristina-massa-y-kicillof-y-profundiza-el-distanciamiento-con-milei.htm",
+  "publicado": "2026-12-16T00:01:58+00:00",
+  "id": "d3bb35a9205cbc84",
+  "titulo_norm": "lula convocó a cristina massa y kicillof y profundiza el distanciamiento con milei",
+  "resumen": "Lula convocó a Cristina Kirchner, Sergio Massa y Axel Kicillof, según la nota, en un gesto que profundiza su distanciamiento con Javier Milei. Massa aparece como uno de los dirigentes convocados por el presidente brasileño.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T00:05:28+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Neuquino",
   "autor": "Diario Neuquino",
