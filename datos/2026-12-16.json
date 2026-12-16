@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Paralelismos entre Patricia Bullrich y Massa: según el director del doctorado de Bullrich",
+  "texto": "Marcelo Cavarozzi analizó sus cambios de espacio político, trazó similitudes con Sergio Massa y explicó por qué Bullrich perdió la oportunidad de llegar al balotaje en 2023. Leer más",
+  "url": "https://www.perfil.com/modo-fontevecchia/paralelismos-entre-patricia-bullrich-y-massa-segun-el-director-del-doctorado-de-bullrich-aD0QT4c20mSb",
+  "publicado": "2026-12-16T17:06:32+00:00",
+  "id": "6284544a1da908d8",
+  "titulo_norm": "paralelismos entre patricia bullrich y massa según el director del doctorado de bullrich",
+  "resumen": "Marcelo Cavarozzi, director del doctorado de Patricia Bullrich, analiza sus cambios de espacio político, traza similitudes con Sergio Massa y explica por qué Bullrich no llegó al balotaje en 2023.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T17:22:34+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Tiempo de San Juan",
   "autor": "Tiempo de San Juan",
