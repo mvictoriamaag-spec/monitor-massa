@@ -30,5 +30,21 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-16T04:50:54+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Prensa Mercosur",
+  "autor": "Prensa Mercosur",
+  "tipo": "nota",
+  "titulo": "Argentina: Guillermo Michel advierte que el acuerdo…",
+  "texto": "El diputado nacional Guillermo Michel advirtió sobre las consecuencias que podría tener para Argentina y el MERCOSUR el inicio de negociaciones comerciales bilaterales entre Brasil y Canadá. El legislador señaló que la iniciativa modifica la",
+  "url": "https://prensamercosur.org/2026/12/16/argentina-guillermo-michel-advierte-que-el-acuerdo-comercial-entre-brasil-y-canada-puede-debilitar-las-preferencias-argentinas-en-el-mercosur/",
+  "publicado": "2026-12-16T04:13:01+00:00",
+  "id": "bd6ec25d0c419ea1",
+  "titulo_norm": "argentina guillermo michel advierte que el acuerdo",
+  "resumen": "El diputado nacional Guillermo Michel advierte sobre las consecuencias para Argentina y el MERCOSUR del inicio de negociaciones comerciales bilaterales entre Brasil y Canadá, que según él modifica el esquema regional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T05:06:00+00:00"
  }
 ]
