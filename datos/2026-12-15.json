@@ -80,6 +80,22 @@
   "recolectado": "2026-12-15T23:20:25+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "El Diario Balcarce",
+  "autor": "El Diario Balcarce",
+  "tipo": "nota",
+  "titulo": "Noticias | Karting: triunfos de Felipe Gómez y Nicolás Massa en el “Coronación”",
+  "texto": "",
+  "url": "https://eldiariobalcarce.com.ar/karting-triunfos-de-felipe-gomez-y-nicolas-massa-en-el-coronacion-985",
+  "publicado": "2026-12-15T22:14:00+00:00",
+  "id": "eb3fab51d196bd52",
+  "titulo_norm": "noticias karting triunfos de felipe gómez y nicolás massa en el coronación",
+  "resumen": "Nota deportiva sobre karting en la que Felipe Gómez y Nicolás Massa obtienen triunfos en la competencia “Coronación”. Nicolás Massa es un piloto, no Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T03:51:14+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
