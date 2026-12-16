@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Howl.Link",
+  "autor": "Howl.Link",
+  "tipo": "nota",
+  "titulo": "Luca Bertolotto señaló que \"el que más suma es Massa\" » El Suburbano Digital",
+  "texto": "",
+  "url": "https://t.co/GJmrIii0KR",
+  "publicado": "2026-12-16T18:19:33+00:00",
+  "id": "24be93ef9d684a9f",
+  "titulo_norm": "luca bertolotto señaló que el que más suma es massa el suburbano digital",
+  "resumen": "Luca Bertolotto sostuvo que \"el que más suma es Massa\", en una declaración que pondera la figura de Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T18:23:11+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Diario Nuevo Día",
+  "autor": "Diario Nuevo Día",
+  "tipo": "nota",
+  "titulo": "\"Que explique qué pasó con la sangre de Maximiliano\": Cecilia Moreau cruzó a Jairo Guzmán en Diputados",
+  "texto": "La diputada nacional protagonizó un fuerte cuestionamiento al legislador santacruceño de La Libertad Avanza por la muerte de Maximiliano Velázquez Kruger y las denuncias de presuntas irregularidades en el PAMI Santa Cruz. Reclamó explicaciones y acusó al oficialismo de encubrir lo ocurrido.",
+  "url": "https://www.eldiarionuevodia.com.ar/locales/que-explique-que-paso-con-la-sangre-de-maximiliano-cecilia-moreau-cruzo-a-jairo-guzman-en-diputados-627/",
+  "publicado": "2026-12-16T17:18:14+00:00",
+  "id": "ca43784335bee9d5",
+  "titulo_norm": "que explique qué pasó con la sangre de maximiliano cecilia moreau cruzó a jairo guzmán en diputados",
+  "resumen": "La diputada nacional Cecilia Moreau cuestionó con dureza al legislador santacruceño Jairo Guzmán por la muerte de Maximiliano Velázquez Kruger y presuntas irregularidades en el PAMI Santa Cruz. Reclamó explicaciones y acusó al oficialismo de encubrir lo ocurrido.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T18:23:11+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
