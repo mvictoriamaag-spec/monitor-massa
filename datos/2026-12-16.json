@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "Morón: Martín Marinucci anunció cursos virtuales para la Escuela de Oficios en 2027",
+  "texto": "Martín Marinucci anunció que la Escuela de Oficios de Morón sumará cursos virtuales en 2027. Más de 500 vecinos completaron cursos desde su apertura.",
+  "url": "https://norteonline.com.ar/marinucci-cursos-virtuales-moron/",
+  "publicado": "2026-12-16T14:25:44+00:00",
+  "id": "ab891b1c89b3f031",
+  "titulo_norm": "morón martín marinucci anunció cursos virtuales para la escuela de oficios en 2027",
+  "resumen": "Martín Marinucci anunció que la Escuela de Oficios de Morón tendrá cursos virtuales en 2027. Según la nota, más de 500 vecinos completaron cursos desde la apertura de la escuela.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T21:08:29+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Agencia El Vigía",
   "autor": "Agencia El Vigía",
   "tipo": "nota",
