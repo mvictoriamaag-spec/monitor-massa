@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Tiempo de San Juan",
+  "autor": "Tiempo de San Juan",
+  "tipo": "nota",
+  "titulo": "De los barrios privados a la embajada: quién es Jorge O’Reilly, el elegido de Milei para Chile",
+  "texto": "Fundó varias empresas y desarrolló negocios inmobiliarios en Argentina y el exterior. Su recorrido por el entorno de Sergio Massa, el respaldo a Javier Milei en 2023 y sus vínculos con el Opus Dei. Ahora tendrá que completar el proceso para asumir la representación argentina en Santiago.",
+  "url": "https://www.tiempodesanjuan.com/chile/de-los-barrios-privados-a-la-embajada-quien-es-jorge-o-reilly-el-elegido-de-milei-para-chile_1797437165",
+  "publicado": "2026-12-16T16:06:05+00:00",
+  "id": "a5f45e5fc57b7377",
+  "titulo_norm": "de los barrios privados a la embajada quién es jorge o reilly el elegido de milei para chile",
+  "resumen": "Perfil de Jorge O'Reilly, elegido por Milei como embajador en Chile. Repasa su paso por el entorno de Sergio Massa, su respaldo a Milei en 2023 y sus vínculos con el Opus Dei. Aún debe completar el proceso para asumir.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T16:22:20+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Los Primeros TV",
   "autor": "Los Primeros TV",
