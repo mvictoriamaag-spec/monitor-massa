@@ -97,6 +97,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "FM Renacer",
+  "autor": "FM Renacer",
+  "tipo": "nota",
+  "titulo": "DIEGO GIULIANO EN SAN CRISTÓBAL: “LA PROVINCIA AUMENTA LA DEUDA PÚBLICA MIENTRAS SE CAEN EL EMPLEO Y LA PRODUCCIÓN EN SANTA FE”",
+  "texto": "",
+  "url": "https://renacerfm.com.ar/contenido/24894/diego-giuliano-en-san-cristobal-la-provincia-aumenta-la-deuda-publica-mientras-s",
+  "publicado": "2026-12-15T22:16:33+00:00",
+  "id": "c3d2224b337d682b",
+  "titulo_norm": "diego giuliano en san cristóbal la provincia aumenta la deuda pública mientras se caen el empleo y la producción en sant",
+  "resumen": "Diego Giuliano, en San Cristóbal, critica al gobierno de Santa Fe por aumentar la deuda pública mientras caen el empleo y la producción en la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T17:37:39+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El Diario Balcarce",
   "autor": "El Diario Balcarce",
   "tipo": "nota",
