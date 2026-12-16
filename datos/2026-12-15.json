@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Il Mattino",
+  "autor": "Il Mattino",
+  "tipo": "nota",
+  "titulo": "Massa Lubrense: Brilla en el Maschio Angioino con Reconocimientos de Élite",
+  "texto": "El deporte de la península sorrentina brilla en el Maschio Angioino, que acogió la ceremonia provincial del Coni dedicada a la entrega de distinciones deportivas: Estrellas al Mérito Deportivo,...",
+  "url": "https://www.ilmattino.it/es/massa_lubrense_brilla_en_el_maschio_angioino_con_reconocimientos_de_elite-9953454.html",
+  "publicado": "2026-12-16T01:23:47+00:00",
+  "id": "06f87ea24c573e06",
+  "titulo_norm": "massa lubrense brilla en el maschio angioino con reconocimientos de élite",
+  "resumen": "Nota sobre distinciones deportivas del Coni entregadas en el Maschio Angioino de Nápoles a deportistas de Massa Lubrense, localidad italiana. No se refiere al dirigente argentino.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T01:35:38+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Identidad Correntina",
   "autor": "Identidad Correntina",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-16T00:05:28+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Expreso News",
+  "autor": "Expreso News",
+  "tipo": "nota",
+  "titulo": "La izquierda organizada: Lula invitó a Kicillof, Massa y a CFK a su jura para asumir su nuevo mandato y exclu",
+  "texto": "",
+  "url": "https://expresonews.com/nota/8550/la-izquierda-organizada-lula-invito-a-kicillof-massa-y-a-cfk-a-su-jura-para-asumir-su-nuevo-mandato-y-excluyo-a-milei/",
+  "publicado": "2026-12-16T00:00:00+00:00",
+  "id": "0898c99bd6b9c96a",
+  "titulo_norm": "la izquierda organizada lula invitó a kicillof massa y a cfk a su jura para asumir su nuevo mandato y exclu",
+  "resumen": "Lula da Silva invitó a Kicillof, Sergio Massa y Cristina Fernández de Kirchner a su jura para asumir su nuevo mandato, en una nota sobre la izquierda organizada.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T01:35:38+00:00"
  },
  {
   "plataforma": "portal",
