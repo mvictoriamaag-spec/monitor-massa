@@ -16,6 +16,22 @@
   "recolectado": "2026-12-16T11:21:43+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "\"Nunca los votaría\": midieron a los cuatro principales candidatos para 2027 y tuvieron un rechazo muy alto",
+  "texto": "Es el último estudio nacional de la consultora Equipo Mide. Evaluó pisos y techos de intención de voto de Milei, Bullrich, Kicillof y Massa. Además, cómo les fue con sus imágenes.",
+  "url": "https://www.clarin.com/politica/votaria-midieron-principales-candidatos-2027-rechazo-alto_0_YrxcI5TxZY.html",
+  "publicado": "2026-12-16T09:01:06+00:00",
+  "id": "419d962e3ee3ca31",
+  "titulo_norm": "nunca los votaría midieron a los cuatro principales candidatos para 2027 y tuvieron un rechazo muy alto",
+  "resumen": "Nota de Clarín sobre el último estudio nacional de Equipo Mide para 2027. Mide pisos y techos de intención de voto de Milei, Bullrich, Kicillof y Massa, y cómo fueron sus imágenes. Según el título, los cuatro registran un rechazo muy alto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T12:06:50+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Periodista",
   "autor": "El Periodista",
