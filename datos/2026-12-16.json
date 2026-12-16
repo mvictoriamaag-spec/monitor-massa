@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Cecilia Moreau apuntó contra La Libertad Avanza por las denuncias de corrupción en el PAMI: \"Levanten la cabeza y expliquenlo\"",
+  "texto": "La Cámara de Diputados rechazó crear una comisión investigadora del PAMI por 127 votos afirmativos y 119 negativos, y también descartó un pedido de informes.",
+  "url": "https://elintransigente.com/2026/12/16/cecilia-moreau-apunto-contra-libertad-avanza-denuncias-corrupcion-pami-levanten-cabeza-expliquenlo/",
+  "publicado": "2026-12-16T22:09:48+00:00",
+  "id": "88cd954b17ffbe8a",
+  "titulo_norm": "cecilia moreau apuntó contra la libertad avanza por las denuncias de corrupción en el pami levanten la cabeza y explique",
+  "resumen": "Cecilia Moreau, dirigente del Frente Renovador, criticó a La Libertad Avanza por las denuncias de corrupción en el PAMI y les pidió que den explicaciones. La nota informa que Diputados rechazó una comisión investigadora sobre el PAMI (127 a 119) y descartó un pedido de informes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T22:23:30+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
   "tipo": "nota",
