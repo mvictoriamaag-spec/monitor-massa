@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "OesteBA",
+  "autor": "OesteBA",
+  "tipo": "nota",
+  "titulo": "Lucas Castrillón se reunió con Ramiro Gutiérrez para impulsar el pase libre en el peaje para Beruti",
+  "texto": "",
+  "url": "https://oesteba.com.ar/actualidad/lucas-castrillon-se-reunio-con-ramiro-gutierrez-para-impulsar-el-pase-libre-en-el-peaje-para-beruti/",
+  "publicado": "2026-12-16T11:20:38+00:00",
+  "id": "2f7942b56e2bd0a3",
+  "titulo_norm": "lucas castrillón se reunió con ramiro gutiérrez para impulsar el pase libre en el peaje para beruti",
+  "resumen": "Lucas Castrillón se reunió con Ramiro Gutiérrez para impulsar el pase libre en el peaje para vecinos de Beruti. La nota informa una gestión conjunta sobre un reclamo local de tránsito.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-16T11:21:43+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El Periodista",
   "autor": "El Periodista",
   "tipo": "nota",
