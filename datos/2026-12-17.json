@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "www.lalicuadoratdf.com.ar",
+  "autor": "www.lalicuadoratdf.com.ar",
+  "tipo": "nota",
+  "titulo": "Cecilia Moreau le pidió a Agustín Tita que se vaya del bloque después de votar a favor de la suspensión de las PASO",
+  "texto": "Cecilia Moreau le pidió a Agustín Tita que se vaya del bloque después de votar a favor de la suspensión de las PASO",
+  "url": "https://www.lalicuadoratdf.com.ar/2026/12/cecilia-moreau-le-pidio-a-agustin-tita-que-se-vaya-del-bloque-despues-de-votar-a-favor-de-la-suspension-de-las-paso/",
+  "publicado": "2026-12-17T14:54:40+00:00",
+  "id": "2377afe7f78dfd87",
+  "titulo_norm": "cecilia moreau le pidió a agustín tita que se vaya del bloque después de votar a favor de la suspensión de las paso",
+  "resumen": "Cecilia Moreau le pidió a Agustín Tita que deje el bloque tras votar a favor de suspender las PASO. La nota presenta un conflicto dentro del bloque del Frente Renovador.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T15:25:46+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
   "tipo": "nota",
