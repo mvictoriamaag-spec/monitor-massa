@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "La Tecla Patagonia",
+  "autor": "La Tecla Patagonia",
+  "tipo": "nota",
+  "titulo": "Massa recibió a Soria y sumó tensión a la interna peronista de Río Negro",
+  "texto": "El encuentro entre el líder del Frente Renovador y el senador nacional se produjo días después de que Pedro Pesatti anunciara su intención de competir por la Gobernación en 2027 con la estructura massista. La posibilidad de un acercamiento entre el vicegobernador y el PJ volvió a quedar sobre la mesa",
+  "url": "https://www.lateclapatagonia.com.ar/102910-massa-recibio-a-soria-y-sumo-tension-a-la-interna-peronista-de-rio-negro",
+  "publicado": "2026-12-17T12:21:03+00:00",
+  "id": "838668eb92f54c0b",
+  "titulo_norm": "massa recibió a soria y sumó tensión a la interna peronista de río negro",
+  "resumen": "Massa recibió al senador Soria días después de que el vicegobernador Pedro Pesatti anunciara su candidatura a la Gobernación rionegrina en 2027 con el massismo. El encuentro suma tensión a la interna peronista de Río Negro.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T12:40:37+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Diario Panorama",
   "autor": "Diario Panorama",
   "tipo": "nota",
