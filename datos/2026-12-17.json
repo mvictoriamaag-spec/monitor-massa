@@ -32,6 +32,22 @@
   "recolectado": "2026-12-17T18:11:31+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "HoyMercedes",
+  "autor": "HoyMercedes",
+  "tipo": "nota",
+  "titulo": "Sabrina Selva cuestionó la suspensión de las PASO: “Perdió la democracia y ganó la especulación política”",
+  "texto": "La diputada nacional mercedina Sabrina Selva criticó la aprobación de la reforma electoral que suspende las elecciones PASO de 2027 y acusó al Gobierno de",
+  "url": "https://www.hoymercedes.com.ar/principal/2026/12/17/sabrina-selva-cuestiono-la-suspension-de-las-paso-perdio-la-democracia-y-gano-la-especulacion-politica/",
+  "publicado": "2026-12-17T17:27:00+00:00",
+  "id": "d2d861efb306e40c",
+  "titulo_norm": "sabrina selva cuestionó la suspensión de las paso perdió la democracia y ganó la especulación política",
+  "resumen": "La diputada nacional Sabrina Selva criticó la reforma electoral que suspende las PASO de 2027 y acusó al Gobierno de especulación política. La nota la presenta como voz opositora dentro del Frente Renovador.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T18:26:24+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
