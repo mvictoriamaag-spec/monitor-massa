@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Sin PASO nacionales en 2027, se tensiona la interna del peronismo bonaerense",
+  "texto": "La suspensión de las Primarias Abiertas Simultáneas Obligatorias para elecciones nacionales impacta en la provincia de Buenos Aires, donde tres sectores pujan por la candidatura presidencial en 2027: Axel Kicillof, Sergio Massa y el kirchnerismo. Leer más",
+  "url": "https://www.perfil.com/politica/sin-paso-nacionales-2027-tensiona-interna-peronismo-bonaerense-aJW9r8K3BEEK",
+  "publicado": "2026-12-17T16:07:09+00:00",
+  "id": "cba83f3f98c7a4eb",
+  "titulo_norm": "sin paso nacionales en 2027 se tensiona la interna del peronismo bonaerense",
+  "resumen": "Nota de Perfil sobre la tensión en el peronismo bonaerense tras la suspensión de las PASO nacionales para 2027. Menciona a Sergio Massa como uno de los tres sectores que pugnan por la candidatura presidencial, junto a Axel Kicillof y el kirchnerismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T16:25:57+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "www.lalicuadoratdf.com.ar",
   "autor": "www.lalicuadoratdf.com.ar",
