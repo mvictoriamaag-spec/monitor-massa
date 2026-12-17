@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Política Argentina",
+  "autor": "Política Argentina",
+  "tipo": "nota",
+  "titulo": "Massa mueve las piezas en Río Negro y busca reconstruir un frente peronista para enfrentar a Weretilneck",
+  "texto": "El líder del Frente Renovador se reunió con Martín Soria para explorar una alianza con el vicegobernador Pedro Pesatti. La iniciativa tomó fuerza tras la renuncia de María Emilia Soria a su candidatura y su acercamiento al gobernador rionegrino.",
+  "url": "https://www.politicargentina.com/notas/202612/77752-massa-mueve-las-piezas-en-rio-negro-y-busca-reconstruir-un-frente-peronista-para-enfrentar-a-weretilneck.html",
+  "publicado": "2026-12-17T20:18:33+00:00",
+  "id": "5fc39946fc339ccf",
+  "titulo_norm": "massa mueve las piezas en río negro y busca reconstruir un frente peronista para enfrentar a weretilneck",
+  "resumen": "Massa se reunió con Martín Soria para explorar una alianza con el vicegobernador rionegrino Pedro Pesatti y reconstruir un frente peronista frente a Weretilneck. Surge tras la renuncia de María Emilia Soria a su candidatura y su acercamiento al gobernador.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T20:26:55+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Codigo Baires",
   "autor": "Codigo Baires",
