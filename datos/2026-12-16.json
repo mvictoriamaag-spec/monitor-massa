@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Encuesta electoral 2027: cuánto miden Milei, Kicillof, Massa y Bullrich rumbo a la Presidencia",
+  "texto": "Un relevamiento nacional de casi 8.000 casos analizó la intención de voto para las próximas elecciones presidenciales. El estudio registró un empate técnico entre Milei y Kicillof en un eventual balotaje, mientras que Córdoba presenta diferencias significativas respecto del promedio nacional.",
+  "url": "https://www.perfil.com/cordoba/encuesta-electoral-2027-cuanto-miden-milei-kicillof-massa-y-bullrich-rumbo-a-la-presidencia-a5l773D4a9XF",
+  "publicado": "2026-12-17T00:34:54+00:00",
+  "id": "1ff24ea67a0b40da",
+  "titulo_norm": "encuesta electoral 2027 cuánto miden milei kicillof massa y bullrich rumbo a la presidencia",
+  "resumen": "Encuesta nacional de casi 8.000 casos sobre intención de voto para las presidenciales de 2027, que mide a Milei, Kicillof, Massa y Bullrich. Registra un empate técnico entre Milei y Kicillof en un eventual balotaje y diferencias de Córdoba respecto del promedio nacional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T03:09:08+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Río Negro",
   "autor": "Río Negro",
