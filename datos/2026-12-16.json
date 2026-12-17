@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Río Negro",
+  "autor": "Río Negro",
+  "tipo": "nota",
+  "titulo": "Sergio Massa recibió a Martín Soria y agitaron el tablero político rionegrino",
+  "texto": "El líder del Frente Renovador y el senador del peronismo de Río Negro se mostraron juntos en medio de los movimientos del PJ de Río Negro.",
+  "url": "https://www.rionegro.com.ar/politica/sergio-massa-recibio-a-martin-soria-y-agitaron-el-tablero-politico-rionegrino-4839578/",
+  "publicado": "2026-12-17T00:18:34+00:00",
+  "id": "37a04144de36a898",
+  "titulo_norm": "sergio massa recibió a martín soria y agitaron el tablero político rionegrino",
+  "resumen": "Sergio Massa, líder del Frente Renovador, recibió al senador rionegrino Martín Soria, en un encuentro que movió el tablero del peronismo de Río Negro en medio de cambios internos del PJ provincial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T00:23:56+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Política Online",
   "autor": "La Política Online",
@@ -62,6 +78,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-16T21:53:28+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "El Suburbano Digital",
+  "autor": "El Suburbano Digital",
+  "tipo": "nota",
+  "titulo": "Luca Bertolotto señaló que \"el que más suma es Massa\"",
+  "texto": "Sin dudarlo, el concejal de Avellaneda, Luca Bertolotto, analizó el rol del Frente Renovador dentro de la interna peronista y cómo ve el armado del Partido Justicialista de cara a las elecciones del 2027. “La intención es que haya una unidad”, afirmó el edil. Y agregó sobre las PASO: “Siguen siendo herramientas políticas pero el […]",
+  "url": "https://elsuburbanodigital.com.ar/luca-bertolotto-senalo-que-el-que-mas-suma-es-massa/",
+  "publicado": "2026-12-16T20:58:32+00:00",
+  "id": "d91c3c7f4ae0f71c",
+  "titulo_norm": "luca bertolotto señaló que el que más suma es massa",
+  "resumen": "El concejal de Avellaneda Luca Bertolotto afirma que Sergio Massa es quien más suma dentro de la interna peronista, analiza el rol del Frente Renovador y pide unidad de cara a 2027, aunque cuestiona la utilidad de las PASO.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T00:23:56+00:00"
  },
  {
   "plataforma": "portal",
