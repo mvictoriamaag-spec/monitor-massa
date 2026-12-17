@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Radio Gabal",
+  "autor": "Radio Gabal",
+  "tipo": "nota",
+  "titulo": "Agustín Massa compró un Fiat 128 y apuesta a correr en la Monomarca en 2027",
+  "texto": "",
+  "url": "https://www.radiogabal.com.ar/index.php/deportes/agustin-massa-compro-un-fiat-128-y-apuesta-a-correr-en-la-monomarca-en-2027",
+  "publicado": "2026-12-17T18:46:14+00:00",
+  "id": "8b0f7ef19148b8d3",
+  "titulo_norm": "agustín massa compró un fiat 128 y apuesta a correr en la monomarca en 2027",
+  "resumen": "Nota sobre Agustín Massa, que compró un Fiat 128 y apunta a correr en la Monomarca en 2027. Se trata de una persona homónima, no del dirigente Sergio Massa ni de otros nombrados del Frente Renovador.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T18:56:38+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Identidad Correntina",
   "autor": "Identidad Correntina",
