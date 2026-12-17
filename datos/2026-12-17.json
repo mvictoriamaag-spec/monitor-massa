@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario Panorama",
+  "autor": "Diario Panorama",
+  "tipo": "nota",
+  "titulo": "\"La idea de Massa para la oposición es hacer una interna, pero se va a organizar por delegados en cada provincia\"",
+  "texto": "Osvaldo Granados analizó en su columna de este jueves para Radio Panorama la estrategia que impulsa el exministro de Economía para ordenar la competencia dentro de la oposición.",
+  "url": "https://www.diariopanorama.com/noticia/576558/idea-massa-para-oposicion-hacer-interna-pero-se-va-organizar-delegados-cada-provincia",
+  "publicado": "2026-12-17T11:23:29+00:00",
+  "id": "cd35b194374ca15b",
+  "titulo_norm": "la idea de massa para la oposición es hacer una interna pero se va a organizar por delegados en cada provincia",
+  "resumen": "Osvaldo Granados, en su columna para Radio Panorama, analiza la estrategia de Sergio Massa, exministro de Economía, para ordenar la competencia interna de la oposición. Según la nota, la idea es una interna organizada por delegados en cada provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T11:40:17+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Bichos de Campo",
   "autor": "Bichos de Campo",
