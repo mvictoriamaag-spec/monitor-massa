@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "Agencia NOVA",
+  "autor": "Agencia NOVA",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con productores en Chacabuco y empezó a mover el tablero del peronismo rumbo a 2027",
+  "texto": "Sergio Massa mantuvo un encuentro con productores agropecuarios y referentes del transporte de cargas en Chacabuco, donde escuchó las preocupaciones de distintos sectores de la actividad económica del interior bonaerense.",
+  "url": "https://www.agencianova.com/nota.asp?n=2026_12_17&id=176738&id_tiponota=4",
+  "publicado": "2026-12-17T13:31:08+00:00",
+  "id": "378d97f808a75566",
+  "titulo_norm": "massa se reunió con productores en chacabuco y empezó a mover el tablero del peronismo rumbo a 2027",
+  "resumen": "Nota de Agencia NOVA sobre un encuentro de Sergio Massa con productores agropecuarios y referentes del transporte de cargas en Chacabuco, donde escuchó preocupaciones del interior bonaerense. Se vincula con su proyección rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T13:40:37+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "La Tecla Patagonia",
   "autor": "La Tecla Patagonia",
   "tipo": "nota",
