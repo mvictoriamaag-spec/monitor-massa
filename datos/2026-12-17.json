@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Codigo Baires",
+  "autor": "Codigo Baires",
+  "tipo": "nota",
+  "titulo": "Reelecciones, rosca y 2027: Kicillof reunió al MDF mientras espera una cumbre con Massa y Máximo",
+  "texto": "El gobernador encabezó un encuentro con Verónica Magario, Carlos Bianco, Gabriel Katopodis y Mariano Cascallares.",
+  "url": "https://www.codigobaires.com.ar/2026-12-17/reelecciones-rosca-legislativa-y-2027-kicillof-reunio-al-mdf-mientras-espera-una-cumbre-con-massa-y-maximo-252458/",
+  "publicado": "2026-12-17T19:42:00+00:00",
+  "id": "69741159256aab20",
+  "titulo_norm": "reelecciones rosca y 2027 kicillof reunió al mdf mientras espera una cumbre con massa y máximo",
+  "resumen": "Kicillof encabezó una reunión del Movimiento Derecho al Futuro con Magario, Bianco, Katopodis y Cascallares, mientras se espera una cumbre con Massa y Máximo sobre reelecciones y 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T20:11:30+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
