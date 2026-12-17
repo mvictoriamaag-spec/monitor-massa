@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Bichos de Campo",
+  "autor": "Bichos de Campo",
+  "tipo": "nota",
+  "titulo": "¡Por fin! El Congreso aprobó una ley de Biocombustibles que eleva el corte de las naftas con bioetanol al 15%, como alguna vez prometieron Mauricio, Massa o Cristina",
+  "texto": "Para entender lo que sucedió con la Ley de Biocombustibles, aprobada esta madrugada en una extensísima sesión de la Cámara",
+  "url": "https://bichosdecampo.com/por-fin-el-congreso-aprobo-una-ley-de-biocombustibles-que-eleva-el-corte-de-las-naftas-con-bioetanol-al-15-como-alguna-vez-prometieron-mauricio-massa-o-cristina/",
+  "publicado": "2026-12-17T10:09:44+00:00",
+  "id": "0fbfd8903843e77b",
+  "titulo_norm": "por fin el congreso aprobó una ley de biocombustibles que eleva el corte de las naftas con bioetanol al 15 como alguna v",
+  "resumen": "Nota sobre la aprobación en el Congreso de la Ley de Biocombustibles, que eleva al 15% el corte de nafta con bioetanol. Recuerda que Massa, junto a Macri y Cristina Fernández, había prometido esa medida en el pasado.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T10:24:55+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
