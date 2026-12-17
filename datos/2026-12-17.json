@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Identidad Correntina",
+  "autor": "Identidad Correntina",
+  "tipo": "nota",
+  "titulo": "Massa impulsa un frente peronista en Río Negro para frenar a Weretilneck",
+  "texto": "Sergio Massa y MartÃ­n Soria avanzan en la construcciÃ³n de un frente peronista con el vicegobernador Pedro Pesatti como pieza clave para disputar poder en RÃ­o Negro. El reacomodamiento del peronismo, las tensiones internas y la irrupciÃ³n libertari...",
+  "url": "https://www.identidadcorrentina.com.ar/noticia/49326_massa-impulsa-un-frente-peronista-en-ro-negro-para-frenar-a-weretilneck.htm",
+  "publicado": "2026-12-17T18:04:06+00:00",
+  "id": "49f61942915af1dd",
+  "titulo_norm": "massa impulsa un frente peronista en río negro para frenar a weretilneck",
+  "resumen": "Sergio Massa y Martín Soria impulsan un frente peronista en Río Negro, con el vicegobernador Pedro Pesatti como pieza clave para disputar el poder al oficialismo de Weretilneck. La nota marca tensiones internas y la irrupción libertaria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T18:11:31+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "InfoPlatense",
+  "autor": "InfoPlatense",
+  "tipo": "nota",
+  "titulo": "Tomar mate al manejar no está prohibido, aclaró Marinucci tras la polémica por los drones en las rutas",
+  "texto": "Tomar mate al manejar no está prohibido, aclaró Martín Marinucci. Los drones con IA en las rutas bonaerenses van a controlar distracciones, celular y cinturón",
+  "url": "https://www.infoplatense.com.ar/tomar-mate-al-manejar-no-esta-prohibido-aclaro-marinucci-tras-la-polemica-por-los-drones-en-las-rutas/",
+  "publicado": "2026-12-17T17:51:50+00:00",
+  "id": "7739eb6477600f0f",
+  "titulo_norm": "tomar mate al manejar no está prohibido aclaró marinucci tras la polémica por los drones en las rutas",
+  "resumen": "Martín Marinucci aclaró que tomar mate al manejar no está prohibido, tras la polémica por los drones con IA en las rutas bonaerenses. Los drones controlarán distracciones, uso del celular y uso del cinturón.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T18:11:31+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
