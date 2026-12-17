@@ -1,6 +1,23 @@
 [
  {
   "plataforma": "instagram",
+  "alcance": "nacional",
+  "fuente": "Radio 10 (@radio10)",
+  "autor": "Radio 10",
+  "tipo": "post",
+  "titulo": "",
+  "texto": "🗨️ \"Con esta reforma pierde la democracia: le sacaron a los argentinos una herramienta para elegir candidatos\"\n\n🗣️ Cecilia Moreau, diputada nacional, habló con @juaniamorin y equipo sobre la suspensión de las PASO para 2027, impulsada por el Gobierno de Javier Milei. Cuestionó la iniciativa y afirmó: \"Con esto gana la especulación política\".\n\n📌 Además, sostuvo que la ley busca \"romper el peronismo\" y que responde a \"un capricho de sectores del Gobierno para jubilar a Bullrich en el Senado\".\n\n#UnDíaPerfecto",
+  "url": "https://www.instagram.com/p/DhBp29PkwwI/",
+  "publicado": "2026-12-16T22:15:42+00:00",
+  "id": "fe2e5ffc5f695a13",
+  "titulo_norm": "",
+  "resumen": "Cecilia Moreau, diputada nacional, cuestiona la suspensión de las PASO para 2027 impulsada por el Gobierno de Milei. Afirma que 'gana la especulación política' y sostiene que la ley busca romper el peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T14:07:17+00:00"
+ },
+ {
+  "plataforma": "instagram",
   "alcance": "interior",
   "fuente": "Diario RÍO NEGRO (@rionegrocomar)",
   "autor": "Diario RÍO NEGRO",
