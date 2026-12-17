@@ -32,6 +32,22 @@
   "recolectado": "2026-12-16T23:53:50+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Primera Página",
+  "autor": "Primera Página",
+  "tipo": "nota",
+  "titulo": "Uñac dice que con Massa se crecía más: qué muestra el PBI bajo Milei",
+  "texto": "El INDEC confirmó dos trimestres seguidos de caída. La inversión fija retrocedió 11,3% interanual y el acumulado anual todavía es positivo.",
+  "url": "https://primerapagina.info/politica/unac-dice-que-con-massa-se-crecia-mas--que-muestra-el-pbi-bajo-milei_a6b22d12bd642ae6fefdac7ad",
+  "publicado": "2026-12-16T22:20:25+00:00",
+  "id": "d12c36f2eb164f9d",
+  "titulo_norm": "uñac dice que con massa se crecía más qué muestra el pbi bajo milei",
+  "resumen": "Uñac critica al gobierno de Milei al afirmar que con Massa se crecía más. La nota informa que el INDEC confirmó dos trimestres seguidos de caída del PBI y que la inversión fija cayó 11,3% interanual.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T02:09:03+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
