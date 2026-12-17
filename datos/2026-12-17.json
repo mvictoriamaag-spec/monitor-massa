@@ -65,6 +65,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Económicas Bariloche",
+  "autor": "Económicas Bariloche",
+  "tipo": "nota",
+  "titulo": "Massa mueve piezas en Río Negro para un frente con Pesatti como candidato",
+  "texto": "El líder del Frente Renovador recibió primero a la exsenadora Silvina García Larraburu y luego a Martín Soria. El vicegobernador ya anunció que quiere competir por la gobernación en 2027.",
+  "url": "https://www.economicasbariloche.com.ar/noticias/2026/12/17/31924-massa-mueve-piezas-en-rio-negro-para-un-frente-con-pesatti-como-candidato",
+  "publicado": "2026-12-17T13:11:01+00:00",
+  "id": "9845bea47936031b",
+  "titulo_norm": "massa mueve piezas en río negro para un frente con pesatti como candidato",
+  "resumen": "Massa recibió en Río Negro a la exsenadora Silvina García Larraburu y a Martín Soria para armar un frente político. El vicegobernador Pesatti anunció que buscará la gobernación en 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T16:11:14+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "diariolavanguardia.com",
   "autor": "diariolavanguardia.com",
   "tipo": "nota",
