@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "TUDN",
+  "autor": "TUDN",
+  "tipo": "nota",
+  "titulo": "La historia de Jimena López, defensa del Tri Femenil",
+  "texto": "La jugadora se siente bendecida de representar a México en el Preolímpico.",
+  "url": "https://www.tudn.com/embed/futbol/la-historia-de-jimena-lopez-defensa-del-tri-femenil-video",
+  "publicado": "2026-12-17T02:29:28+00:00",
+  "id": "81bf339505b6c23f",
+  "titulo_norm": "la historia de jimena lópez defensa del tri femenil",
+  "resumen": "Nota de TUDN sobre Jimena López, defensa de la selección femenina de fútbol de México (Tri Femenil), que se siente bendecida de representar al país en el Preolímpico. No se refiere a la dirigente del Frente Renovador.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T15:55:42+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
