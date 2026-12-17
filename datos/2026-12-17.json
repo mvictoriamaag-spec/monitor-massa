@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "El Argentino Diario",
+  "autor": "El Argentino Diario",
+  "tipo": "nota",
+  "titulo": "Berni respaldó a Massa y acusó a Kicillof de hacerse la víctima",
+  "texto": "El senador bonaerense dijo que el gobernador paga para que lo presenten como candidato y eligió al exministro.",
+  "url": "https://elargentino.com.ar/politica/17/12/2026/berni-respaldo-a-massa-y-acuso-a-kicillof-de-hacerse-la-victima/",
+  "publicado": "2026-12-17T21:38:29+00:00",
+  "id": "e893779b6de64494",
+  "titulo_norm": "berni respaldó a massa y acusó a kicillof de hacerse la víctima",
+  "resumen": "El senador bonaerense Sergio Berni respaldó a Sergio Massa y acusó a Axel Kicillof de hacerse la víctima. Según la nota, Berni sostuvo que el gobernador paga para que lo presenten como candidato y que eligió al exministro.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T21:56:43+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
