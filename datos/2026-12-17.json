@@ -16,6 +16,22 @@
   "recolectado": "2026-12-17T10:24:55+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Diario Neuquino",
+  "autor": "Diario Neuquino",
+  "tipo": "nota",
+  "titulo": "Massa se reunió con Martín Soria en medio de las negociaciones por la candidatura a gobernador de Río Negro",
+  "texto": "El líder del Frente Renovador recibió al senador nacional rionegrino mientras el Partido Justicialista busca un candidato tras la renuncia de María Emilia Soria. El encuentro se produjo después de que el vicegobernador Pedro Pesatti anunciara su intención de competir por la gobernación con la estructura partidaria del massismo. El titular del Frente […]",
+  "url": "https://diarioneuquino.com.ar/massa-se-reunio-con-martin-soria-en-medio-de-las-negociaciones-por-la-candidatura-a-gobernador-de-rio-negro/",
+  "publicado": "2026-12-17T09:58:51+00:00",
+  "id": "97edf24a5c52d343",
+  "titulo_norm": "massa se reunió con martín soria en medio de las negociaciones por la candidatura a gobernador de río negro",
+  "resumen": "Massa se reunió con el senador rionegrino Martín Soria en plena negociación del PJ por la candidatura a gobernador de Río Negro, tras la renuncia de María Emilia Soria. Pedro Pesatti anunció su intención de competir por la gobernación con la estructura del massismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T11:25:24+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
