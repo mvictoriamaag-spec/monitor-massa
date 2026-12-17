@@ -16,6 +16,22 @@
   "recolectado": "2026-12-17T13:55:32+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Primer Plano Online",
+  "autor": "Primer Plano Online",
+  "tipo": "nota",
+  "titulo": "Marinucci aclaró que tomar mates al manejar no está prohibido: “lo que hay que evitar es la distracción”",
+  "texto": "El ministro de Transporte dio especificaciones sobre la incorporación de tecnología para el verano en las rutas bonaerenses.",
+  "url": "https://primerplanoonline.com.ar/marinucci-aclaro-que-tomar-mates-al-manejar-no-esta-prohibido-lo-que-hay-que-evitar-es-la-distraccion/",
+  "publicado": "2026-12-17T13:33:18+00:00",
+  "id": "8eecc637d4b29703",
+  "titulo_norm": "marinucci aclaró que tomar mates al manejar no está prohibido lo que hay que evitar es la distracción",
+  "resumen": "Martín Marinucci, ministro de Transporte bonaerense, aclaró que tomar mate al manejar no está prohibido, aunque hay que evitar la distracción. También dio especificaciones sobre la incorporación de tecnología para el verano en las rutas de la provincia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T14:08:11+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Agencia NOVA",
   "autor": "Agencia NOVA",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-17T13:40:37+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "diariolavanguardia.com",
+  "autor": "diariolavanguardia.com",
+  "tipo": "nota",
+  "titulo": "Marinucci reunió al Frente Renovador en Balcarce y analizó una agenda de trabajo local",
+  "texto": "Marinucci reunió al Frente Renovador en Balcarce y analizó una agenda de trabajo local - El ministro de Transporte de la Provincia visitó este viernes la ciudad y mantuvo un encuentro con dirigentes locales del espacio. Participaron el concejal Andrés Lombardini y Jorge Guzmán, de Lealtad y Lucha. La reunión estuvo centrada en temas de la comunidad y proyectos que el sector busca impulsar. | Diario La Vanguardia",
+  "url": "https://www.diariolavanguardia.com/noticias/44699-marinucci-reu",
+  "publicado": "2026-12-17T12:54:59+00:00",
+  "id": "773aceebdd4c5d81",
+  "titulo_norm": "marinucci reunió al frente renovador en balcarce y analizó una agenda de trabajo local",
+  "resumen": "Martín Marinucci, ministro de Transporte bonaerense, visitó Balcarce y se reunió con dirigentes locales del Frente Renovador, entre ellos el concejal Andrés Lombardini y Jorge Guzmán, para analizar una agenda de trabajo local y proyectos comunitarios.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T14:08:11+00:00"
  },
  {
   "plataforma": "interior",
