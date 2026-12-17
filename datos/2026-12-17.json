@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "El día después de las PASO: cómo se reordena la interna del peronismo",
+  "texto": "Tras la sanción definitiva de la reforma electoral, los distintos sectores del peronismo deberán acordar cómo resolver las candidaturas de 2027. La hipótesis del Frente Renovador, la disputa por la sucesión bonaerense y el pedido del entorno de Máximo Kirchner.",
+  "url": "https://www.cronista.com/economia-politica/el-dia-despues-de-las-paso-como-se-reordena-la-interna-del-peronismo/",
+  "publicado": "2026-12-17T21:04:43+00:00",
+  "id": "21d2f84a6193a9a4",
+  "titulo_norm": "el día después de las paso cómo se reordena la interna del peronismo",
+  "resumen": "Análisis de cómo se reordena la interna del peronismo tras la sanción de la reforma electoral, de cara a las candidaturas de 2027. Menciona la hipótesis del Frente Renovador, la disputa por la sucesión bonaerense y un pedido del entorno de Máximo Kirchner.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T21:11:31+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Política Argentina",
   "autor": "Política Argentina",
   "tipo": "nota",
