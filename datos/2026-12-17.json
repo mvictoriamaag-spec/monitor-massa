@@ -16,6 +16,38 @@
   "recolectado": "2026-12-17T18:56:38+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Infobonaerenses",
+  "autor": "Infobonaerenses",
+  "tipo": "nota",
+  "titulo": "Mate al volante: Marinucci aclaró que no está prohibido en las rutas bonaerenses",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDlCcWloaGRhNk9sVkhhbW9Lb1ZWYlJhbFpZZjVXVlcxNWxlRkN1VHBob0Q5Nk1ZcWxzZVZYblRSZXBwRWRBVGpkaWlYM00xdFdQb3dqQmFfcDMxMnFXWEVPOEtyWXNRTm03S2tqQjd4SkZ2UzNPbTFsVG84eGhHMjNnWE84NnJGbjlUVldJQVFaNWtUcURRY1k2cHlIeGRzRmtXRGdvRlhCUXlGZlIyQlJ6MTQ1VEFzTkhwcTlBZw?oc=5",
+  "publicado": "2026-12-17T18:22:57+00:00",
+  "id": "985919289e16a8fd",
+  "titulo_norm": "mate al volante marinucci aclaró que no está prohibido en las rutas bonaerenses",
+  "resumen": "Martín Marinucci aclaró que no está prohibido tomar mate al volante en las rutas bonaerenses.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T19:11:18+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Codigo Baires",
+  "autor": "Codigo Baires",
+  "tipo": "nota",
+  "titulo": "Marinucci aclaró si está prohibido tomar mate al volante y qué controlarán los drones con IA",
+  "texto": "El ministro de Transporte, Martín Marinucci, explicó la Ley Nacional de Tránsito y advirtió que las nuevas herramientas de fiscalización apuntan a detectar distracciones y conductas que ponen en...",
+  "url": "https://www.codigobaires.com.ar/2026-12-17/se-puede-tomar-mate-al-volante-en-las-rutas-bonaerenses-252453/",
+  "publicado": "2026-12-17T18:15:00+00:00",
+  "id": "966d0ba6f4f42634",
+  "titulo_norm": "marinucci aclaró si está prohibido tomar mate al volante y qué controlarán los drones con ia",
+  "resumen": "El ministro de Transporte Martín Marinucci explicó la Ley Nacional de Tránsito y advirtió que los drones con IA apuntan a detectar distracciones y conductas de riesgo al volante. Aclaró también si tomar mate al volante está prohibido.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T19:11:18+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Identidad Correntina",
   "autor": "Identidad Correntina",
@@ -62,6 +94,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-17T18:26:24+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Provincia Noticias",
+  "autor": "Provincia Noticias",
+  "tipo": "nota",
+  "titulo": "Sin PASO, el Frente Renovador reclama diálogo y organización en el peronismo",
+  "texto": "",
+  "url": "https://provincianoticias.com.ar/nota/23186/sin-paso-el-frente-renovador-reclama-dialogo-y-organizacion-en-el-peronismo/",
+  "publicado": "2026-12-17T17:15:00+00:00",
+  "id": "529937716bd1fab3",
+  "titulo_norm": "sin paso el frente renovador reclama diálogo y organización en el peronismo",
+  "resumen": "El Frente Renovador reclama diálogo y organización dentro del peronismo ante la ausencia de elecciones primarias (PASO).",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-17T19:11:18+00:00"
  },
  {
   "plataforma": "nacional",
