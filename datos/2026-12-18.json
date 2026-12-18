@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Foro3D",
+  "autor": "Foro3D",
+  "tipo": "nota",
+  "titulo": "La Spezia participa en Massa en una jornada sobre la Pace di Dante del 1306",
+  "texto": "El Archivio di Stato della Spezia participa el 18 de diciembre en Massa en la II tornata di studi sobre la Pace di Dante del 1306, el acta de paz entre los Malaspina y el obispo de Luni mediada por Alighieri.",
+  "url": "https://foro3d.com/2026/diciembre/la-spezia-participa-en-massa-en-una-jornada-sobre-la-pace-di-dante-del.html",
+  "publicado": "2026-12-18T10:00:00+00:00",
+  "id": "773080d0b506ce41",
+  "titulo_norm": "la spezia participa en massa en una jornada sobre la pace di dante del 1306",
+  "resumen": "Evento de estudios en la ciudad italiana de Massa, con participación del Archivio di Stato de La Spezia, sobre la Pace di Dante de 1306 entre los Malaspina y el obispo de Luni. Massa es un topónimo italiano, no Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T12:43:46+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "diariolavanguardia.com",
   "autor": "diariolavanguardia.com",
   "tipo": "nota",
