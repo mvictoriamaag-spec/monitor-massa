@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "Amigo de Kast, empresario, religioso y autor de una foto polémica: quién es el elegido para la embajada en Chile",
+  "texto": "Jorge O’ Reilly tuvo un pasado por la función pública con Sergio Massa; fue protagonista de un conflicto con Bergoglio; es la apuesta del oficialismo para reconstruir una relación sensible",
+  "url": "https://www.lanacion.com.ar/politica/amigo-de-kast-empresario-religioso-y-autor-de-una-foto-polemica-quien-es-el-elegido-para-la-embajada-nid18122026/",
+  "publicado": "2026-12-18T23:27:19+00:00",
+  "id": "880d607b995f4773",
+  "titulo_norm": "amigo de kast empresario religioso y autor de una foto polémica quién es el elegido para la embajada en chile",
+  "resumen": "La Nación presenta a Jorge O’Reilly, elegido por el oficialismo para la embajada en Chile, por su amistad con Kast y su pasado en la función pública con Sergio Massa. También menciona un conflicto con Bergoglio y una foto polémica.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T23:40:49+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "C5N",
   "autor": "C5N",
   "tipo": "nota",
