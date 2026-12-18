@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "NorteOnline",
+  "autor": "NorteOnline",
+  "tipo": "nota",
+  "titulo": "PBA: Massa busca reunir a Kicillof y Máximo Kirchner antes de fin de año",
+  "texto": "",
+  "url": "https://norteonline.com.ar/pba-cumbre-massa-kicillof-maximo-kirchner/",
+  "publicado": "2026-12-18T01:48:20+00:00",
+  "id": "67b4969fc1a9ec2c",
+  "titulo_norm": "pba massa busca reunir a kicillof y máximo kirchner antes de fin de año",
+  "resumen": "Nota de NorteOnline que informa que Sergio Massa busca reunir a Axel Kicillof y Máximo Kirchner antes de fin de año, en el marco de la política bonaerense.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T10:28:52+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Bariloche Digital",
   "autor": "Bariloche Digital",
   "tipo": "nota",
