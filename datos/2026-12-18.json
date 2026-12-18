@@ -1,0 +1,50 @@
+[
+ {
+  "plataforma": "portal",
+  "fuente": "Medios del Aire",
+  "autor": "Medios del Aire",
+  "tipo": "nota",
+  "titulo": "EL FMI LE ADVIRTIÓ A MILEI QUE NO HAGA LA JUGADA QUE HIZO MASSA, DE RECOMPRAR BONOS",
+  "texto": "",
+  "url": "https://www.mediosdelaire.com.ar/d/noticias/el-fmi-le-advirtio-a-milei-que-no-haga-la-jugada-que-hizo-massa-de-recomprar-bonos-22835/",
+  "publicado": "2026-12-18T03:23:39+00:00",
+  "id": "6cadf09103292858",
+  "titulo_norm": "el fmi le advirtió a milei que no haga la jugada que hizo massa de recomprar bonos",
+  "resumen": "Una nota advierte que el FMI le pediría a Milei que no repita la jugada de recompra de bonos que realizó Sergio Massa durante su gestión en Economía.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T03:27:38+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Parlamentario",
+  "autor": "Parlamentario",
+  "tipo": "nota",
+  "titulo": "Germán Martínez destacó el papel de Massa en la defensa de las PASO y llamó a fortalecer la unidad del peronismo",
+  "texto": "Germán Martínez destacó el trabajo de Sergio Massa para defender las PASO y pidió mantener la unidad del peronismo de cara a las elecciones de 2027.",
+  "url": "https://www.parlamentario.com/2026/12/18/german-martinez-destaco-el-papel-de-massa-en-la-defensa-de-las-paso-y-llamo-a-fortalecer-la-unidad-del-peronismo/",
+  "publicado": "2026-12-18T03:19:35+00:00",
+  "id": "158e4487183d4e59",
+  "titulo_norm": "germán martínez destacó el papel de massa en la defensa de las paso y llamó a fortalecer la unidad del peronismo",
+  "resumen": "Germán Martínez destaca el trabajo de Sergio Massa en la defensa de las PASO y pide mantener la unidad del peronismo de cara a las elecciones de 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T03:27:38+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "La Licuadora",
+  "autor": "La Licuadora",
+  "tipo": "nota",
+  "titulo": "Video: Cecilia Moreau estalló contra Agustín Tita: fue el único diputado de Unión por la Patria que votó a favor de Milei",
+  "texto": "Video: Cecilia Moreau estalló contra Agustín Tita: fue el único diputado de Unión por la Patria que votó a favor de Milei",
+  "url": "https://www.lalicuadoratdf.com.ar/2026/12/video-cecilia-moreau-estallo-contra-agustin-tita-fue-el-unico-diputado-de-union-por-la-patria-que-voto-a-favor-de-milei/",
+  "publicado": "2026-12-18T03:03:53+00:00",
+  "id": "1732923b3e7a0ff0",
+  "titulo_norm": "video cecilia moreau estalló contra agustín tita fue el único diputado de unión por la patria que votó a favor de milei",
+  "resumen": "Cecilia Moreau cuestiona con dureza al diputado Agustín Tita por ser el único legislador de Unión por la Patria que votó a favor de Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T03:27:38+00:00"
+ }
+]

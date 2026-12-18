@@ -177,6 +177,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Letra Chica",
+  "autor": "La Letra Chica",
+  "tipo": "nota",
+  "titulo": "El massismo pidió priorizar los consensos y la agenda económica por encima de las disputas internas",
+  "texto": "",
+  "url": "https://laletrachica.com.ar/nota/27171/el-massismo-pidio-priorizar-los-consensos-y-la-agenda-economica-por-encima-de-las-disputas-internas/",
+  "publicado": "2026-12-17T19:22:37+00:00",
+  "id": "350ca5cf2a9dd12f",
+  "titulo_norm": "el massismo pidió priorizar los consensos y la agenda económica por encima de las disputas internas",
+  "resumen": "El massismo plantea priorizar los consensos y la agenda económica por encima de las disputas internas dentro del espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T03:27:38+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Radio Gabal",
   "autor": "Radio Gabal",
   "tipo": "nota",
