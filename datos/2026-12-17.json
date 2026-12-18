@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Bariloche Digital",
+  "autor": "Bariloche Digital",
+  "tipo": "nota",
+  "titulo": "MASSA SE REUNIÓ CON SORIA Y HABLAN DE UN FRENTE CON PEDRO PESATTI",
+  "texto": "La hermana del senador cerró con el gobernador, pero exploran un frente peronista. El ex PRO Tortoriello se lanza con o sin los libertarios y busca darse un es",
+  "url": "https://barilochedigital.com/massa-se-reunio-con-soria-y-hablan-de-un-frente-con-pedro-pesatti/",
+  "publicado": "2026-12-18T01:04:17+00:00",
+  "id": "bb8ac256b20ea894",
+  "titulo_norm": "massa se reunió con soria y hablan de un frente con pedro pesatti",
+  "resumen": "Nota sobre una reunión de Sergio Massa con Soria, con quien se evalúa un frente con Pedro Pesatti dentro del peronismo. También menciona que el ex PRO Tortoriello se lanzaría con o sin los libertarios.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T01:12:17+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
