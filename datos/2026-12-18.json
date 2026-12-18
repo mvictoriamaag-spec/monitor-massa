@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "C5N",
+  "autor": "C5N",
+  "tipo": "nota",
+  "titulo": "\"Dejá de asustar a la gente\": el archivo que condena a Javier Milei tras el salto del desempleo",
+  "texto": "Tras conocerse que la desocupación subió al 8,3 %, se viralizó el cruce entre Sergio Massa y Javier Milei en el debate de 2023 por el empleo.",
+  "url": "https://www.c5n.com/politica/deja-asustar-la-gente-el-archivo-que-condena-javier-milei-el-salto-del-desempleo-n257513",
+  "publicado": "2026-12-18T23:06:00+00:00",
+  "id": "db768f4c6646c541",
+  "titulo_norm": "dejá de asustar a la gente el archivo que condena a javier milei tras el salto del desempleo",
+  "resumen": "Tras conocerse que la desocupación subió al 8,3 %, esta nota recupera el cruce de 2023 entre Sergio Massa y Javier Milei sobre empleo en el debate presidencial, que volvió a viralizarse.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T23:15:36+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Venado 24",
+  "autor": "Venado 24",
+  "tipo": "nota",
+  "titulo": "Entre “El Gran Salto hacia Adelante” Libertario y el Soviet de La Matanza: el “Realismo Massa”.",
+  "texto": "“Desregular no es abrir la puerta al caos; es cerrar la puerta a la arbitrariedad.” Dijo en cierto momento el ministro de Transformación del Estado, Federico Sturzenegger, autor del Ultra Decreto de Necesidad y Urgencia 70/2023, i.e. sus alberdianamente llamadas “Bases para la Reconstrucción de la Economía Argentina”. A veces, la ideología se reproduce utilizando la verdad o fragmentos de ella. Quién duda de que el nuestro es un país lleno de regulaciones absurdas, que...",
+  "url": "https://www.venado24.com.ar/columnas/c111-tomas-lueders/entre-el-gran-salto-hacia-adelante-libertario-y-el-soviet-de-la-matanza-el-realismo-massa/",
+  "publicado": "2026-12-18T23:02:56+00:00",
+  "id": "4bf4de8f8addcd94",
+  "titulo_norm": "entre el gran salto hacia adelante libertario y el soviet de la matanza el realismo massa",
+  "resumen": "Columna de opinión que contrapone el programa libertario al \"Realismo Massa\" y al \"Soviet de La Matanza\", tomando como punto de partida una cita del ministro Federico Sturzenegger sobre desregulación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T23:15:36+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
