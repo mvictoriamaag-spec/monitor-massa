@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "elmundodeberisso",
+  "autor": "elmundodeberisso",
+  "tipo": "nota",
+  "titulo": "Entrega de diplomas en Escuela de Oficios del Frente Renovador",
+  "texto": "Este viernes desde las 18:00 se llevará a cabo en la sede de Montevideo 1547 (entre 17 y 18) el acto de entrega de diplomas de la Escuela de Oficios impulsada por el ex-concejal Agustín Celi desde el Frente Renovador Berisso.",
+  "url": "https://elmundodeberisso.com.ar/2026/12/18/entrega-de-diplomas-en-escuela-de-oficios-del-frente-renovador/",
+  "publicado": "2026-12-18T16:44:16+00:00",
+  "id": "e026d23fa154658e",
+  "titulo_norm": "entrega de diplomas en escuela de oficios del frente renovador",
+  "resumen": "Anuncio de la entrega de diplomas de la Escuela de Oficios impulsada por el ex concejal Agustín Celi desde el Frente Renovador Berisso, este viernes a las 18:00 en Montevideo 1547. Es una actividad partidaria local, sin mención directa a Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T17:29:47+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Aire de Santa Fe",
   "autor": "Aire de Santa Fe",
