@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Sebastian Galmarini cuestionó la reforma electoral aprobada por el Gobierno",
+  "texto": "En un mensaje en X, el dirigente cuestionó la suspensión de las PASO y afirmó que el cambio en la Boleta Única busca favorecer a candidatos de La Libertad Avanza.",
+  "url": "https://elintransigente.com/2026/12/17/sebastian-galmarini-cuestiono-reforma-electoral-aprobada-gobierno/",
+  "publicado": "2026-12-17T23:34:38+00:00",
+  "id": "466f20b80c75ceb4",
+  "titulo_norm": "sebastian galmarini cuestionó la reforma electoral aprobada por el gobierno",
+  "resumen": "Sebastián Galmarini, dirigente del Frente Renovador, cuestionó en X la reforma electoral aprobada por el Gobierno. Criticó la suspensión de las PASO y sostuvo que el cambio en la Boleta Única favorece a La Libertad Avanza.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T00:11:58+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Argentino Diario",
   "autor": "El Argentino Diario",
