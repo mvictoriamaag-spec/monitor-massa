@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Voz de Tandil",
+  "autor": "La Voz de Tandil",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador de Tandil despidió el año con un brindis junto a compañeros y amigos",
+  "texto": "",
+  "url": "https://www.lavozdetandil.com.ar/nota-el-frente-renovador-de-tandil-despidio-el-ano-con-un-brindis-junto-a-companeros-y-amigos-127271",
+  "publicado": "2026-12-18T19:08:44+00:00",
+  "id": "604d15ac9205668a",
+  "titulo_norm": "el frente renovador de tandil despidió el año con un brindis junto a compañeros y amigos",
+  "resumen": "El Frente Renovador de Tandil cerró el año con un brindis junto a militantes y amigos. Es una nota social de la agrupación local, sin críticas ni anuncios políticos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T20:30:22+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Formula Live Pulse",
   "autor": "Formula Live Pulse",
   "tipo": "nota",
