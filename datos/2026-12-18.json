@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Marinucci aclaró que tomar mate al volante no está prohibido: qué conductas pueden generar multas en las rutas bonaerenses",
+  "texto": "La llegada de los drones con inteligencia artificial a las rutas bonaerenses generó dudas y cuestionamientos entre los automovilistas, en especial por los controles sobre las distracciones al volante. En ese contexto, el ministro de Transporte provincial, Martín Marinucci, salió a despejar una de las principales controversias: tomar mate o beber una gaseosa mientras se … Continuar leyendo \"Marinucci aclaró que tomar mate al volante no está prohibido: qué conductas pueden generar multas en las rutas bonaerenses\"",
+  "url": "https://www.lanoticiaweb.com.ar/marinucci-aclaro-que-tomar-mate-al-volante-no-esta-prohibido-que-conductas-pueden-generar-multas-en-las-rutas-bonaerenses/",
+  "publicado": "2026-12-18T20:12:38+00:00",
+  "id": "4f12fdb3a5f4d55a",
+  "titulo_norm": "marinucci aclaró que tomar mate al volante no está prohibido qué conductas pueden generar multas en las rutas bonaerense",
+  "resumen": "El ministro de Transporte bonaerense, Martín Marinucci, aclaró que tomar mate o beber una gaseosa al volante no está prohibido. Explicó qué conductas pueden generar multas en las rutas provinciales, en el marco de los controles con drones con inteligencia artificial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T21:00:28+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "0223 (Mar del Plata)",
   "autor": "0223 (Mar del Plata)",
