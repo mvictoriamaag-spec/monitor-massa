@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Aire de Santa Fe",
+  "autor": "Aire de Santa Fe",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano entregó 1.170 diplomas y 200 certificados universitarios de la escuela de oficios en Rosario",
+  "texto": "La Escuela de Oficios “La Santa Fe que viene” alcanzó 18 localidades del departamento Rosario, con 682 personas que incorporaron nuevas herramientas de formación laboral.",
+  "url": "https://www.airedesantafe.com.ar/politica/diego-giuliano-entrego-1170-diplomas-y-200-certificados-universitarios-la-escuela-oficios-rosario-n680614",
+  "publicado": "2026-12-18T16:32:00+00:00",
+  "id": "1734af0484feca14",
+  "titulo_norm": "diego giuliano entregó 1 170 diplomas y 200 certificados universitarios de la escuela de oficios en rosario",
+  "resumen": "Diego Giuliano entregó 1.170 diplomas y 200 certificados universitarios de la Escuela de Oficios \"La Santa Fe que viene\" en Rosario. La iniciativa llegó a 18 localidades del departamento y capacitó a 682 personas en nuevas herramientas laborales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T16:44:43+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
@@ -158,5 +174,21 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-18T03:27:38+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Provincia Noticias",
+  "autor": "Provincia Noticias",
+  "tipo": "nota",
+  "titulo": "Y si “Cristina-Massa” como fórmula para la gobernación bonaerense: ¿Qué hay de cierto?",
+  "texto": "",
+  "url": "https://provincianoticias.com.ar/amp/23193/y-si-cristina-massa-como-formula-para-la-gobernacion-bonaerense-que-hay-de-cierto/",
+  "publicado": "2026-12-18T03:00:00+00:00",
+  "id": "fb5163ec4994c70f",
+  "titulo_norm": "y si cristina massa como fórmula para la gobernación bonaerense qué hay de cierto",
+  "resumen": "Provincia Noticias analiza la posibilidad de una fórmula \"Cristina-Massa\" para la gobernación bonaerense y si esa versión tiene fundamentos. Massa aparece como posible candidato en una especulación electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T16:44:43+00:00"
  }
 ]
