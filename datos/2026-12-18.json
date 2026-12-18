@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Presidente de Diputados bonaerense explica por qué a Kicillof le aprobaron el presupuesto pero no el endeudamiento",
+  "texto": "Alexis Guerrera explicó por qué el oficialismo consiguió aprobar el presupuesto de Kicillof, pero no reunió los dos tercios necesarios para autorizar el endeudamiento. Además, habló de las PASO y el rol de Massa. Leer más",
+  "url": "https://www.perfil.com/modo-fontevecchia/presidente-de-diputados-bonaerense-explica-por-que-a-kicillof-le-aprobaron-el-presupuesto-pero-no-el-endeudamiento-aNrRR7s0yxlT",
+  "publicado": "2026-12-18T19:31:06+00:00",
+  "id": "1464539b04e6285b",
+  "titulo_norm": "presidente de diputados bonaerense explica por qué a kicillof le aprobaron el presupuesto pero no el endeudamiento",
+  "resumen": "Alexis Guerrera explica por qué el oficialismo aprobó el presupuesto de Kicillof pero no logró los dos tercios para autorizar el endeudamiento. También habla de las PASO y del rol de Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T19:45:07+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Formula Live Pulse",
   "autor": "Formula Live Pulse",
