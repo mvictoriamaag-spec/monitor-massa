@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Diario Uno Santa Fe",
+  "autor": "Diario Uno Santa Fe",
+  "tipo": "nota",
+  "titulo": "Marinucci palpitó la final ante Colón: \"También sufren cuando los atacás\"",
+  "texto": "Leonardo Marinucci palpitó la revancha de este sábado en el Abel Sastre y destacó la fortaleza que construyó Deportivo Madryn para llegar al duelo ante Colón",
+  "url": "https://www.unosantafe.com.ar/colon/marinucci-palpito-la-final-colon-tambien-sufren-cuando-los-atacas-n10298264.html",
+  "publicado": "2026-12-18T12:30:39+00:00",
+  "id": "5d1b04cabe5e69b6",
+  "titulo_norm": "marinucci palpitó la final ante colón también sufren cuando los atacás",
+  "resumen": "Leonardo Marinucci, entrenador de Deportivo Madryn, habla antes de la revancha ante Colón y destaca la fortaleza de su equipo. No se refiere al dirigente Martín Marinucci.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T13:13:53+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Alternativa en Papel",
   "autor": "Alternativa en Papel",
   "tipo": "nota",
