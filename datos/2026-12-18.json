@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Victoria Tolosa Paz saldrá a recorrer la Provincia de Buenos Aires tras el video de Grabois",
+  "texto": "La diputada nacional iniciará su campaña para gobernadora en la Quinta Sección electoral, en el municipio de Chascomús, que conduce el massista Javier Gastón. El Peronismo Federal apuesta a su excelente rendimiento en las encuestas. Leer más",
+  "url": "https://www.perfil.com/politica/victoria-tolosa-paz-saldra-a-recorrer-la-provincia-de-buenos-aires-tras-el-video-de-grabois-a06IH1b1820t",
+  "publicado": "2026-12-18T16:18:06+00:00",
+  "id": "33c25050addf7170",
+  "titulo_norm": "victoria tolosa paz saldrá a recorrer la provincia de buenos aires tras el video de grabois",
+  "resumen": "Victoria Tolosa Paz, diputada nacional, inicia su campaña para la gobernación bonaerense en la Quinta Sección, en Chascomús, municipio que conduce el massista Javier Gastón. El Peronismo Federal confía en su buen rendimiento en las encuestas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T16:27:00+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "El Eco",
+  "autor": "El Eco",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador de Tandil realizó un brindis y balance del año",
+  "texto": "Noticias del cuarto diario más antiguo de Argentina, desde Tandil. Información confiable, objetiva y fehaciente, las 24 horas, todos los días.",
+  "url": "https://www.eleco.com.ar/politica/el-frente-renovador-de-tandil-realizo-un-brindis-y-balance-del-ano",
+  "publicado": "2026-12-18T15:55:42+00:00",
+  "id": "5ac4e8232723c3bc",
+  "titulo_norm": "el frente renovador de tandil realizó un brindis y balance del año",
+  "resumen": "El Frente Renovador de Tandil realizó un brindis de fin de año y un balance de su gestión. Es una actividad partidaria local del espacio que integra Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T16:27:00+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Uno Santa Fe",
   "autor": "Diario Uno Santa Fe",
