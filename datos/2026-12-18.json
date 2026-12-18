@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "https://www.diariovoces.com.ar/",
+  "autor": "https://www.diariovoces.com.ar/",
+  "tipo": "nota",
+  "titulo": "Kicillof y Massa quieren prohibir las franquicias inmobiliarias en la Provincia y amenazan 30.000 empleos",
+  "texto": "El oficialismo bonaerense de Kicillof busca prohibir las franquicias inmobiliarias. El sector privado advierte que peligran más de 30.000 familias.",
+  "url": "https://www.diariovoces.com.ar/politica/kicillof-y-massa-quieren-prohibir-las-franquicias-inmobiliarias-en-la-provincia-y-amenazan-30-000-empleos/",
+  "publicado": "2026-12-18T18:01:27+00:00",
+  "id": "841fce7eaf9126d2",
+  "titulo_norm": "kicillof y massa quieren prohibir las franquicias inmobiliarias en la provincia y amenazan 30 000 empleos",
+  "resumen": "El oficialismo bonaerense de Kicillof, junto con Massa, impulsa prohibir las franquicias inmobiliarias en la Provincia. El sector privado advierte que la medida pondría en riesgo más de 30.000 empleos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T18:14:52+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "elmundodeberisso",
   "autor": "elmundodeberisso",
   "tipo": "nota",
