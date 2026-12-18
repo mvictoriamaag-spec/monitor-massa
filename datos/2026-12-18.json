@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Formula Live Pulse",
+  "autor": "Formula Live Pulse",
+  "tipo": "nota",
+  "titulo": "Massa reclama el título de 2008: quiero ser reconocido como campeón",
+  "texto": "Felipe Massa asegura que fue víctima de una conspiración y quiere que se le reconozca como campeón de 2008",
+  "url": "https://blog.f1livepulse.com/es/massa-reclama-el-titulo-de-2008-quiero-ser-reconocido-como-campeon",
+  "publicado": "2026-12-18T18:56:27+00:00",
+  "id": "0dd8d70f6cda7761",
+  "titulo_norm": "massa reclama el título de 2008 quiero ser reconocido como campeón",
+  "resumen": "Felipe Massa, piloto de Fórmula 1, reclama que se le reconozca como campeón de 2008 y asegura que fue víctima de una conspiración. No se trata del dirigente político Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T19:15:18+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "https://www.diariovoces.com.ar/",
   "autor": "https://www.diariovoces.com.ar/",
   "tipo": "nota",
