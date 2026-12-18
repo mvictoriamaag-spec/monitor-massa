@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Minuto Uno",
+  "autor": "Minuto Uno",
+  "tipo": "nota",
+  "titulo": "Se volvió a viralizar el cruce de Javier Milei y Sergio Massa en el debate 2023 tras el dato de desocupación",
+  "texto": "El video difundido en redes contrasta declaraciones pasadas del ahora Presidente con el preocupante nuevo dato oficial de desocupación.",
+  "url": "https://www.minutouno.com/economia/se-volvio-viralizar-el-cruce-javier-milei-y-sergio-massa-el-debate-2023-el-dato-desocupacion-n6357615",
+  "publicado": "2026-12-18T23:35:00+00:00",
+  "id": "b3345ed8db024b4e",
+  "titulo_norm": "se volvió a viralizar el cruce de javier milei y sergio massa en el debate 2023 tras el dato de desocupación",
+  "resumen": "Nota que informa que se volvió a viralizar en redes el cruce entre Javier Milei y Sergio Massa en el debate de 2023, contrastándolo con un nuevo dato oficial de desocupación. Massa aparece como protagonista del debate citado, no como autor de declaraciones nuevas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T23:45:30+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
   "tipo": "nota",
