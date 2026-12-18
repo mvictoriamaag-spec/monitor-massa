@@ -49,6 +49,22 @@
  },
  {
   "plataforma": "interior",
+  "fuente": "Diario Jornada",
+  "autor": "Diario Jornada",
+  "tipo": "nota",
+  "titulo": "Marinucci y la ilusión de otro ascenso con Deportivo Madryn",
+  "texto": "El futbolista aurinegro habló con Jornada Medios después del entrenamiento de este jueves en el estadio Abel Sastre. Analizó la serie frente a Colón, destacó la fortaleza del equipo como local y expresó su ilusión de conseguir un nuevo ascenso con la camiseta del Deportivo Madryn.",
+  "url": "https://www.diariojornada.com.ar/428998/deportes/marinucci_y_la_ilusion_de_otro_ascenso_con_deportivo_madryn",
+  "publicado": "2026-12-17T21:58:00+00:00",
+  "id": "2ee1a470fe41ea64",
+  "titulo_norm": "marinucci y la ilusión de otro ascenso con deportivo madryn",
+  "resumen": "Nota deportiva sobre el futbolista Marinucci, del Deportivo Madryn, que habló con Jornada tras un entrenamiento. Analiza la serie frente a Colón, destaca la fortaleza del equipo como local y expresa su ilusión por un nuevo ascenso.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T02:12:14+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Primera Página",
   "autor": "Primera Página",
   "tipo": "nota",
