@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Bariloche2000",
+  "autor": "Bariloche2000",
+  "tipo": "nota",
+  "titulo": "Pesatti habló de una posible candidatura y no descartó un armado con Massa y Martín Soria",
+  "texto": "El vicegobernador de Río Negro se refirió a las versiones sobre un posible acuerdo político luego de que María Emilia Soria anunciara que no competirá por la gobernación. En una entrevista con Radio Seis, habló de la posibilidad de construir nuevas mayorías y aclaró que todavía no hay definiciones.",
+  "url": "https://www.bariloche2000.com/politica/pesatti-hablo-de-una-posible-candidatura-y-no-descarto-un-armado-con-massa-y-martin-soria-20261218-0014.html",
+  "publicado": "2026-12-18T18:44:43+00:00",
+  "id": "2762a2e03831c7b2",
+  "titulo_norm": "pesatti habló de una posible candidatura y no descartó un armado con massa y martín soria",
+  "resumen": "El vicegobernador de Río Negro, Pesatti, habló de una posible candidatura y no descartó un armado político con Sergio Massa y Martín Soria, tras el anuncio de María Emilia Soria de no competir por la gobernación. Aclaró que todavía no hay definiciones.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T21:15:20+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "https://www.diariovoces.com.ar/",
   "autor": "https://www.diariovoces.com.ar/",
   "tipo": "nota",
