@@ -32,6 +32,38 @@
   "recolectado": "2026-12-18T00:11:58+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Primera Página",
+  "autor": "Primera Página",
+  "tipo": "nota",
+  "titulo": "Massa y Milei: la tesis de Pagni y la pelea que abre un 2027 sin PASO",
+  "texto": "El periodista planteó que en 2023 habría habido un entendimiento contra el PRO. ¿Qué muestran las urnas y qué cambia la reforma?",
+  "url": "https://primerapagina.info/politica/massa-y-milei--la-tesis-de-pagni-y-la-pelea-que-abre-un-2027-sin-paso_a6b23e9a7d642ae6feff0227c",
+  "publicado": "2026-12-17T22:29:46+00:00",
+  "id": "46fa2f8ceacad25b",
+  "titulo_norm": "massa y milei la tesis de pagni y la pelea que abre un 2027 sin paso",
+  "resumen": "Nota de opinión que recoge la tesis del periodista Pagni: que en 2023 habría existido un entendimiento entre Massa y Milei contra el PRO. Plantea cómo sería la disputa de cara a 2027, sin PASO, y pregunta qué muestran las urnas y qué cambia la reforma.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T01:42:37+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Primera Página",
+  "autor": "Primera Página",
+  "tipo": "nota",
+  "titulo": "Massa recibió a Martín Soria y la foto agitó la sucesión en Río Negro",
+  "texto": "El Frente Renovador informó que hablaron del Presupuesto 2027. Tras el retiro de Emilia, Pedro Pesatti busca competir por la Gobernación.",
+  "url": "https://primerapagina.info/politica/massa-recibio-a-martin-soria-y-la-foto-agito-la-sucesion-en-rio-negro_a6b23e70dd642ae6fefef9e85",
+  "publicado": "2026-12-17T21:45:00+00:00",
+  "id": "a3d9310184c061f4",
+  "titulo_norm": "massa recibió a martín soria y la foto agitó la sucesión en río negro",
+  "resumen": "El Frente Renovador informó que Massa recibió a Martín Soria, y que hablaron del Presupuesto 2027. La foto generó movimiento en la sucesión rionegrina, donde Pedro Pesatti busca competir por la Gobernación tras el retiro de Emilia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T01:42:37+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Argentino Diario",
   "autor": "El Argentino Diario",
