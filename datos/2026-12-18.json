@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Alternativa en Papel",
+  "autor": "Alternativa en Papel",
+  "tipo": "nota",
+  "titulo": "Sofía Vannelli logró la aprobación de iniciativas que reconocen la cultura, la identidad local y el trabajo de instituciones bonaerenses",
+  "texto": "La diputada provincial impulsó proyectos vinculados a la memoria colectiva, la producción cultural, los derechos",
+  "url": "https://alternativaenpapel.com.ar/2026/12/18/sofia-vannelli-logro-la-aprobacion-de-iniciativas-que-reconocen-la-cultura-la-identidad-local-y-el-trabajo-de-instituciones-bonaerenses/",
+  "publicado": "2026-12-18T12:23:13+00:00",
+  "id": "566268a9b760d22c",
+  "titulo_norm": "sofía vannelli logró la aprobación de iniciativas que reconocen la cultura la identidad local y el trabajo de institucio",
+  "resumen": "La diputada provincial bonaerense Sofía Vannelli informa que logró la aprobación de iniciativas que reconocen la cultura, la identidad local y el trabajo de instituciones, con proyectos sobre memoria colectiva y derechos. Declaración propia de gestión legislativa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T12:28:47+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "diariolavanguardia.com",
   "autor": "diariolavanguardia.com",
   "tipo": "nota",
