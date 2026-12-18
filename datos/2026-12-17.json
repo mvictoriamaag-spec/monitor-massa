@@ -32,6 +32,22 @@
   "recolectado": "2026-12-18T01:12:17+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Gracias al pacto entre La Cámpora y el massismo, Guerrera asumió como titular de Diputados",
+  "texto": "",
+  "url": "https://diputadosbsas.com.ar/guerrera-vuelve-presidir-camara-de-diputados/",
+  "publicado": "2026-12-18T00:15:00+00:00",
+  "id": "cb581a77898180e8",
+  "titulo_norm": "gracias al pacto entre la cámpora y el massismo guerrera asumió como titular de diputados",
+  "resumen": "Alexis Guerrera asumió como titular de Diputados gracias a un pacto entre La Cámpora y el massismo. La nota presenta el acuerdo interno como clave para su designación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-18T20:45:16+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "El Chubut",
   "autor": "El Chubut",
