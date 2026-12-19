@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Encuestas Milei vs. Kicillof y Massa: quién gana el balotaje 2027",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXdHNU1LNE5wcTZaVDNEMEVMM0NyUUhEOFNoZndWTHRKNnY3UXJGM2pxbmF1OHlZcE84ckNwVDVLdVZvblRNTjR3cnM3Z3B5MmkzWEZjSm14VHVqOXFvMmNqUkdfMGdyU3RZal90Ym5IWmtFdV9jWDZmbTJwQVp2WnFYekpxenBWX1RuLVc4UW1TdmtBdnd0TW1GUDR0TVpuaGo0a0VQMjJHQTRvc1hwUdIBxAFBVV95cUxPR0ZXMk5lNXBTM1lRbWt2Wkg0NUk4Ym1oRzlZeHFiVlc4eV9nQ0hQeVdxaWxzVk1seEdTX2xmaF9KQWd0c2thMG9rSGYzYVBRWmNVdWJPcWp4ZG92TDFhaVN2UlBEcmdWM1NGaVlkRGZMVTFWNFIxdk9iSm52UG9OckR2SlNDYUNFcDlNRUdxa3pCYlp0blNKN2tUYkdnYzFQMF9ESlJqaW5BZ1ROU1JXV0U4TDlZYkNCaG9obmlDdy1YNE1z?oc=5",
+  "publicado": "2026-12-19T14:06:26+00:00",
+  "id": "1acdb71a66d562f9",
+  "titulo_norm": "encuestas milei vs kicillof y massa quién gana el balotaje 2027",
+  "resumen": "El Destape publica encuestas que miden quién ganaría un balotaje en 2027 entre Javier Milei, Axel Kicillof y Sergio Massa. Massa aparece como posible contendiente en una simulación electoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T14:32:25+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
