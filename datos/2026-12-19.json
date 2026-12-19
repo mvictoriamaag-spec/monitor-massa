@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Impacto Castex",
+  "autor": "Impacto Castex",
+  "tipo": "nota",
+  "titulo": "Milei, Kicillof y Massa: qué muestra la encuesta para 2027",
+  "texto": "Un estudio nacional ubica a Axel Kicillof y Sergio Massa por encima de Javier Milei en dos posibles balotajes. La consultora advierte que los indecisos superan las diferencias entre los candidatos y que el escenario para 2027 sigue abierto.",
+  "url": "https://impactocastex.com.ar/politica/22831/milei-kicillof-y-massa-que-muestra-la-encuesta-para-2027",
+  "publicado": "2026-12-19T21:00:10+00:00",
+  "id": "881fabc16198bc15",
+  "titulo_norm": "milei kicillof y massa qué muestra la encuesta para 2027",
+  "resumen": "Un estudio nacional ubica a Sergio Massa y Axel Kicillof por encima de Javier Milei en dos posibles balotajes de cara a 2027. La consultora advierte que los indecisos superan las diferencias entre candidatos, por lo que el escenario sigue abierto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T21:03:29+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "La Nueva Provincia",
   "autor": "La Nueva Provincia",
