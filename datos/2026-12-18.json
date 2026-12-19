@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "Gastan ahorros o toman deuda para sobrevivir",
+  "texto": "La mitad de los hogares urbanos tuvo que descapitalizarse o recurrir a ayuda externa para cubrir sus gastos cotidianos durante el segundo trimestre de 2026. Así lo advirtió un informe de la Fundación Encuentro, elaborado a partir de los datos de la Encuesta Permanente de Hogares (EPH) del INDEC. Según el relevamiento, el 50,1 por ciento de las familias se vio obligado a gastar sus ahorros, vender pertenencias, pedir dinero prestado a familiares o amigos, o recibir comida y ropa para poder sostener el mes.",
+  "url": "https://www.pagina12.com.ar/2026/12/19/gastan-ahorros-o-toman-deuda-para-sobrevivir/",
+  "publicado": "2026-12-19T00:51:43+00:00",
+  "id": "f1f1743f78b391a8",
+  "titulo_norm": "gastan ahorros o toman deuda para sobrevivir",
+  "resumen": "Nota de Página/12 sobre un informe de la Fundación Encuentro, basado en la EPH del INDEC, que señala que el 50,1% de los hogares urbanos debió gastar ahorros, pedir prestado o recibir ayuda para sostener sus gastos en el segundo trimestre de 2026.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T01:00:45+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "diariolapluma.com.ar",
   "autor": "diariolapluma.com.ar",
