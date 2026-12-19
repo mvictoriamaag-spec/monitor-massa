@@ -161,6 +161,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "canuelasnoticias.com",
+  "autor": "canuelasnoticias.com",
+  "tipo": "nota",
+  "titulo": "Raverta y Massa – anunciaron el aumento de 15,53 por movilidad y un refuerzo de ingresos para jubilados.",
+  "texto": "",
+  "url": "https://canuelasnoticias.com/raverta-y-massa-anunciaron-el-aumento-de-1553-por-movilidad-y-un-refuerzo-de-ingresos-para-jubilados-2/",
+  "publicado": "2026-12-19T06:20:35+00:00",
+  "id": "21a3abe424b497b3",
+  "titulo_norm": "raverta y massa anunciaron el aumento de 15 53 por movilidad y un refuerzo de ingresos para jubilados",
+  "resumen": "Raverta y Massa anunciaron un aumento de 15,53% por movilidad jubilatoria y un refuerzo de ingresos para jubilados. La nota presenta a Massa como co-anunciante de la medida, en tono informativo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T17:48:04+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "TUDN",
   "autor": "TUDN",
   "tipo": "nota",
