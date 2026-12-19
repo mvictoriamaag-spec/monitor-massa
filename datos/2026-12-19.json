@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Chaco Día por Día",
+  "autor": "Chaco Día por Día",
+  "tipo": "nota",
+  "titulo": "Un informe revela que casi la mitad de los hogares pide ayuda para llegar a fin de mes",
+  "texto": "Un trabajo de la Fundación Encuentro advirtió que casi cuatro de cada diez familias gastaron ahorros o vendieron pertenencias en el segundo trimestre de 2026, un nivel similar al de la pandemia. La mitad de los hogares urbanos argentinos tuvo que descapitalizarse o recurrir a ayuda externa para cubrir sus gastos cotidianos en el segundo trimestre de 2026, según advirtió un informe de la Fundación Encuentro elaborado en base a datos del INDEC. El estudio, realizado a partir de la Encuesta Permanente de Hogares (EPH), reveló que el 50,1% de las familias debió gastar ahorros, vender pertenencias, pedir prestado a familiares o amigos, o recibir comida o ropa para sostener el mes. En ese marco, el 38,1% de los hogares se descapitalizó directamente, una cifra cercana al pico registrado durante la pandemia. Además, la venta de pertenencias alcanzó el 10,8% y el pedido de préstamos informales trepó al 17,4%, ambos en sus niveles más altos desde 2016. El relevamiento señaló que el deterioro impacta de lleno en los sectores medios en edad activa, donde el 54,2% recurrió a alguna de estas estrategias. En ese segmento, la asistencia en especie casi se triplicó desde 2016, al pasar del 4,7% al 13,4%, superando incluso el registro de 2020. Contar con un empleo tampoco garantizó el resguardo frente a la pérdida de poder adquisitivo: el 39,7% de los hogares con jefe o jefa ocupado debió descapitalizarse para llegar a fin de mes. Esa proporción ascendió al 41,4% entre los inquilinos y llegó a",
+  "url": "https://chacodiapordia.com/un-informe-revela-que-casi-la-mitad-de-los-hogares-pide-ayuda-para-llegar-a-fin-de-mes/",
+  "publicado": "2026-12-19T14:46:29+00:00",
+  "id": "b4ca1efce66b5e39",
+  "titulo_norm": "un informe revela que casi la mitad de los hogares pide ayuda para llegar a fin de mes",
+  "resumen": "Un informe de la Fundación Encuentro, basado en datos del INDEC, advierte que la mitad de los hogares urbanos debió descapitalizarse o recurrir a ayuda externa para llegar a fin de mes en el segundo trimestre de 2026.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T14:47:37+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Destape",
   "autor": "El Destape",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-19T09:16:45+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "TUDN",
+  "autor": "TUDN",
+  "tipo": "nota",
+  "titulo": "Jimena López decreta que el Tri sorprenderá a España en su amistoso",
+  "texto": "La defensa de México recalcó qué le falta a la Liga BBVA MX Femenil para ser de las mejores del mundo.",
+  "url": "https://www.tudn.com/embed/futbol/jimena-lopez-decreta-que-el-tri-sorprendera-a-espana-en-su-amistoso-video",
+  "publicado": "2026-12-19T05:52:41+00:00",
+  "id": "e452b662531024f6",
+  "titulo_norm": "jimena lópez decreta que el tri sorprenderá a españa en su amistoso",
+  "resumen": "Nota deportiva sobre el amistoso de la selección mexicana contra España, en la que Jimena López anticipa una sorpresa del Tri y la defensa habla de la Liga BBVA MX Femenil. Es una persona distinta del dirigente argentino.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T14:47:37+00:00"
  },
  {
   "plataforma": "portal",
