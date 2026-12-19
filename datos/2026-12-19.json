@@ -16,6 +16,22 @@
   "recolectado": "2026-12-19T09:16:45+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Formula 1",
+  "autor": "Formula 1",
+  "tipo": "nota",
+  "titulo": "Chassis change means Massa likely to miss FP2",
+  "texto": "Felipe Massa is unlikely to play any part in Friday afternoon’s second practice in Belgium after heavily damaging his Williams in the morning’s opening session at Spa-Francorchamps.",
+  "url": "https://www.formula1.com/es-ES/latest/article/chassis-change-means-massa-likely-to-miss-fp2.2tI0IFqYvqkSOC44WsA2kO",
+  "publicado": "2026-12-19T03:57:07+00:00",
+  "id": "012b048bb903685e",
+  "titulo_norm": "chassis change means massa likely to miss fp2",
+  "resumen": "Nota de Formula 1 sobre Felipe Massa, piloto de Williams, que es poco probable que participe de la segunda práctica en Bélgica tras dañar gravemente su auto en la primera sesión. No se refiere a Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T11:31:53+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
