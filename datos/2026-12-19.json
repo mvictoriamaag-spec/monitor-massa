@@ -65,6 +65,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Infomiba",
+  "autor": "Infomiba",
+  "tipo": "nota",
+  "titulo": "Russo apuesta a la unidad del peronismo y reivindica la candidatura de Massa",
+  "texto": "",
+  "url": "https://infomiba.com.ar/nota/60316/russo-apuesta-a-la-unidad-del-peronismo-y-reivindica-la-candidatura-de-massa/",
+  "publicado": "2026-12-19T14:15:00+00:00",
+  "id": "790b352e63fe0a36",
+  "titulo_norm": "russo apuesta a la unidad del peronismo y reivindica la candidatura de massa",
+  "resumen": "Russo plantea la necesidad de unidad dentro del peronismo y reivindica la candidatura de Sergio Massa. La nota presenta el respaldo a Massa como una postura a favor de sostener su postulación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T15:47:51+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El Destape",
   "autor": "El Destape",
   "tipo": "nota",
