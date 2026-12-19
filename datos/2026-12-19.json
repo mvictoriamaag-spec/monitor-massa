@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "www.examedia.com.ar",
+  "autor": "www.examedia.com.ar",
+  "tipo": "nota",
+  "titulo": "Midieron el balotaje entre Kicillof, Massa y Milei: el ganador no saca más de 5 puntos",
+  "texto": "Encuesta de Hugo Haime: en un balotaje, como sería el duelo entre Kicillof vs Milei y Sergio Massa vs Milei de cara a las elecciones 2027.",
+  "url": "https://www.examedia.com.ar/portada/post/88459573",
+  "publicado": "2026-12-19T17:40:01+00:00",
+  "id": "d721e52524a0f4e8",
+  "titulo_norm": "midieron el balotaje entre kicillof massa y milei el ganador no saca más de 5 puntos",
+  "resumen": "Encuesta de Hugo Haime que simula balotajes para 2027: Sergio Massa frente a Milei y Kicillof frente a Milei. Anticipa que el ganador no superaría los 5 puntos de diferencia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T18:18:02+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "PalpaláInforma",
   "autor": "PalpaláInforma",
   "tipo": "nota",
