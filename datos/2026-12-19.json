@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Cuarto Político",
+  "autor": "Cuarto Político",
+  "tipo": "nota",
+  "titulo": "Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia",
+  "texto": "Desde Gonz&aacute;lez Chaves, el dirigente de la Cuarta Secci&oacute;n transmiti&oacute; un mensaje de Sergio Massa a la militancia massista y plante&oacute; la necesidad de construir listas propias.",
+  "url": "https://www.cuartopolitico.com/nota/2026-12-19-15-25-0-guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia",
+  "publicado": "2026-12-19T18:34:44+00:00",
+  "id": "74c19af6e300d0d8",
+  "titulo_norm": "guerrera llamó al frente renovador a organizarse en los 135 municipios de la provincia",
+  "resumen": "Cuarto Político informa que Diego Guerrera (Alexis Guerrera) llamó al Frente Renovador a organizarse en los 135 municipios bonaerenses desde González Chaves. Transmitió un mensaje de Sergio Massa a la militancia y planteó construir listas propias.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T18:48:05+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "www.examedia.com.ar",
   "autor": "www.examedia.com.ar",
   "tipo": "nota",
