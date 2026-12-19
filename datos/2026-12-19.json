@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "PalpaláInforma",
+  "autor": "PalpaláInforma",
+  "tipo": "nota",
+  "titulo": "Encuesta nacional 2027: Milei cae a su piso histórico de aprobación y pierde un eventual balotaje contra Kicillof y Massa",
+  "texto": "Un estudio de Hugo Haime y Asociados ubicó la aprobación presidencial en apenas 32%, con 64% de rechazo, y mostró que el peronismo se impone en dos escenarios de segunda vuelta.",
+  "url": "https://palpalainforma.com/encuesta-nacional-2027-milei-cae-a-su-piso-historico-de-aprobacion-y-pierde-un-eventual-balotaje-contra-kicillof-y-massa/",
+  "publicado": "2026-12-19T17:03:44+00:00",
+  "id": "2c022a838afcb50a",
+  "titulo_norm": "encuesta nacional 2027 milei cae a su piso histórico de aprobación y pierde un eventual balotaje contra kicillof y massa",
+  "resumen": "Un estudio de Hugo Haime y Asociados midió una aprobación presidencial de Milei del 32%, con 64% de rechazo. Según el mismo estudio, el peronismo gana en dos escenarios de balotaje para 2027, incluidos los que enfrentan a Kicillof y a Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T17:17:37+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "elmundodeberisso",
+  "autor": "elmundodeberisso",
+  "tipo": "nota",
+  "titulo": "Entrega de certificados de la Escuela de Oficios del Frente Renovador",
+  "texto": "Encabezado por su referente Agustín Celi, el Frente Renovador local llevó adelante anoche en la casa partidaria de Montevideo entre 17 y 18 el acto de entrega de certificados de su Escuela de Oficios. La actividad contó con la presencia de referentes del massismo como José Arteaga (hoy presidente de AUBASA), los senadores provinciales Juan […]",
+  "url": "https://elmundodeberisso.com.ar/2026/12/19/entrega-de-certificados-de-la-escuela-de-oficios-del-frente-renovador/",
+  "publicado": "2026-12-19T16:46:47+00:00",
+  "id": "d7bf474ee738cd46",
+  "titulo_norm": "entrega de certificados de la escuela de oficios del frente renovador",
+  "resumen": "El Frente Renovador de Berisso, encabezado por Agustín Celi, entregó certificados de su Escuela de Oficios en la casa partidaria de Montevideo. Asistieron referentes del massismo, entre ellos José Arteaga, presidente de AUBASA, y senadores provinciales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T17:17:37+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El Día de Gualeguaychú",
   "autor": "El Día de Gualeguaychú",
   "tipo": "nota",
