@@ -113,6 +113,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Formula 1",
+  "autor": "Formula 1",
+  "tipo": "nota",
+  "titulo": "Massa: Bottas key to 2016 driver market",
+  "texto": "Felipe Massa says his Williams team mate Valtteri Bottas is likely to be crucial to any potential driver changes ahead of the 2016 FIA Formula One World Championship.",
+  "url": "https://www.formula1.com/es-ES/latest/article/massa-bottas-key-to-2016-driver-market.RpTfrHTOgkt6jLbsWE07P",
+  "publicado": "2026-12-18T21:53:04+00:00",
+  "id": "20e43fd9b68776d6",
+  "titulo_norm": "massa bottas key to 2016 driver market",
+  "resumen": "Nota de Fórmula 1 sobre Felipe Massa, piloto de Williams, que opina que Valtteri Bottas podría ser clave en posibles cambios de pilotos para 2016. No se refiere al político argentino.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T13:02:12+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
   "tipo": "nota",
