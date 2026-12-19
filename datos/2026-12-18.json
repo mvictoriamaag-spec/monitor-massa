@@ -97,6 +97,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "El diario de Tandil",
+  "autor": "El diario de Tandil",
+  "tipo": "nota",
+  "titulo": "López primerea con anuncio: \"El 12 de junio Massa presentará el Frente Renovador Peronista\"",
+  "texto": "En medio de las especulaciones sobre el futuro inmediato del intendente de Tigre, el maderero se juega un pleno y dice que \"no es solo un pálpito\".",
+  "url": "https://www.eldiariodetandil.com/nota-lopez-primerea-con-anuncio-el-12-de-junio-massa-presentara-el-frente-renovador-peronista-529",
+  "publicado": "2026-12-18T22:07:30+00:00",
+  "id": "c451c4d24dae4ee7",
+  "titulo_norm": "lópez primerea con anuncio el 12 de junio massa presentará el frente renovador peronista",
+  "resumen": "López anticipa que el 12 de junio Massa presentará el Frente Renovador Peronista, en medio de especulaciones sobre el futuro político de Massa. La nota remarca que el anuncio \"no es solo un pálpito\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T01:31:10+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
   "tipo": "nota",
