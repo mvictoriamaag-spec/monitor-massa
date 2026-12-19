@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel cuestionó la reforma de biocombustibles por el cupo para las pymes",
+  "texto": "El ex titular de Aduana sostuvo que la reducción progresiva del cupo para las pymes de biodiésel afecta la competencia de empresas entrerrianas y el empleo local.",
+  "url": "https://elintransigente.com/2026/12/19/guillermo-michel-cuestiono-reforma-biocombustibles-cupo-pymes/",
+  "publicado": "2026-12-19T22:39:17+00:00",
+  "id": "163f83a27263b92a",
+  "titulo_norm": "guillermo michel cuestionó la reforma de biocombustibles por el cupo para las pymes",
+  "resumen": "Guillermo Michel cuestiona la reducción progresiva del cupo para pymes en la reforma de biocombustibles. Sostiene que afecta la competencia de empresas entrerrianas y el empleo local.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T23:03:36+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
   "tipo": "nota",
