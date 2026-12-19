@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "El doble golpe libertario al peronismo y el talón de Aquiles de Kicillof",
+  "texto": "La suspensión de las PASO y la vuelta de Cristina Kirchner al centro de la escena política agitaron la interna opositora. Los reproches a Sergio Massa, las dificultades del gobernador para consolidar su liderazgo y las tensiones bonaerenses por el negocio del juego y las reelecciones indefinidas.",
+  "url": "https://www.cronista.com/economia-politica/el-doble-golpe-libertario-al-peronismo-y-el-talon-de-aquiles-de-kicillof/",
+  "publicado": "2026-12-19T09:00:01+00:00",
+  "id": "4edf3dc8922cc388",
+  "titulo_norm": "el doble golpe libertario al peronismo y el talón de aquiles de kicillof",
+  "resumen": "Nota de El Cronista sobre la suspensión de las PASO y el regreso de Cristina Kirchner, que agitó la interna opositora. Menciona reproches a Sergio Massa y tensiones bonaerenses de Kicillof.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T09:16:45+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
