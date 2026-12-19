@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "El Día de Gualeguaychú",
+  "autor": "El Día de Gualeguaychú",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel volvió al Cuartel de Bomberos que lo rescató tras el siniestro vial que tuvo hace dos años",
+  "texto": "El diputado nacional Guillermo Michel visitó el Cuartel de Bomberos Voluntarios de Basavilbaso, al cumplirse dos años del grave siniestro vial en el q...",
+  "url": "https://www.eldiaonline.com/guillermo-michel-volvio-al-cuartel-de-bomberos-que-lo-rescato-tras-el-siniestro-vial-que-tuvo-hace-dos-anos",
+  "publicado": "2026-12-19T14:58:55+00:00",
+  "id": "006c774c3b561136",
+  "titulo_norm": "guillermo michel volvió al cuartel de bomberos que lo rescató tras el siniestro vial que tuvo hace dos años",
+  "resumen": "El diputado nacional Guillermo Michel visitó el Cuartel de Bomberos Voluntarios de Basavilbaso, que lo asistió tras un grave siniestro vial, al cumplirse dos años del hecho.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T15:02:28+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Agencia NOVA",
+  "autor": "Agencia NOVA",
+  "tipo": "nota",
+  "titulo": "Un ring sin árbitro: la guerra fría entre Kicillof y Massa por el trono de un peronismo acorralado",
+  "texto": "La suspensión de las PASO dejó al peronismo a la intemperie y aceleró la pelea de fondo por la candidatura presidencial de 2027. Sin el paraguas de las primarias obligatorias, Axel Kicillof y Sergio Massa quedaron cara a cara en una pulseada que mezcla ambiciones personales, encuestas en rojo fuego y el fantasma de una fractura. Mientras ambos diseñan mecanismos a medida para sobrevivir a la interna, en la Casa Rosada observan el espectáculo con la tranquilidad de quien ve despejarse la autopista hacia la reelección.",
+  "url": "https://www.agencianova.com/nota.asp?n=2026_12_19&id=176839&id_tiponota=51",
+  "publicado": "2026-12-19T14:47:08+00:00",
+  "id": "6ef10a3003270b20",
+  "titulo_norm": "un ring sin árbitro la guerra fría entre kicillof y massa por el trono de un peronismo acorralado",
+  "resumen": "Análisis de la suspensión de las PASO, que dejó al peronismo sin primarias y acelera la disputa entre Axel Kicillof y Sergio Massa por la candidatura presidencial de 2027, con encuestas adversas y riesgo de fractura.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T15:02:28+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
@@ -17,6 +49,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Pirámide",
+  "autor": "La Pirámide",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel cuestionó la reforma de biocombustibles y advirtió sobre el impacto en las pymes entrerrianas",
+  "texto": "El dirigente Guillermo Michel cuestionó la reforma del régimen de promoción de biocombustibles y advirtió que los cambios podrían perjudicar a las pequeñas y medianas empresas productoras de biodiésel de Entre Ríos.",
+  "url": "https://www.lapiramide.net/noticias/2026/12/19/369787-guillermo-michel-cuestiono-la-reforma-de-biocombustibles-y-advirtio-sobre-el-impacto-en-las-pymes-entrerrianas",
+  "publicado": "2026-12-19T14:45:45+00:00",
+  "id": "81757c75cb0832e5",
+  "titulo_norm": "guillermo michel cuestionó la reforma de biocombustibles y advirtió sobre el impacto en las pymes entrerrianas",
+  "resumen": "Guillermo Michel cuestionó la reforma del régimen de promoción de biocombustibles y advirtió que los cambios podrían perjudicar a las pymes productoras de biodiésel de Entre Ríos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T15:02:28+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El Destape",
   "autor": "El Destape",
   "tipo": "nota",
@@ -30,6 +78,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-19T14:32:25+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "La Tecla",
+  "autor": "La Tecla",
+  "tipo": "nota",
+  "titulo": "El massismo completó un casillero vacío en el Tribunal Fiscal de Apelación bonaerense",
+  "texto": "La Legislatura bonaerense designó al abogado Pablo Scorzato como 2° vocal de ese organismo, en reemplazo del fallecido Gabriel Villegas. Ambos referenciados en el Frente Renovador.",
+  "url": "https://www.latecla.info/172007-el-massismo-completo-un-casillero-vacio-en-el-tribunal-fiscal-de-apelacion-bonaerense",
+  "publicado": "2026-12-19T11:46:00+00:00",
+  "id": "e3cdca68148d6cde",
+  "titulo_norm": "el massismo completó un casillero vacío en el tribunal fiscal de apelación bonaerense",
+  "resumen": "La Legislatura bonaerense designó a Pablo Scorzato, referenciado en el Frente Renovador, como 2° vocal del Tribunal Fiscal de Apelación, en reemplazo del fallecido Gabriel Villegas, también del massismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T15:02:28+00:00"
  },
  {
   "plataforma": "nacional",
