@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "La Nueva Provincia",
+  "autor": "La Nueva Provincia",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera pidió \"unidad\" pero a la vez advirtió que con el peronismo solo \"no alcanza\"",
+  "texto": "El presidente de Diputados encabezó un encuentro del Frente Renovador de la sexta sección.",
+  "url": "https://www.lanueva.com/nota/2026-12-19-16-43-0-alexis-guerrera-pidio-unidad-pero-a-la-vez-advirtio-que-con-el-peronismo-solo-no-alcanza",
+  "publicado": "2026-12-19T19:46:48+00:00",
+  "id": "583393ab20048965",
+  "titulo_norm": "alexis guerrera pidió unidad pero a la vez advirtió que con el peronismo solo no alcanza",
+  "resumen": "Alexis Guerrera, presidente de Diputados, encabezó un encuentro del Frente Renovador de la sexta sección. Allí pidió \"unidad\" y advirtió que, con el peronismo solo, \"no alcanza\".",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T19:48:09+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Cuarto Político",
   "autor": "Cuarto Político",
