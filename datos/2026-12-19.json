@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "La conexión Córdoba - Buenos Aires",
+  "texto": "El ministro bonaerense Javier Rodríguez firmó dos actas de colaboración y se reunió con cooperativas, empresarios y dirigentes. La agenda productiva le permitió al espacio abrir conversaciones en un territorio en el que La Libertad Avanza considera como clave. La relación con el Frente Renovador y el diálogo con Provincias Unidas.",
+  "url": "https://www.pagina12.com.ar/2026/12/19/la-conexion-cordoba-buenos-aires/",
+  "publicado": "2026-12-19T21:24:16+00:00",
+  "id": "371e44f9621f4c17",
+  "titulo_norm": "la conexión córdoba buenos aires",
+  "resumen": "El ministro bonaerense Javier Rodríguez firmó dos actas de colaboración y se reunió con cooperativas, empresarios y dirigentes en Córdoba. La nota vincula esta agenda productiva con el Frente Renovador y con el diálogo con Provincias Unidas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T21:33:22+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Fenix951",
+  "autor": "Fenix951",
+  "tipo": "nota",
+  "titulo": "Según informe de \"Fundación Encuentro\": La mitad de los hogares argentinos necesita ayuda para llegar a fin de mes",
+  "texto": "",
+  "url": "https://www.fenix951.com.ar/noticia.php?id=364457",
+  "publicado": "2026-12-19T21:12:49+00:00",
+  "id": "d1a71bc830d053a4",
+  "titulo_norm": "según informe de fundación encuentro la mitad de los hogares argentinos necesita ayuda para llegar a fin de mes",
+  "resumen": "Fundación Encuentro difundió un informe según el cual la mitad de los hogares argentinos necesita ayuda para llegar a fin de mes. La nota no incluye texto adicional.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T21:33:22+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
