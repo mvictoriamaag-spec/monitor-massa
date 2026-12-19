@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "diariolapluma.com.ar",
+  "autor": "diariolapluma.com.ar",
+  "tipo": "nota",
+  "titulo": "La desocupación llegó al 8,3% y volvió a circular el cruce entre Milei y Massa durante el debate presidencial de 2023",
+  "texto": "",
+  "url": "https://diariolapluma.com.ar/la-desocupacion-llego-al-83-y-volvio-a-circular-el-cruce-entre-milei-y-massa-durante-el-debate-presidencial-de-2023/",
+  "publicado": "2026-12-19T00:20:38+00:00",
+  "id": "1ea67421e5441cfe",
+  "titulo_norm": "la desocupación llegó al 8 3 y volvió a circular el cruce entre milei y massa durante el debate presidencial de 2023",
+  "resumen": "Nota que vincula un dato de desocupación del 8,3% con el cruce entre Javier Milei y Sergio Massa durante el debate presidencial de 2023, que volvió a circular.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-19T00:30:42+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Minuto Uno",
   "autor": "Minuto Uno",
