@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Malpeli busca garantizar tarifas diferenciadas a clubes de barrio",
+  "texto": "",
+  "url": "https://diputadosbsas.com.ar/malpeli-tarifas-diferenciadas-clubes-de-barri/",
+  "publicado": "2026-12-20T19:06:22+00:00",
+  "id": "509ad28426a22dfc",
+  "titulo_norm": "malpeli busca garantizar tarifas diferenciadas a clubes de barrio",
+  "resumen": "El legislador Juan Martín Malpeli busca garantizar tarifas diferenciadas para los clubes de barrio. La nota aparece en el portal de Diputados Bonaerenses, sin otras precisiones sobre la medida.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T19:21:12+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "HoyMercedes",
   "autor": "HoyMercedes",
   "tipo": "nota",
