@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "TN",
+  "autor": "TN",
+  "tipo": "nota",
+  "titulo": "El sucesor con el que sueña Karina Milei, la fórmula sorpresa que busca instalar Massa y el dilema de Kicillof con CFK sin tobillera",
+  "texto": "La disputa por la continuidad del proyecto libertario profundiza las diferencias entre los Menem y Santiago Caputo. En paralelo, la pelea por la reelección indefinida de los intendentes bonaerenses condiciona el armado presidencial del peronismo.",
+  "url": "https://tn.com.ar/politica/2026/12/20/el-sucesor-con-el-que-suena-karina-milei-la-formula-que-busca-instalar-massa-y-el-dilema-de-kicillof-con-cfk-sin-tobillera/",
+  "publicado": "2026-12-20T08:55:00+00:00",
+  "id": "281acc97fc9eec4a",
+  "titulo_norm": "el sucesor con el que sueña karina milei la fórmula sorpresa que busca instalar massa y el dilema de kicillof con cfk si",
+  "resumen": "Nota de TN sobre la disputa por la sucesión del proyecto libertario entre Karina Milei, los Menem y Santiago Caputo. Menciona que Massa busca instalar una fórmula sorpresa y que la reelección de intendentes bonaerenses condiciona el armado presidencial del peronismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T09:04:55+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "NOVA Bonaerense",
   "autor": "NOVA Bonaerense",
