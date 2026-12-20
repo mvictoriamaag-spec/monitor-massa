@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "InfoPlatense",
+  "autor": "InfoPlatense",
+  "tipo": "nota",
+  "titulo": "Balotaje 2027: Kicillof le saca casi 5 puntos a Milei y mide mejor que Massa",
+  "texto": "Según Hugo Haime, Kicillof le ganaría a Milei 44,9% a 40,2% en un balotaje 2027 y Massa por 3 puntos. La aprobación del Presidente cayó a 32%.",
+  "url": "https://www.infoplatense.com.ar/encuesta-balotaje-2027-kicillof-massa-milei-haime/",
+  "publicado": "2026-12-20T09:51:55+00:00",
+  "id": "46824f92ddc2ca53",
+  "titulo_norm": "balotaje 2027 kicillof le saca casi 5 puntos a milei y mide mejor que massa",
+  "resumen": "Encuesta de Hugo Haime sobre un balotaje 2027: Kicillof le ganaría a Milei 44,9% a 40,2% y a Massa por 3 puntos. La aprobación del Presidente cae a 32%.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T10:05:04+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
