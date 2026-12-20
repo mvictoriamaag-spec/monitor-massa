@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Solo Ascenso",
+  "autor": "Solo Ascenso",
+  "tipo": "nota",
+  "titulo": "Deportivo Madryn: Marinucci, el único que repitió los dos ascensos históricos",
+  "texto": "El Zorro fue protagonista de las conquistas de 2021 y 2026. En ambos ascensos llegó a mitad de año al Aurinegro, se ganó rápidamente la titularidad y festejó los ascensos.",
+  "url": "https://www.soloascenso.com.ar/notas/deportivo-madryn/marinucci-el-unico-que-repitio-los-dos-ascensos-historicos/235287",
+  "publicado": "2026-12-20T22:41:53+00:00",
+  "id": "ed8bb86be2c1a368",
+  "titulo_norm": "deportivo madryn marinucci el único que repitió los dos ascensos históricos",
+  "resumen": "Nota deportiva sobre Marinucci, jugador de Deportivo Madryn apodado \"El Zorro\", único que repitió los ascensos históricos de 2021 y 2026. Llegó a mitad de año, se ganó la titularidad y festejó ambos ascensos. Es un homónimo, no el dirigente del Frente Renovador.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T23:06:47+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "https://www.diariovoces.com.ar/",
   "autor": "https://www.diariovoces.com.ar/",
   "tipo": "nota",
