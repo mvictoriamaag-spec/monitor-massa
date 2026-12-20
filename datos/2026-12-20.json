@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "https://www.diariovoces.com.ar/",
+  "autor": "https://www.diariovoces.com.ar/",
+  "tipo": "nota",
+  "titulo": "Zamora, el nuevo elegido de Cristina para “hacer perder” a Kicillof: ¿Massa a PBA?",
+  "texto": "Cristina Kirchner y Sergio Massa impulsan a Gerardo Zamora para presidente en 2027, con Natalia de la Sota como posible vice, para ¿hacer perder? a Kicillof.",
+  "url": "https://www.diariovoces.com.ar/politica/zamora-el-nuevo-elegido-de-cristina-para-hacer-perder-a-kicillof-massa-a-pba/",
+  "publicado": "2026-12-20T21:10:38+00:00",
+  "id": "4fbb1cafbcc530f8",
+  "titulo_norm": "zamora el nuevo elegido de cristina para hacer perder a kicillof massa a pba",
+  "resumen": "Nota que plantea que Cristina Kirchner y Sergio Massa impulsarían a Gerardo Zamora para presidente en 2027, con Natalia de la Sota de vice, para hacer perder a Kicillof. El título sugiere también un posible salto de Massa a la provincia de Buenos Aires.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T21:21:43+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diputados Bonaerenses",
   "autor": "Diputados Bonaerenses",
   "tipo": "nota",
