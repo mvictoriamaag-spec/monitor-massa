@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "HoyMercedes",
+  "autor": "HoyMercedes",
+  "tipo": "nota",
+  "titulo": "Sabrina Selva cuestionó el proyecto de mercado de carbono y reclamó una política ambiental",
+  "texto": "La diputada nacional Sabrina Selva cuestionó el proyecto para regular el mercado de carbono y sostuvo que su tratamiento requiere una política ambiental,",
+  "url": "https://www.hoymercedes.com.ar/principal/2026/12/20/sabrina-selva-cuestiono-el-proyecto-de-mercado-de-carbono-y-reclamo-una-politica-ambiental/",
+  "publicado": "2026-12-20T16:00:00+00:00",
+  "id": "370aef5b47212c38",
+  "titulo_norm": "sabrina selva cuestionó el proyecto de mercado de carbono y reclamó una política ambiental",
+  "resumen": "La diputada nacional Sabrina Selva cuestionó el proyecto para regular el mercado de carbono y sostuvo que su tratamiento requiere una política ambiental.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T16:20:58+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Junín Digital",
   "autor": "Junín Digital",
@@ -78,6 +94,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-20T10:05:04+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "diariolavanguardia.com",
+  "autor": "diariolavanguardia.com",
+  "tipo": "nota",
+  "titulo": "Mujeres del Frente Renovador de Balcarce participaron de un encuentro nacional",
+  "texto": "Mujeres del Frente Renovador de Balcarce participaron de un encuentro nacional - La delegación local formó parte de una jornada de diálogo y debate en la que se analizaron distintas propuestas y políticas públicas, con la participación de Sergio Massa y Malena Galmarini. | Diario La Vanguardia",
+  "url": "https://www.diariolavanguardia.com/noticias/44444-mujeres-del-frente-re",
+  "publicado": "2026-12-20T09:41:13+00:00",
+  "id": "f16d5f3dbe197454",
+  "titulo_norm": "mujeres del frente renovador de balcarce participaron de un encuentro nacional",
+  "resumen": "Nota del diario La Vanguardia sobre mujeres del Frente Renovador de Balcarce que participaron de un encuentro nacional de diálogo y debate sobre propuestas y políticas públicas, con la participación de Sergio Massa y Malena Galmarini.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T16:20:58+00:00"
  },
  {
   "plataforma": "nacional",
