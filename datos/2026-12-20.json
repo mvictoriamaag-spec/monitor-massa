@@ -16,6 +16,22 @@
   "recolectado": "2026-12-20T16:20:58+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Bardeo.news",
+  "autor": "Bardeo.news",
+  "tipo": "nota",
+  "titulo": "Sergio Massa, el dirigente más odiado por los libertarios",
+  "texto": "El exministro de Economía tiene peor imagen que Cristina Kirchner o Axel Kicillof entre los votantes de Javier Milei",
+  "url": "https://bardeo.news/politica/sergio-massa--el-dirigente-mas-odiado-por-los-libertarios_a6b27f4d51aa56c5981142ee0",
+  "publicado": "2026-12-20T15:40:27+00:00",
+  "id": "798b97d53ef27aa5",
+  "titulo_norm": "sergio massa el dirigente más odiado por los libertarios",
+  "resumen": "Nota de Bardeo.news que señala que Sergio Massa, exministro de Economía, tiene peor imagen que Cristina Kirchner o Axel Kicillof entre los votantes de Javier Milei. Aparece en un contexto de medición de imagen pública, sin apoyo ni crítica explícita del autor.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T17:21:03+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Junín Digital",
   "autor": "Junín Digital",
