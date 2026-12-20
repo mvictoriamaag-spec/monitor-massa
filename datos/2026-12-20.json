@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario de Cuyo (San Juan)",
+  "autor": "Diario de Cuyo (San Juan)",
+  "tipo": "nota",
+  "titulo": "Las perlitas de la rosca en San Juan: Martín, Rueda y Cornejo, reunión de YPF en Jáchal; las ¿sorpresas? de Peluc; y el viaje (con foto) de Cabello a Chile con la UOCRA",
+  "texto": "La legislatura fue el epicentro de la política sanjuanina. Código Electoral y Presupuesto, adentro. Dos victoria cantadas del oficialismo. También, el lanzamiento massista en Caucete. Y el mea culpa del ullunero Domínguez por el FODERE.",
+  "url": "https://www.diariodecuyo.com.ar/politica/las-perlitas-la-rosca-san-juan-martin-rueda-y-cornejo-reunion-ypf-jachal-las-sorpresas-peluc-y-el-viaje-con-foto-cabello-chile-la-uocra-n6591613",
+  "publicado": "2026-12-20T11:20:00+00:00",
+  "id": "b117d0e31c0136ed",
+  "titulo_norm": "las perlitas de la rosca en san juan martín rueda y cornejo reunión de ypf en jáchal las sorpresas de peluc y el viaje c",
+  "resumen": "Crónica de rosca política en San Juan que repasa la actividad de la legislatura, con Código Electoral y Presupuesto. Destaca el lanzamiento massista en Caucete, que se refiere al espacio de Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T11:35:22+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "InfoPlatense",
   "autor": "InfoPlatense",
