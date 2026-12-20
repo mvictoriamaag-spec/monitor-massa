@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "La Plata 1",
+  "autor": "La Plata 1",
+  "tipo": "nota",
+  "titulo": "Máximo Kirchner y Massa impulsan una reforma judicial que incomoda a Kicillof",
+  "texto": "El cristinismo, el massismo y sectores del PRO y la UCR buscan modificar el Mapa Judicial bonaerense. La iniciativa podría tratarse este martes en la...",
+  "url": "https://www.laplata1.com/2026-12-20/maximo-kirchner-y-massa-impulsan-una-reforma-judicial-que-incomoda-a-kicillof-127661/",
+  "publicado": "2026-12-20T11:56:00+00:00",
+  "id": "aaa0efa803fef5b2",
+  "titulo_norm": "máximo kirchner y massa impulsan una reforma judicial que incomoda a kicillof",
+  "resumen": "Nota sobre una iniciativa para modificar el Mapa Judicial bonaerense, impulsada por el cristinismo, el massismo y sectores del PRO y la UCR, con Máximo Kirchner y Sergio Massa como impulsores. Según el título, incomoda a Kicillof, y la propuesta podría tratarse el martes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T12:35:26+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Diario de Cuyo (San Juan)",
   "autor": "Diario de Cuyo (San Juan)",
   "tipo": "nota",
