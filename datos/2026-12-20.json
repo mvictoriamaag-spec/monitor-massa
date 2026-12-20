@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "MercedesYA",
+  "autor": "MercedesYA",
+  "tipo": "nota",
+  "titulo": "Hace tres años, en los últimos días de Massa, hasta el pan dulce se vendía en rodajas",
+  "texto": "En diciembre de 2023, algunas panaderías argentinas comenzaron a fraccionar uno de los productos más tradicionales de la mesa navideña. Comprar un kilo demandaba más de diez horas de trabajo a quien cobraba el salario mínimo.",
+  "url": "https://mercedesya.com/noticias/hace-tres-anos-en-los-ultimos-dias-de-massa-hasta-el-pan-dulce-se-vendia-en-rodajas-uxtcnrn",
+  "publicado": "2026-12-20T12:59:15+00:00",
+  "id": "254cfd7baf70a07a",
+  "titulo_norm": "hace tres años en los últimos días de massa hasta el pan dulce se vendía en rodajas",
+  "resumen": "Nota de MercedesYA que recuerda que, en diciembre de 2023, en los últimos días de la gestión de Sergio Massa, algunas panaderías vendían el pan dulce por rodajas. Señala que un kilo exigía más de diez horas de trabajo a quien cobraba el salario mínimo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-20T13:05:34+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "La Plata 1",
   "autor": "La Plata 1",
