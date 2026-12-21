@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Encuesta: quién ganó y quién perdió imagen en el año entre Javier Milei, Karina Milei, Cristina Kirchner y Massa",
+  "texto": "Cristina Fernández de Kirchner y Sergio Massa fueron los únicos dirigentes cuyo balance de imagen mejoró en el promedio anual, según un estudio nacional online. Leer más",
+  "url": "https://www.perfil.com/politica/encuesta-quien-gano-y-quien-perdio-imagen-en-el-ano-entre-javier-milei-karina-milei-cristina-kirchner-y-massa-a2YUO3e64HuD",
+  "publicado": "2026-12-21T08:30:00+00:00",
+  "id": "34d4b15d59e1364f",
+  "titulo_norm": "encuesta quién ganó y quién perdió imagen en el año entre javier milei karina milei cristina kirchner y massa",
+  "resumen": "Una encuesta nacional online sobre la imagen pública del año de Javier Milei, Karina Milei, Cristina Kirchner y Sergio Massa señala que Kirchner y Massa fueron los únicos dirigentes cuyo balance de imagen mejoró en el promedio anual.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T08:38:01+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Formula 1",
   "autor": "Formula 1",
