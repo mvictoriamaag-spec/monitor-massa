@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Villarruel a su asunción para irritar a Milei",
+  "texto": "La vicepresidenta se suma a Axel, Massa, Máximo, Alberto, Duhalde y Macri. El brasileño no invitó a Milei.",
+  "url": "https://www.lapoliticaonline.com/politica/lula-invito-a-villarruel-a-su-asuncion-para-irritar-a-milei/",
+  "publicado": "2026-12-21T20:39:50+00:00",
+  "id": "abd52e9d13278362",
+  "titulo_norm": "lula invitó a villarruel a su asunción para irritar a milei",
+  "resumen": "Nota sobre la invitación de Lula a Villarruel a su asunción, leída como gesto para irritar a Milei, que no fue invitado. Massa figura entre los dirigentes argentinos también convocados, junto a Axel, Máximo, Alberto, Duhalde y Macri.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T21:24:49+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Letra P",
   "autor": "Letra P",
   "tipo": "nota",
