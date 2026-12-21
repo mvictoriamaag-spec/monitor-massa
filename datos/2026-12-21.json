@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Encuesta: Bullrich, mejor que Milei para ganarle el balotaje a Kicillof o Massa",
+  "texto": "De acuerdo a la encuesta de Zentrix, Bullrich ganaría con cierta holgura ahí donde Milei pierde por mucho o empata.",
+  "url": "https://flipr.com.ar/nacionales/urgente24/encuesta-bullrich-mejor-que-milei-para-ganarle-el-balotaje-a-kicillof-o-massa/",
+  "publicado": "2026-12-21T19:28:30+00:00",
+  "id": "3ae370cd3a1d5927",
+  "titulo_norm": "encuesta bullrich mejor que milei para ganarle el balotaje a kicillof o massa",
+  "resumen": "Una encuesta de Zentrix señala que Patricia Bullrich tendría mejor desempeño que Javier Milei para ganar un balotaje frente a Axel Kicillof o Sergio Massa. Según el sondeo, Bullrich ganaría con holgura donde Milei pierde o empata.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T19:54:27+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Wild beim Wild",
   "autor": "Wild beim Wild",
   "tipo": "nota",
