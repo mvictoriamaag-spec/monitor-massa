@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Grupo La Provincia",
+  "autor": "Grupo La Provincia",
+  "tipo": "nota",
+  "titulo": "“Nos está pidiendo que salgamos a competir”: el plan del massismo para jugar en los 135 municipios en 2027",
+  "texto": "",
+  "url": "https://grupolaprovincia.com/contenido/604523/nos-esta-pidiendo-que-salgamos-a-competir-el-plan-del-massismo-para-jugar-en-los",
+  "publicado": "2026-12-21T14:22:00+00:00",
+  "id": "e541254b14be27c9",
+  "titulo_norm": "nos está pidiendo que salgamos a competir el plan del massismo para jugar en los 135 municipios en 2027",
+  "resumen": "Nota sobre el plan del massismo para competir en los 135 municipios en 2027. Incluye una cita que sugiere presión interna para salir a disputar cada distrito.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T17:23:58+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "HoyMercedes",
   "autor": "HoyMercedes",
   "tipo": "nota",
@@ -94,6 +110,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-21T14:23:42+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Grupo La Provincia",
+  "autor": "Grupo La Provincia",
+  "tipo": "nota",
+  "titulo": "Detrás del acuerdo que favoreció al massismo: cómo se cerró el relevo en el Tribunal Fiscal en plena rosca legislativa",
+  "texto": "",
+  "url": "https://grupolaprovincia.com/contenido/604519/detras-del-acuerdo-que-favorecio-al-massismo-como-se-cerro-el-relevo-en-el-tribu",
+  "publicado": "2026-12-21T11:44:00+00:00",
+  "id": "f1008ee22652fe51",
+  "titulo_norm": "detrás del acuerdo que favoreció al massismo cómo se cerró el relevo en el tribunal fiscal en plena rosca legislativa",
+  "resumen": "Explica cómo se cerró el relevo en el Tribunal Fiscal mediante un acuerdo que favoreció al massismo, en medio de la negociación legislativa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T17:23:58+00:00"
  },
  {
   "plataforma": "nacional",
