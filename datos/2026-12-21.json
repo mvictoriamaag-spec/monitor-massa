@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Semanario Voces",
+  "autor": "Semanario Voces",
+  "tipo": "nota",
+  "titulo": "La izquierda desnuda por Rafael Massa",
+  "texto": "Columna, de Rafael Massa, en la edición 376 de Semanario Voces (7 de marzo de 2013). Rescatada del archivo impreso.",
+  "url": "https://semanariovoces.com/la-izquierda-desnuda-por-rafael-massa/",
+  "publicado": "2026-12-21T06:45:57+00:00",
+  "id": "234535e689cbabfe",
+  "titulo_norm": "la izquierda desnuda por rafael massa",
+  "resumen": "Columna de opinión titulada «La izquierda desnuda», firmada por Rafael Massa, publicada en la edición 376 de Semanario Voces en marzo de 2013. Es una persona distinta del dirigente Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T11:38:25+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Formula 1",
   "autor": "Formula 1",
   "tipo": "nota",
