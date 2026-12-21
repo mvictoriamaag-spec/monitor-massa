@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Formula 1",
+  "autor": "Formula 1",
+  "tipo": "nota",
+  "titulo": "Seventh place ‘like a victory’ - Massa",
+  "texto": "Felipe Massa says the manner in which he achieved seventh place in his final race on home soil - seeing off the challenge of former team mate Fernando Alonso - made it feel as good as a win.",
+  "url": "https://www.formula1.com/es-ES/latest/article/seventh-place-like-a-victory-massa.7tFiCDSrrUKmQsaw44e4wA.7tFiCDSrrUKmQsaw44e4wA.7tFiCDSrrUKmQsaw44e4wA.7tFiCDSrrUKmQsaw44e4wA.7tFiCDSrrUKmQsaw44e4wA",
+  "publicado": "2026-12-21T06:14:00+00:00",
+  "id": "7e52826194711f1b",
+  "titulo_norm": "seventh place like a victory massa",
+  "resumen": "Felipe Massa, piloto de Fórmula 1, dice que terminar séptimo en su última carrera en casa, superando a Fernando Alonso, se sintió como una victoria. No se refiere al dirigente argentino Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T07:07:38+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Urgente24",
   "autor": "Urgente24",
   "tipo": "nota",
