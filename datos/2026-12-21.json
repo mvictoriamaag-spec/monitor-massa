@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Qué Pasa Salta",
+  "autor": "Qué Pasa Salta",
+  "tipo": "nota",
+  "titulo": "La interna que puede cambiar la elección: cómo miden Milei, Kicillof y Massa",
+  "texto": "",
+  "url": "https://www.quepasasalta.com.ar/politica/2026/12/21/la-interna-que-puede-cambiar-la-eleccion-como-miden-milei-kicillof-y-massa-396872.html",
+  "publicado": "2026-12-21T13:20:44+00:00",
+  "id": "b9ae9f409b0624dd",
+  "titulo_norm": "la interna que puede cambiar la elección cómo miden milei kicillof y massa",
+  "resumen": "Nota que analiza el posicionamiento de Javier Milei, Axel Kicillof y Sergio Massa de cara a una interna que podría cambiar el resultado de la elección. Menciona a Massa como uno de los principales nombres comparados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T13:38:36+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
