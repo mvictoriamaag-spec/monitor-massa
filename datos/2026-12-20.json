@@ -144,6 +144,22 @@
   "recolectado": "2026-12-20T12:35:26+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "El Comodorense",
+  "autor": "El Comodorense",
+  "tipo": "nota",
+  "titulo": "El sucesor con el que sueña Karina Milei, la fórmula que busca instalar Massa y el dilema de Kicillof con CFK sin tobillera",
+  "texto": "La disputa por la continuidad del proyecto libertario profundiza las diferencias entre los Menem y Santiago Caputo. En paralelo, la pelea por la reelección indefinida de los intendentes bonaerenses condiciona el armado presidencial del peronismo.",
+  "url": "https://www.elcomodorense.net/el-sucesor-con-el-que-suena-karina-milei-la-formula-que-busca-instalar-massa-y-el-dilema-de-kicillof-con-cfk-sin-tobillera/",
+  "publicado": "2026-12-20T11:43:33+00:00",
+  "id": "2025c71da7f56f45",
+  "titulo_norm": "el sucesor con el que sueña karina milei la fórmula que busca instalar massa y el dilema de kicillof con cfk sin tobille",
+  "resumen": "Nota de análisis político sobre la disputa libertaria entre los Menem y Santiago Caputo por la sucesión, y la fórmula que busca instalar Massa para el peronismo, condicionada por la reelección de intendentes bonaerenses.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T09:08:29+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario de Cuyo (San Juan)",
   "autor": "Diario de Cuyo (San Juan)",
