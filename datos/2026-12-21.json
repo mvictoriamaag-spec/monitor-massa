@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Wild beim Wild",
+  "autor": "Wild beim Wild",
+  "tipo": "nota",
+  "titulo": "Massa: un tribunal frena la matanza de las palomas urbanas",
+  "texto": "El Consejo de Estado italiano suspende de forma cautelar el plan de la ciudad de Massa de matar a las palomas capturadas. Se centra en la vida de cada paloma individual.",
+  "url": "https://wildbeimwild.com/es/masa-staatsrat-detiene-matanza-palomas-urbanas/",
+  "publicado": "2026-12-21T16:30:00+00:00",
+  "id": "c2b49eebe5e32f13",
+  "titulo_norm": "massa un tribunal frena la matanza de las palomas urbanas",
+  "resumen": "Nota sobre la ciudad italiana de Massa: el Consejo de Estado suspende cautelarmente el plan municipal de matar palomas capturadas, centrándose en la vida de cada paloma. No menciona al político argentino.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T18:54:17+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Política Argentina",
   "autor": "Política Argentina",
