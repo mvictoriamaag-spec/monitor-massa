@@ -80,6 +80,22 @@
   "recolectado": "2026-12-20T17:21:03+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Alexis Guerrera pidió unidad en el peronismo y un frente amplio que integre a otros sectores",
+  "texto": "El presidente de la Cámara de Diputados, Alexis Guerrera, pidió unidad en el peronismo y afirmó que «solamente con el peronismo no alcanza». Habló de un frente amplio que integre a otros sectores.",
+  "url": "https://flipr.com.ar/buenos-aires/laprovinciaenvivo/alexis-guerrera-pidio-unidad-en-el-peronismo-y-un-frente-amplio-que-integre-a-otros-sectores/",
+  "publicado": "2026-12-20T13:21:46+00:00",
+  "id": "4b69d946528f3ea4",
+  "titulo_norm": "alexis guerrera pidió unidad en el peronismo y un frente amplio que integre a otros sectores",
+  "resumen": "Declaración de Alexis Guerrera, presidente de la Cámara de Diputados, que pidió unidad en el peronismo y un frente amplio con otros sectores, sosteniendo que «solamente con el peronismo no alcanza».",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T02:22:05+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Junín Digital",
   "autor": "Junín Digital",
