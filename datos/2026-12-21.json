@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario Jornada",
+  "autor": "Diario Jornada",
+  "tipo": "nota",
+  "titulo": "El PJ anunció el frente Unidos por Chubut, con el Chusoto, el Frente Renovador y los Camioneros",
+  "texto": "A través de un mensaje difundido en sus redes sociales, el Partido Justicialista provincial confirmó la conformación de un nuevo frente político, luego de semanas de conversaciones y negociaciones entre distintos sectores.",
+  "url": "https://www.diariojornada.com.ar/429242/politica/el_pj_anuncio_el_frente_unidos_por_chubut_con_el_chusoto_el_frente_renovador_y_los_camioneros",
+  "publicado": "2026-12-21T22:55:00+00:00",
+  "id": "57e9f8f0ecd69523",
+  "titulo_norm": "el pj anunció el frente unidos por chubut con el chusoto el frente renovador y los camioneros",
+  "resumen": "El PJ de Chubut anunció la conformación del frente \"Unidos por Chubut\", integrado por el Chusoto, el Frente Renovador y el gremio de Camioneros, tras semanas de negociaciones entre distintos sectores. Se menciona al Frente Renovador como espacio político que forma parte del acuerdo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T23:24:46+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Neuquino",
   "autor": "Diario Neuquino",
