@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura",
+  "texto": "La Legislatura de la provincia de Buenos Aires aprobó el pasado jueves 17 de diciembre el proyecto de ley contra el negacionismo de los crímenes de lesa humanidad cometidos durante la última dictadura cívico-militar, impulsado por la senadora bonaerense Malena Galmarini. La iniciativa había obtenido media sanción en el Senado provincial el 3 de diciembre … Continuar leyendo \"La Legislatura bonaerense aprobó el proyecto de Malena Galmarini para sancionar el negacionismo de la última dictadura\"",
+  "url": "https://www.lanoticiaweb.com.ar/la-legislatura-bonaerense-aprobo-el-proyecto-de-malena-galmarini-para-sancionar-el-negacionismo-de-la-ultima-dictadura/",
+  "publicado": "2026-12-21T20:43:59+00:00",
+  "id": "1545a7431206b717",
+  "titulo_norm": "la legislatura bonaerense aprobó el proyecto de malena galmarini para sancionar el negacionismo de la última dictadura",
+  "resumen": "La Legislatura bonaerense aprobó el proyecto de la senadora Malena Galmarini que sanciona el negacionismo de los crímenes de lesa humanidad de la última dictadura, tras su media sanción en el Senado provincial el 3 de diciembre.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T20:54:33+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Flipr.news",
   "autor": "Flipr.news",
   "tipo": "nota",
