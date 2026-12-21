@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "interior",
+  "fuente": "Aire de Santa Fe",
+  "autor": "Aire de Santa Fe",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano se sumó a la campaña solidaria de AIRE: donó cajas navideñas y destacó el compromiso de los santafesinos",
+  "texto": "Diego Giuliano visitó los estudios de AIRE, donó 30 cajas navideñas y destacó el compromiso de los santafesinos con una campaña que sigue a paso firme.",
+  "url": "https://www.airedesantafe.com.ar/santa-fe/diego-giuliano-se-sumo-la-campana-solidaria-aire-dono-cajas-navidenas-y-destaco-el-compromiso-los-santafesinos-n680853",
+  "publicado": "2026-12-21T13:45:00+00:00",
+  "id": "b7e3d3e30f46af41",
+  "titulo_norm": "diego giuliano se sumó a la campaña solidaria de aire donó cajas navideñas y destacó el compromiso de los santafesinos",
+  "resumen": "Diego Giuliano visitó los estudios de AIRE de Santa Fe y se sumó a su campaña solidaria navideña donando 30 cajas. Destacó el compromiso de los santafesinos con una iniciativa que continúa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T14:38:50+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Qué Pasa Salta",
   "autor": "Qué Pasa Salta",
   "tipo": "nota",
