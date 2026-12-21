@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Política Argentina",
+  "autor": "Política Argentina",
+  "tipo": "nota",
+  "titulo": "Milei no resiste archivo: el cruce con Massa que volvió a ser viral tras el salto del desempleo",
+  "texto": "La desocupación trepó al 8,3% en el tercer trimestre de 2026 y afecta a más de 1,2 millones de personas. En medio de la difusión de las cifras oficiales, volvió a circular un fragmento del debate presidencial de 2023 en el que el entonces candidato libertario le pidió a Sergio Massa que dejara de &ldquo;asustar a la gente&rdquo; con la pérdida de puestos de trabajo.",
+  "url": "https://www.politicargentina.com/notas/202612/77804-milei-no-resiste-archivo-el-cruce-con-massa-que-volvio-a-ser-viral-tras-el-salto-del-desempleo.html",
+  "publicado": "2026-12-21T15:49:05+00:00",
+  "id": "a5c9b3b17107e63e",
+  "titulo_norm": "milei no resiste archivo el cruce con massa que volvió a ser viral tras el salto del desempleo",
+  "resumen": "Una nota de Política Argentina recupera un fragmento del debate presidencial de 2023 en que Javier Milei le pidió a Sergio Massa que dejara de \"asustar a la gente\" con la pérdida de empleo. Reaparece tras conocerse una desocupación del 8,3% en el tercer trimestre de 2026.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T15:53:51+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "HoyMercedes",
   "autor": "HoyMercedes",
