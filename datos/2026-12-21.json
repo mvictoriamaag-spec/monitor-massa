@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "Axel Kicillof, Máximo Kirchner y Sergio Massa abrieron otra disputa por el control de la Justicia bonaerense",
+  "texto": "Seis proyectos buscan cambiar el mapa judicial. Los impulsa La Cámpora, el FR, sectores cercanos a intendentes y bloques opositores. Rechazo del gobernador.",
+  "url": "https://www.letrap.com.ar/judiciales/axel-kicillof-maximo-kirchner-y-sergio-massa-abrieron-otra-disputa-el-control-la-justicia-bonaerense-n5429168",
+  "publicado": "2026-12-21T21:19:00+00:00",
+  "id": "1b2b9cc69b92d888",
+  "titulo_norm": "axel kicillof máximo kirchner y sergio massa abrieron otra disputa por el control de la justicia bonaerense",
+  "resumen": "Seis proyectos para cambiar el mapa judicial bonaerense, impulsados por La Cámpora, el Frente Renovador, intendentes y bloques opositores, abrieron una disputa por el control de la Justicia entre Kicillof, Máximo Kirchner y Sergio Massa. El gobernador rechazó la iniciativa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T21:39:39+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
