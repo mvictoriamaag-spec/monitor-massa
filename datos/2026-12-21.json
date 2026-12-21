@@ -16,6 +16,22 @@
   "recolectado": "2026-12-21T20:54:33+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "Quiénes asoman en el semillero del Frente Renovador para la pelea en la Ciudad de Buenos Aires",
+  "texto": "El massismo porteño llegó a la Legislatura y busca crecer en 2027. Los sub-30, el despliegue territorial y la conexión con Juan Manuel Olmos.",
+  "url": "https://www.letrap.com.ar/politica/quienes-asoman-el-semillero-del-frente-renovador-la-pelea-la-ciudad-buenos-aires-n5429174",
+  "publicado": "2026-12-21T20:20:00+00:00",
+  "id": "06cc0f985cd5e018",
+  "titulo_norm": "quiénes asoman en el semillero del frente renovador para la pelea en la ciudad de buenos aires",
+  "resumen": "Letra P describe a los jóvenes menores de 30 que surgen en el semillero del Frente Renovador para la disputa electoral en la Ciudad de Buenos Aires. Señala que el massismo porteño llegó a la Legislatura y busca crecer en 2027, con despliegue territorial y vínculo con Juan Manuel Olmos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T21:09:34+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Flipr.news",
   "autor": "Flipr.news",
