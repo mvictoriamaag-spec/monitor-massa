@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Neuquino",
+  "autor": "Diario Neuquino",
+  "tipo": "nota",
+  "titulo": "Uno de cada dos hogares argentinos recurrió a sus ahorros, vendió bienes o necesitó ayuda para llegar a fin de mes,según informe de la Fundación Encuentro",
+  "texto": "El estudio, elaborado sobre datos del INDEC, reveló que el 50,1% de los hogares urbanos utilizó alguna de estas estrategias durante el segundo trimestre de 2026. La venta de pertenencias y los préstamos entre familiares alcanzaron sus niveles más elevados desde 2016. El deterioro también involucra a los sectores medios y a las familias con […]",
+  "url": "https://diarioneuquino.com.ar/uno-de-cada-dos-hogares-argentinos-recurrio-a-sus-ahorros-vendio-bienes-o-necesito-ayuda-para-llegar-a-fin-de-messegun-informe-de-la-fundacion-encuentro/",
+  "publicado": "2026-12-21T22:05:14+00:00",
+  "id": "12bb695176321b06",
+  "titulo_norm": "uno de cada dos hogares argentinos recurrió a sus ahorros vendió bienes o necesitó ayuda para llegar a fin de mes según ",
+  "resumen": "Informe de la Fundación Encuentro, elaborado con datos del INDEC, indica que el 50,1% de los hogares urbanos recurrió a ahorros, venta de bienes o ayuda para llegar a fin de mes en el segundo trimestre de 2026. Es una crítica al deterioro económico de los hogares.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T22:39:52+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Así es nuestra vida",
+  "autor": "Así es nuestra vida",
+  "tipo": "nota",
+  "titulo": "DIEGO GIULIANO ENTREGÓ 1.170 DIPLOMAS Y 200 CERTIFICADOS UNIVERSITARIOS DE LA ESCUELA DE OFICIOS EN ROSARIO",
+  "texto": "La Escuela de Oficios “La Santa Fe que viene” alcanzó 18 localidades del departamento Rosario, con 682 personas que incorporaron nuevas herramientas de formación laboral. El 83,7% de quienes recibieron diplomas son mujeres. La iniciativa ya registra 13.000 personas inscriptas en los 19 departamentos de la provincia. El diputado nacional Diego Giuliano encabezó en la […]",
+  "url": "https://asiesnuestravida.com.ar/diego-giuliano-entrego-1-170-diplomas-y-200-certificados-universitarios-de-la-escuela-de-oficios-en-rosario/",
+  "publicado": "2026-12-21T22:00:21+00:00",
+  "id": "4b011a048fdc7b15",
+  "titulo_norm": "diego giuliano entregó 1 170 diplomas y 200 certificados universitarios de la escuela de oficios en rosario",
+  "resumen": "Diego Giuliano encabezó la entrega de 1.170 diplomas y 200 certificados universitarios de la Escuela de Oficios \"La Santa Fe que viene\" en Rosario. Es una declaración propia de gestión sobre formación laboral, con 682 personas de 18 localidades y 13.000 inscriptos provinciales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-21T22:39:52+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Letra P",
   "autor": "Letra P",
