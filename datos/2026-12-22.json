@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "0221 (La Plata)",
+  "autor": "0221 (La Plata)",
+  "tipo": "nota",
+  "titulo": "La Provincia no multará por tomar mate en las rutas, pero frenará a los conductores para concientizarlos",
+  "texto": "El ministro de Transporte bonaerense, Martín Marinucci, explicó cómo serán los controles en las rutas y por qué detendrán a quienes tomen mate al volante.",
+  "url": "https://www.0221.com.ar/provincia/la-provincia-no-multara-tomar-mate-las-rutas-pero-frenara-los-conductores-concientizarlos-n139369",
+  "publicado": "2026-12-22T20:29:00+00:00",
+  "id": "f5db8c70ff6f8cc3",
+  "titulo_norm": "la provincia no multará por tomar mate en las rutas pero frenará a los conductores para concientizarlos",
+  "resumen": "El ministro de Transporte bonaerense, Martín Marinucci, explica cómo serán los controles en las rutas: no habrá multas por tomar mate al volante, pero sí detenciones para concientizar a los conductores. Declaración de gestión provincial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T20:42:54+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Chaves Digital",
   "autor": "Chaves Digital",
