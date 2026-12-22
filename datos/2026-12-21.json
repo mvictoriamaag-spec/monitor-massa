@@ -161,6 +161,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Formula 1",
+  "autor": "Formula 1",
+  "tipo": "nota",
+  "titulo": "Massa gets grid drop for ignoring yellow flags",
+  "texto": "Williams’ Felipe Massa will drop five places on the grid for the 2017 Formula 1 Pirelli Belgian Grand Prix after he failed to slow for double waved yellow flags during Saturday morning’s final practice at Spa-Francorchamps.",
+  "url": "https://www.formula1.com/es-ES/latest/article/massa-gets-grid-drop-for-ignoring-yellow-flags.uiXcVSXRrUiGimYuye2OK.uiXcVSXRrUiGimYuye2OK",
+  "publicado": "2026-12-21T17:49:42+00:00",
+  "id": "1b307ba1d072b5bb",
+  "titulo_norm": "massa gets grid drop for ignoring yellow flags",
+  "resumen": "Nota de Fórmula 1 sobre Felipe Massa, piloto de Williams, sancionado con cinco puestos menos en la parrilla del GP de Bélgica 2017 por no reducir la velocidad ante banderas amarillas dobles en la práctica. Otro Massa, no Sergio.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T04:55:33+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Wild beim Wild",
   "autor": "Wild beim Wild",
   "tipo": "nota",
