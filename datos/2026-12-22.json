@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano rechazó la desregulación del cabotaje y defendió el empleo argentino",
+  "texto": "El diputado rechazó el proyecto de desregulación de la Marina Mercante durante una sesión especial del 22 de diciembre y cuestionó la apertura del cabotaje a barcos extranjeros.",
+  "url": "https://elintransigente.com/2026/12/22/diego-giuliano-rechazo-desregulacion-cabotaje-defendio-empleo-argentino/",
+  "publicado": "2026-12-22T21:53:48+00:00",
+  "id": "1d8d57251c2962f0",
+  "titulo_norm": "diego giuliano rechazó la desregulación del cabotaje y defendió el empleo argentino",
+  "resumen": "El diputado Diego Giuliano rechazó, en una sesión especial del 22 de diciembre, el proyecto de desregulación de la Marina Mercante y cuestionó la apertura del cabotaje a barcos extranjeros, defendiendo el empleo argentino.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T22:43:06+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "C5N",
   "autor": "C5N",
   "tipo": "nota",
