@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "Hubo varios momentos de descontrol en Diputados, con Milei y su hermana en uno de los palcos",
+  "texto": "Los legisladores de UP pidieron que dos hombres se retiraran del recinto tras burlarse de una exposición de Jimena López que hablaba de “violación” de peronistas",
+  "url": "https://www.lanacion.com.ar/politica/se-desbando-la-sesion-en-diputados-tras-la-mencion-a-una-campana-digital-contra-el-peronismo-nid22122026/",
+  "publicado": "2026-12-22T22:02:34+00:00",
+  "id": "027335255c0ebf14",
+  "titulo_norm": "hubo varios momentos de descontrol en diputados con milei y su hermana en uno de los palcos",
+  "resumen": "En medio de momentos de descontrol en Diputados, legisladores de Unión por la Patria pidieron que dos hombres se retiraran del recinto por burlarse de una exposición de Jimena López sobre la “violación” de peronistas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T22:13:03+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "C5N",
   "autor": "C5N",
   "tipo": "nota",
