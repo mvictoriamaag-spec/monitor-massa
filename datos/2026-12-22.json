@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Redacción Norte",
+  "autor": "Redacción Norte",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini, ¿candidata a intendenta de Tigre en 2027?",
+  "texto": "La senadora provincial del Frente Renovador reconoció que analiza seriamente volver a competir por la intendencia. Defendió la alternancia política y cuestionó distintos aspectos de la gestión de Julio Zamora.",
+  "url": "https://www.redaccionnorte.com.ar/malena-galmarini-candidata-a-intendenta-de-tigre-en-2027/",
+  "publicado": "2026-12-22T08:00:00+00:00",
+  "id": "7144b7ac57ae2c2f",
+  "titulo_norm": "malena galmarini candidata a intendenta de tigre en 2027",
+  "resumen": "La senadora provincial del Frente Renovador Malena Galmarini reconoció que analiza seriamente volver a competir por la intendencia de Tigre. Defendió la alternancia política y cuestionó aspectos de la gestión de Julio Zamora.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T11:26:31+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Posta Noticias",
   "autor": "La Posta Noticias",
   "tipo": "nota",
