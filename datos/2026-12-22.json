@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Jimena López apuntó contra la militancia libertaria por una campaña contra el peronismo: \"Instalaron el odio como política de Estado\"",
+  "texto": "La diputada atribuyó al presidente Javier Milei responsabilidad por los mensajes y describió amenazas de violencia sexual contra mujeres peronistas durante una sesión en Diputados.",
+  "url": "https://elintransigente.com/2026/12/22/jimena-lopez-apunto-contra-militancia-libertaria-campana-contra-peronismo-instalaron-odio-como/",
+  "publicado": "2026-12-22T22:41:13+00:00",
+  "id": "dfd5c7ca3eec1723",
+  "titulo_norm": "jimena lópez apuntó contra la militancia libertaria por una campaña contra el peronismo instalaron el odio como política",
+  "resumen": "La diputada Jimena López criticó a la militancia libertaria por una campaña contra el peronismo y responsabilizó al presidente Javier Milei. Durante una sesión en Diputados denunció amenazas de violencia sexual contra mujeres peronistas y afirmó que instalaron el odio como política de Estado.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T22:58:23+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
   "tipo": "nota",
