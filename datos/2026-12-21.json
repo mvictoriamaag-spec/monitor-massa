@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Flipr.news",
+  "autor": "Flipr.news",
+  "tipo": "nota",
+  "titulo": "Drones con IA, Marinucci lanzó nuevas medidas para la seguridad vial en el verano",
+  "texto": "El ministro de Transporte bonaerense, Martín Marinucci, anunció la incorporación de tecnología de avanzada para el rastreo de conductas viales …",
+  "url": "https://flipr.com.ar/buenos-aires/periodicoparatodos/drones-con-ia-marinucci-lanzo-nuevas-medidas-para-la-seguridad-vial-en-el-verano/",
+  "publicado": "2026-12-22T02:22:00+00:00",
+  "id": "276cb4d528789a30",
+  "titulo_norm": "drones con ia marinucci lanzó nuevas medidas para la seguridad vial en el verano",
+  "resumen": "El ministro de Transporte bonaerense, Martín Marinucci, anunció la incorporación de drones con inteligencia artificial para vigilar conductas viales y reforzar la seguridad vial durante el verano. La nota es una noticia de gestión, sin crítica ni apoyo explícito.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T04:10:29+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Jornada",
   "autor": "Diario Jornada",
