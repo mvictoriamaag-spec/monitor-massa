@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Gritos y tensión en Diputados: desalojaron a dos militantes libertarios tras un cruce con legisladores de Unión por la Patria",
+  "texto": "Los jóvenes, que seguían el debate desde uno de los palcos, fueron acusados de reírse mientras la diputada Jimena López cuestionaba los discursos violentos de sectores de la militancia de La Libertad Avanza. Carlos Castagneto pidió que los retiraran y Sharif Menem intervino para desalojarlos. Leer más",
+  "url": "https://www.perfil.com/politica/gritos-y-tension-en-diputados-desalojaron-a-dos-militantes-libertarios-tras-un-cruce-con-legisladores-de-union-por-la-patria-a3cxk2x7A8UB",
+  "publicado": "2026-12-22T23:31:16+00:00",
+  "id": "4deadb49dc25727d",
+  "titulo_norm": "gritos y tensión en diputados desalojaron a dos militantes libertarios tras un cruce con legisladores de unión por la pa",
+  "resumen": "Dos militantes libertarios fueron desalojados de un palco de Diputados tras reírse mientras la diputada Jimena López cuestionaba los discursos violentos de sectores de La Libertad Avanza. Ella aparece como protagonista del cruce, en una sesión tensa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T23:43:26+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
   "tipo": "nota",
