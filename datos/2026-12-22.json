@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Chaves Digital",
+  "autor": "Chaves Digital",
+  "tipo": "nota",
+  "titulo": "Garibotti encabezó en Gonzales Chaves la cumbre del Frente Renovador de la sexta sección",
+  "texto": "El referente local encabezó el sábado próximo pasado una cumbre seccional con la presencia de legisladores, funcionarios provinciales e intendentes. El encuentro consolidó el armado territorial del espacio y ratificó el respaldo a la conducción de Sergio Massa de cara al próximo escenario electoral. Con una convocatoria que superó todas las expectativas y confirmó su […]",
+  "url": "https://chavesdigital.com.ar/garibotti-encabezo-en-gonzales-chaves-la-cumbre-del-frente-renovador-de-la-sexta-seccion/",
+  "publicado": "2026-12-22T19:22:53+00:00",
+  "id": "80302f36a7da8bf8",
+  "titulo_norm": "garibotti encabezó en gonzales chaves la cumbre del frente renovador de la sexta sección",
+  "resumen": "Garibotti encabezó en Gonzales Chaves una cumbre seccional del Frente Renovador con legisladores, funcionarios e intendentes. El encuentro consolidó el armado territorial y ratificó el respaldo a la conducción de Sergio Massa de cara a la próxima elección.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T19:27:44+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "infocronos.com.ar",
   "autor": "infocronos.com.ar",
   "tipo": "nota",
