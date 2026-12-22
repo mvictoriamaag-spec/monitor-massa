@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Economista - Últimas noticias económicas y financieras",
+  "autor": "El Economista - Últimas noticias económicas y financieras",
+  "tipo": "nota",
+  "titulo": "De Mendiguren: \"Estamos más cerca del modelo de Nigeria que del de Noruega\"",
+  "texto": "\"¿Qué querés ser: Noruega o Nigeria? El Congo, por ejemplo, tiene el 70% del cobalto en el mundo. ¿Y, le sirve de algo? El 60% de su población vive con menos de dos dólares diarios. Se pueden tener los recursos e ir a un modelo extractivo o, en cambio, ir al desarrollo\", sentencia el dirigente industrial.",
+  "url": "https://eleconomista.com.ar/economia/de-mendiguren-estamos-mas-cerca-modelo-nigeria-noruega-n100724",
+  "publicado": "2026-12-22T11:37:00+00:00",
+  "id": "1f291f342f2941da",
+  "titulo_norm": "de mendiguren estamos más cerca del modelo de nigeria que del de noruega",
+  "resumen": "José Ignacio De Mendiguren advierte que Argentina está más cerca del modelo extractivo de Nigeria que del de Noruega. Usa el ejemplo del Congo, con gran parte del cobalto mundial pero pobreza extendida, y plantea elegir entre extracción y desarrollo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T12:41:47+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Redacción Norte",
   "autor": "Redacción Norte",
