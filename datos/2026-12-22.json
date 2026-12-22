@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "infocronos.com.ar",
+  "autor": "infocronos.com.ar",
+  "tipo": "nota",
+  "titulo": "El massismo envía señales: buscará llegar a 2027 con listas propias en los 135 municipios bonaerenses",
+  "texto": "",
+  "url": "https://infocronos.com.ar/nota/59495/el-massismo-envia-senales-buscara-llegar-a-2027-con-listas-propias-en-los-135-municipios-bonaerenses/",
+  "publicado": "2026-12-22T18:56:51+00:00",
+  "id": "2611b4fe51f3b2ab",
+  "titulo_norm": "el massismo envía señales buscará llegar a 2027 con listas propias en los 135 municipios bonaerenses",
+  "resumen": "Nota que anticipa una estrategia electoral del massismo: buscaría llegar a 2027 con listas propias en los 135 municipios bonaerenses, en línea con el espacio liderado por Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T19:12:48+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Del Sur Diario",
   "autor": "Del Sur Diario",
   "tipo": "nota",
