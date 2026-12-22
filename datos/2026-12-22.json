@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "C5N",
+  "autor": "C5N",
+  "tipo": "nota",
+  "titulo": "Escándalo en la Cámara de Diputados por las referencias a la \"violación\" de peronistas: pidieron echar a dos personas",
+  "texto": "En medio de la sesión de hoy se vivió un momento de altisima tensión en la Cámara baja, cuando dos presuntos militantes libertarios se burlaron desde los palcos del discurso de la diputada Jimena López, quien denunciaba el clima de hostilidad política que se transmite desde sectores cercanos al Gobierno, con el apoyo del Presidente.",
+  "url": "https://www.c5n.com/politica/escandalo-la-camara-diputados-las-referencias-la-violacion-peronistas-pidieron-echar-dos-personas-n257825",
+  "publicado": "2026-12-22T21:34:00+00:00",
+  "id": "475106e9c2b6a941",
+  "titulo_norm": "escándalo en la cámara de diputados por las referencias a la violación de peronistas pidieron echar a dos personas",
+  "resumen": "Durante una sesión en Diputados, dos presuntos militantes libertarios se burlaron desde los palcos del discurso de la diputada Jimena López, quien denunciaba el clima hostil de sectores cercanos al Gobierno. Generó escándalo y pedido de expulsión de ambos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T21:43:09+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "0221 (La Plata)",
   "autor": "0221 (La Plata)",
