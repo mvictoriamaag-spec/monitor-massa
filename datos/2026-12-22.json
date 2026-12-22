@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Agroempresario",
+  "autor": "Agroempresario",
+  "tipo": "nota",
+  "titulo": "De Mendiguren plantea una estrategia de desarrollo industrial",
+  "texto": "El ex titular de la UIA propone integrar la energía y la minería con las pymes nacionales, impulsar la innovación y generar empleo",
+  "url": "https://agroempresario.com/publicacion/124885/de-mendiguren-plantea-una-estrategia-de-desarrollo-industrial/",
+  "publicado": "2026-12-22T13:02:33+00:00",
+  "id": "f220ad07fe03e364",
+  "titulo_norm": "de mendiguren plantea una estrategia de desarrollo industrial",
+  "resumen": "José Ignacio De Mendiguren, ex titular de la UIA, propone una estrategia de desarrollo industrial que integre energía y minería con pymes nacionales, impulse la innovación y genere empleo. Es una propuesta propia del dirigente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T13:41:50+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Séptima Sección",
   "autor": "Séptima Sección",
   "tipo": "nota",
