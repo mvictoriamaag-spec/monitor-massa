@@ -1,6 +1,38 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Formula Live Pulse",
+  "autor": "Formula Live Pulse",
+  "tipo": "nota",
+  "titulo": "Qué decidirá el Tribunal Supremo en la apelación de Massa en la F1",
+  "texto": "El Tribunal Supremo del Reino Unido verá tres apelaciones vinculadas los días 1 a 3 de febrero de 2027. Esto es lo que considerarán los jueces y por qué",
+  "url": "https://blog.f1livepulse.com/es/que-decidira-el-tribunal-supremo-en-la-apelacion-de-massa-en-la-f1",
+  "publicado": "2026-12-22T17:49:11+00:00",
+  "id": "4f069d1f2bb154e2",
+  "titulo_norm": "qué decidirá el tribunal supremo en la apelación de massa en la f1",
+  "resumen": "Nota sobre la apelación ante el Tribunal Supremo del Reino Unido en un caso de Massa vinculado a la Fórmula 1, con audiencias previstas entre el 1 y el 3 de febrero de 2027. No se refiere al dirigente argentino.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T17:57:58+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "Massa le aconseja a Llaryora unir al peronismo contra Milei: \"En octubre te convertis en un actor central\"",
+  "texto": "\"Un 45% de los cordobeses no quieren a Milei\", le dijo el lĂ­der del Frente Renovador. Le ofrece que arme las listas nacionales para octubre.",
+  "url": "https://www.lapoliticaonline.com/cordoba/massa-le-aconseja-a-llaryora-que-una-a-todo-el-peronismo-contra-milei/",
+  "publicado": "2026-12-22T17:43:57+00:00",
+  "id": "9d5b1b98aa15d844",
+  "titulo_norm": "massa le aconseja a llaryora unir al peronismo contra milei en octubre te convertis en un actor central",
+  "resumen": "Sergio Massa aconseja a Llaryora (Córdoba) unir al peronismo contra Milei y le ofrece armar las listas nacionales para octubre. Afirma que el 45% de los cordobeses no quiere a Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T17:57:58+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Prensa Obrera",
   "autor": "Prensa Obrera",
   "tipo": "nota",
