@@ -48,6 +48,22 @@
   "recolectado": "2026-12-21T22:39:52+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "La Gaceta (Tucumán)",
+  "autor": "La Gaceta (Tucumán)",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Villarruel a su asunción, excluyó a Milei y crece la tensión con la Casa Rosada",
+  "texto": "También fueron invitados Cristina Kirchner, Mauricio Macri, Alberto Fernández, Eduardo Duhalde, Axel Kicillof y Sergio Massa, entre otros dirigentes.",
+  "url": "https://www.lagaceta.com.ar/nota/1167979/mundo/lula-invito-villarruel-asuncion-excluyo-milei-crece-tension-casa-rosada.html",
+  "publicado": "2026-12-21T21:38:00+00:00",
+  "id": "5089bc13204d04a8",
+  "titulo_norm": "lula invitó a villarruel a su asunción excluyó a milei y crece la tensión con la casa rosada",
+  "resumen": "Lula invitó a su asunción a Villarruel, Cristina Kirchner, Macri, Alberto Fernández, Duhalde, Kicillof y Sergio Massa, y dejó afuera a Milei, lo que aumenta la tensión con la Casa Rosada. Massa aparece como uno de los invitados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-22T01:25:09+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Letra P",
   "autor": "Letra P",
