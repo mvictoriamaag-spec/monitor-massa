@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "La UCR se sumó a La Cámpora y al Frente Renovador y le mete presión a Magario",
+  "texto": "A través de un comunicado conjunto, intendentes y legisladores radicales reclamaron que ambas cámaras abran el recinto antes de fin de año para destrabar recursos para las comunas. La movida confluye con el pedido que ya impulsaron La Cámpora y el Frente Renovador en el Senado para votar los 266 pliegos judiciales. Santalla presiona por redes para sesionar. La nota La UCR se sumó a La Cámpora y al Frente Renovador y le mete presión a Magario se publicó primero en Infocielo . Escrita por Gonzalo Seoane Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/la-ucr-se-sumo-a-la-campora-y-al-frente-renovador-y-le-mete-presion-a-magario",
+  "publicado": "2026-12-23T16:39:45+00:00",
+  "id": "ab588584769c566e",
+  "titulo_norm": "la ucr se sumó a la cámpora y al frente renovador y le mete presión a magario",
+  "resumen": "Intendentes y legisladores radicales reclaman en un comunicado que ambas cámaras sesionen antes de fin de año para destrabar recursos a las comunas. Coincide con el pedido de La Cámpora y el Frente Renovador en el Senado para votar 266 pliegos judiciales, presionando a Magario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T16:45:29+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Big Bang! News",
   "autor": "Big Bang! News",
