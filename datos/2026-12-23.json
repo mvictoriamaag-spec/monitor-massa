@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Voz del Pueblo",
+  "autor": "La Voz del Pueblo",
+  "tipo": "nota",
+  "titulo": "Garibotti encabezó en Chaves la cumbre del Frente Renovador",
+  "texto": "El referente chavense encabezó recientemente una cumbre seccional con la presencia de legisladores, funcionarios provinciales e intendentes. El encuentro consolidó el armado territorial del espacio y ratificó el respaldo a la conducción de Sergio Massa de cara al próximo escenario electoral",
+  "url": "https://www.lavozdelpueblo.com.ar/garibotti-encabezo-en-chaves-la-cumbre-del-frente-renovador",
+  "publicado": "2026-12-23T22:03:01+00:00",
+  "id": "4ada5ca5ba2f34d0",
+  "titulo_norm": "garibotti encabezó en chaves la cumbre del frente renovador",
+  "resumen": "Garibotti, referente de Chaves, encabezó una cumbre seccional del Frente Renovador con legisladores, funcionarios provinciales e intendentes. El encuentro consolidó el armado territorial y ratificó el respaldo a la conducción de Sergio Massa de cara a la próxima elección.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T23:46:25+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Rock Culture",
   "autor": "Rock Culture",
   "tipo": "nota",
