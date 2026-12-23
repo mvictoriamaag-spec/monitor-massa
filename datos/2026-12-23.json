@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Rock Culture",
+  "autor": "Rock Culture",
+  "tipo": "nota",
+  "titulo": "Noticias: JUSTLANDED, Chris Lozano, POTHOS, Saul Ricco, Winter TV, Tierra3, Salad Days., Put to Pain, Düül Suns, Mateus Vago, MASSA, Alkera, Esprit D’Air, Learned Behavior, Mager BooBoo, Nico Lenz, Dan Butterfield, The Bitter Sweet, Opal Tribe, Aric",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQ1FnX2gwUDBiU3h1OXpzRlU2T1lxV1hObGxyWi1mZTZVSXVTbGU4QXRVWVJzUGI4MC1pUmlHa0JLeUswcjloRUtWN0hFM1hTQk9nRF9CeUlJeGZFZTBxWlZnZzhlaXNkZ0pQN2Njb3NZUXdYSjBha2dtcXhNSEI5S3c3NjRrMTBYeURKM1ZmUlRiT2dZSkFRNlRSSEFXSGMxX1hpTDY5cHZ6R0FEMGdDR3k3NFpTRGoyUWh0Q252d0ZHYTg2VHdmblFWWThOYnV6REltWUZTMzN5ZmJ3aGVmVmpOb1ctZzZOV3V3Rno2Mzk1OVZNOVhrNjdldHlScEFtYjFCN21STmFxcFVZMVRfWVN3VDREZ3ZEeEpZcHhQTUExOVlCeXl4TA?oc=5",
+  "publicado": "2026-12-23T21:48:22+00:00",
+  "id": "91cfea9af0b109e4",
+  "titulo_norm": "noticias justlanded chris lozano pothos saul ricco winter tv tierra3 salad days put to pain düül suns mateus vago massa ",
+  "resumen": "Nota de música de Rock Culture con un listado de novedades de bandas y artistas internacionales. \"MASSA\" aparece como nombre de una banda del listado, sin relación con el político Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T22:01:21+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Prisionero en Argentina",
   "autor": "Prisionero en Argentina",
   "tipo": "nota",
