@@ -32,6 +32,22 @@
   "recolectado": "2026-12-23T12:45:03+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Martín Menem le respondió a Cecilia Moreau tras su denuncia por la presencia de personal armado en Diputados",
+  "texto": "Menem sostuvo que el operativo de seguridad respondió a la visita de Javier Milei, quien siguió parte de la sesión desde uno de los palcos de Diputados.",
+  "url": "https://elintransigente.com/2026/12/23/martin-menem-le-respondio-cecilia-moreau-denuncia-presencia-personal-armado-diputados/",
+  "publicado": "2026-12-23T12:04:24+00:00",
+  "id": "5ae6858084f62fa3",
+  "titulo_norm": "martín menem le respondió a cecilia moreau tras su denuncia por la presencia de personal armado en diputados",
+  "resumen": "Martín Menem respondió a la denuncia de Cecilia Moreau sobre la presencia de personal armado en Diputados. Menem explicó que el operativo de seguridad fue por la visita de Javier Milei, quien siguió parte de la sesión desde un palco.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T13:30:08+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Flashscore.es",
   "autor": "Flashscore.es",
