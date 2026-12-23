@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Flashscore.es",
+  "autor": "Flashscore.es",
+  "tipo": "nota",
+  "titulo": "Traspasos de Alessandra Padulo",
+  "texto": "Consulte el historial de traspasos de Alessandra Padulo (Campobasso) en Flashscore.es, noticias y estadísticas de su carrera.",
+  "url": "https://www.flashscore.es/jugador/padulo-alessandra/t8gBHS9s/traspasos/",
+  "publicado": "2026-12-23T04:13:54+00:00",
+  "id": "df1c3269cb2dce5b",
+  "titulo_norm": "traspasos de alessandra padulo",
+  "resumen": "Página de estadísticas de Flashscore con el historial de traspasos y la carrera de Alessandra Padulo, jugadora del Campobasso. Es una homónima de Luciana Padulo, no tiene relación con el Frente Renovador ni con Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T11:59:52+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diario Hoy En la noticia",
   "autor": "Diario Hoy En la noticia",
   "tipo": "nota",
