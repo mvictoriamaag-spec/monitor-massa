@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Prisionero en Argentina",
+  "autor": "Prisionero en Argentina",
+  "tipo": "nota",
+  "titulo": "¡MONTONEROS AL ATAQUE! APRUEBAN LEY BOZAL DE MALENA GALMARINI",
+  "texto": "♠ Por Miguel Prestofelippo. La Legislatura bonaerense aprobó el alarmante proyecto impulsado por la Senadora MALENA GALMARINI (espacio peronista,esposa de SERGIO MASSA), que previene y sanciona el negacionismo del terrorismo de Estado. Quien no cumpla con dicha ley, se le aplicarán sanciones y multas que van de los 40 a 80 millones de pesos y",
+  "url": "https://prisioneroenargentina.com/montoneros-al-ataque-aprueban-ley-bozal-de-malena-galmarini/",
+  "publicado": "2026-12-23T20:12:53+00:00",
+  "id": "5df16e2cc5771690",
+  "titulo_norm": "montoneros al ataque aprueban ley bozal de malena galmarini",
+  "resumen": "Medio de tono crítico califica como \"ley bozal\" el proyecto de la senadora Malena Galmarini aprobado por la Legislatura bonaerense, que sanciona el negacionismo del terrorismo de Estado con multas de 40 a 80 millones de pesos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T20:46:06+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
