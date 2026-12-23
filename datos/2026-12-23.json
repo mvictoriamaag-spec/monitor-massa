@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Desalambrar",
+  "autor": "Desalambrar",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador levanta la copa y pone a Damián Contreras en carrera por Moreno",
+  "texto": "El Frente Renovador cerró el año con un brindis en el Instituto Pensar Moreno. Nazareno La Gamba, Carola Hernández y Ezequiel Wajncer ratificaron a Damián Contreras como candidato para disputar el …",
+  "url": "https://desalambrar.com.ar/el-frente-renovador-levanta-la-copa-y-pone-a-damian-contreras-en-carrera-por-moreno/",
+  "publicado": "2026-12-23T23:04:00+00:00",
+  "id": "4065d265ebdf5335",
+  "titulo_norm": "el frente renovador levanta la copa y pone a damián contreras en carrera por moreno",
+  "resumen": "Desalambrar informa que el Frente Renovador cerró el año con un brindis en el Instituto Pensar Moreno, donde Nazareno La Gamba, Carola Hernández y Ezequiel Wajncer ratificaron a Damián Contreras como candidato para disputar Moreno.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T23:16:28+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Rock Culture",
   "autor": "Rock Culture",
   "tipo": "nota",
