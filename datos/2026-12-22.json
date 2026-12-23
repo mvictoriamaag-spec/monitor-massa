@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "\"Solo así pueden sancionar leyes\": Cecilia Moreau denunció personal con armas largas en plena sesión",
+  "texto": "La diputada pidió retirar las armas durante el debate del Presupuesto 2027 y cuestionó a Martín Menem cuando interrumpió su intervención en la Cámara baja.",
+  "url": "https://elintransigente.com/2026/12/22/solo-asi-pueden-sancionar-leyes-cecilia-moreau-denuncio-personal-armas-largas-plena-sesion/",
+  "publicado": "2026-12-23T00:28:26+00:00",
+  "id": "4782a18ea87a64c6",
+  "titulo_norm": "solo así pueden sancionar leyes cecilia moreau denunció personal con armas largas en plena sesión",
+  "resumen": "La diputada Cecilia Moreau denunció la presencia de personal con armas largas durante el debate del Presupuesto 2027 en la Cámara baja y pidió retirarlas. Cuestionó a Martín Menem por interrumpir su intervención.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T01:21:39+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
