@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Big Bang! News",
+  "autor": "Big Bang! News",
+  "tipo": "nota",
+  "titulo": "Cecilia Moreau denunció armas largas en el Congreso: \"Solo así pueden sancionar leyes\"",
+  "texto": "La vicepresidenta primera de Diputados interrumpió a Juan Grabois, le exigió a Martín Menem que retirara al efectivo armado y terminó a los gritos. ¿Quién era el hombre armado?",
+  "url": "https://www.bigbangnews.com/politica/cecilia-moreau-denuncio-armas-largas-congreso-solo-asi-pueden-sancionar-leyes-n104327",
+  "publicado": "2026-12-23T14:18:52+00:00",
+  "id": "c01a0ded50257a40",
+  "titulo_norm": "cecilia moreau denunció armas largas en el congreso solo así pueden sancionar leyes",
+  "resumen": "Cecilia Moreau, vicepresidenta primera de Diputados, denunció la presencia de armas largas en el Congreso. Interrumpió a Juan Grabois, exigió a Martín Menem que retirara a un efectivo armado y terminó discutiendo a los gritos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T14:30:13+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Termometro",
   "autor": "El Termometro",
