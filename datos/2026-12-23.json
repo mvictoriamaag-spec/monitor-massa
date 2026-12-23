@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "El Termometro",
+  "autor": "El Termometro",
+  "tipo": "nota",
+  "titulo": "Russo: “Sergio Massa sería el mejor presidente para la Argentina”",
+  "texto": "El presidente del HCD de Lanús y presidente del Club Lanús, Nicolás Russo, dialogó con El Termómetro y realizó un",
+  "url": "https://eltermometroweb.com/2026/12/russo-sergio-massa-seria-el-mejor-presidente-para-la-argentina/",
+  "publicado": "2026-12-23T12:51:59+00:00",
+  "id": "68a312bc04eaf06a",
+  "titulo_norm": "russo sergio massa sería el mejor presidente para la argentina",
+  "resumen": "Nicolás Russo, presidente del HCD de Lanús y del Club Lanús, afirma en una entrevista con El Termómetro que Sergio Massa sería el mejor presidente para la Argentina. Es una declaración de apoyo hacia Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-23T13:00:04+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Política y Medios",
   "autor": "Política y Medios",
