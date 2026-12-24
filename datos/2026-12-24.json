@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "La Nación",
+  "autor": "La Nación",
+  "tipo": "nota",
+  "titulo": "La entrevista Milei-Rosemblat: los referentes del peronismo guardaron silencio, pero en la oposición destacaron el traspié con $LIBRA",
+  "texto": "A diferencia de los festejos en el Gabinete, no hubo menciones de Cristina Kirchner, Axel Kicillof o Sergio Massa; pero la contradicción presidencial por la criptomoneda se viralizó",
+  "url": "https://www.lanacion.com.ar/politica/la-entrevista-milei-rosemblat-los-referentes-del-peronismo-guardaron-silencio-pero-en-la-oposicion-nid24122026/",
+  "publicado": "2026-12-24T19:50:10+00:00",
+  "id": "4008d09ae8136707",
+  "titulo_norm": "la entrevista milei rosemblat los referentes del peronismo guardaron silencio pero en la oposición destacaron el traspié",
+  "resumen": "Sobre la entrevista de Milei con Rosemblat: los referentes peronistas guardaron silencio y, a diferencia de los festejos del Gabinete, no hubo menciones de Sergio Massa, Cristina Kirchner ni Kicillof. La oposición destacó la contradicción presidencial sobre $LIBRA.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T20:04:15+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Vox Populi",
   "autor": "Vox Populi",
