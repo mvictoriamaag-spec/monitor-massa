@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "ICN Diario",
+  "autor": "ICN Diario",
+  "tipo": "nota",
+  "titulo": "El espectáculo del desborde: Cecilia Moreau y la política del grito",
+  "texto": "Preocupa, a su vez, el desborde emocional de la legisladora ultrakirchnerista que \"inventó\" y vio fantasmas donde no los había",
+  "url": "https://icndiario.com/2026/12/el-espectaculo-del-desborde-cecilia-moreau-y-la-politica-del-grito",
+  "publicado": "2026-12-24T13:51:00+00:00",
+  "id": "9f2a8b036d8c9451",
+  "titulo_norm": "el espectáculo del desborde cecilia moreau y la política del grito",
+  "resumen": "Columna crítica de ICN Diario que cuestiona el tono de la legisladora Cecilia Moreau, a quien describe como una figura del ultrakirchnerismo con un \"desborde emocional\" que habría visto fantasmas donde no los había.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T14:18:21+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
