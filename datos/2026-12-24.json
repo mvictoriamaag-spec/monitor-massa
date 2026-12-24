@@ -32,6 +32,22 @@
   "recolectado": "2026-12-24T13:03:00+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "wapa.tv",
+  "autor": "wapa.tv",
+  "tipo": "nota",
+  "titulo": "Massa, Navidad a lo italiano y con pasta fresca en Puerto Rico",
+  "texto": "El establecimiento en San Juan vende panes al estilo italiano y le provee a diferentes industrias en la isla productos de alta calidad.",
+  "url": "https://wapa.tv/noticias/estilodevida/massa-navidad-a-lo-italiano-y-con-pasta-fresca-en-puerto-rico/article_ab839317-c1da-48bb-9797-ea3fc0e7b13d.html",
+  "publicado": "2026-12-24T11:38:00+00:00",
+  "id": "bda6d699e18864db",
+  "titulo_norm": "massa navidad a lo italiano y con pasta fresca en puerto rico",
+  "resumen": "Nota sobre un establecimiento de San Juan, Puerto Rico, que elabora panes al estilo italiano y pasta fresca para la Navidad y provee productos a industrias de la isla. El apellido Massa corresponde al negocio, no al dirigente Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T14:03:14+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
