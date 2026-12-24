@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Arrieta respaldó a Cecilia Moreau tras el cruce con Martín Menem: “Qué ovarios”",
+  "texto": "La diputada mendocina elogió a su colega en X luego de que denunciara la presencia de personal armado en los pasillos del Congreso durante el debate del Presupuesto 2027.",
+  "url": "https://elintransigente.com/2026/12/24/arrieta-respaldo-cecilia-moreau-cruce-martin-menem-ovarios/",
+  "publicado": "2026-12-24T21:07:19+00:00",
+  "id": "048e3c18e4566bcc",
+  "titulo_norm": "arrieta respaldó a cecilia moreau tras el cruce con martín menem qué ovarios",
+  "resumen": "La diputada mendocina Arrieta respaldó en X a Cecilia Moreau tras su cruce con Martín Menem, al denunciar personal armado en los pasillos del Congreso durante el debate del Presupuesto 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T21:19:17+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
   "tipo": "nota",
