@@ -97,6 +97,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "El nuevo videojuego que enfrenta a los políticos argentinos: Milei, CFK, Massa, Villarruel y Bregman, a las trompadas",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdlNyeXBoZUFNMG9aclVqU01oNzZzTFlUNmc0LTE3R19HNVQ1bnFEbEpWM1NuUzJUcWFReUxjd29oVm85a0U5dVdEcWdtc3VKMl93aVNaN0MxWkpxM2hQMGNESWtaZWdnb3I1REloM2xiZkRHSnE0Mm5PRG9PZy1HZ21Zc1ZpT1ByN25rVlJlSFViT0U3VzJGZ0FYeV9HbzFic2kyRmlVcWphS0dwZm9idU14Z3VnRldraU9MckljWV93d3Z0djBxLVBfWWNldy1oUU5hSEpVTEVOclNIN1dqSThhWlZTdw?oc=5",
+  "publicado": "2026-12-24T15:06:42+00:00",
+  "id": "0076456f98076feb",
+  "titulo_norm": "el nuevo videojuego que enfrenta a los políticos argentinos milei cfk massa villarruel y bregman a las trompadas",
+  "resumen": "Perfil informa sobre un videojuego de peleas que enfrenta a políticos argentinos como Milei, Cristina Fernández, Massa, Villarruel y Bregman. Massa aparece como personaje del juego, en tono satírico.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T19:19:00+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "ICN Diario",
   "autor": "ICN Diario",
   "tipo": "nota",
