@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Enterate Noticias",
+  "autor": "Enterate Noticias",
+  "tipo": "nota",
+  "titulo": "Tras el fallo de la Corte contra la reelección de Insfrán, Cristina y Massa se inclinan por Manzur para competir en 2027",
+  "texto": "El fallo contra Gildo Insfrán encendió las alarmas ante una eventual impugnación a Osvaldo Jaldo. No descartan un acuerdo de unidad en el peronismo tucumano.",
+  "url": "https://www.enteratenoticias.com.ar/politica/tras-fallo-corte-cristina-massa-se-inclinan-por-manzur-tucuman/",
+  "publicado": "2026-12-24T17:16:53+00:00",
+  "id": "6501dec6fd793566",
+  "titulo_norm": "tras el fallo de la corte contra la reelección de insfrán cristina y massa se inclinan por manzur para competir en 2027",
+  "resumen": "Tras un fallo de la Corte contra la reelección de Gildo Insfrán, Cristina y Sergio Massa se inclinan por Manzur para competir en 2027. El fallo encendió alarmas ante una eventual impugnación a Osvaldo Jaldo, y no descartan un acuerdo de unidad en el peronismo tucumano.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T17:18:33+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Del Sur Diario",
   "autor": "Del Sur Diario",
   "tipo": "nota",
