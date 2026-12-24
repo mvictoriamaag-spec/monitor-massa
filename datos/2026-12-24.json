@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "concordia1021digital.com.ar",
+  "autor": "concordia1021digital.com.ar",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel afirmó que Concordia es una de las intendencias que puede recuperar el PJ y acusó a Frigerio de interferir en la interna",
+  "texto": "",
+  "url": "https://concordia1021digital.com.ar/2026/12/24/guillermo-michel-afirmo-que-concordia-es-una-de-las-intendencias-que-puede-recuperar-el-pj-y-acuso-a-frigerio-de-interferir-en-la-interna/",
+  "publicado": "2026-12-24T17:30:11+00:00",
+  "id": "c77db1c29443afc7",
+  "titulo_norm": "guillermo michel afirmó que concordia es una de las intendencias que puede recuperar el pj y acusó a frigerio de interfe",
+  "resumen": "Guillermo Michel afirmó que Concordia es una de las intendencias que el PJ puede recuperar y acusó a Frigerio de interferir en la interna del partido.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T18:03:58+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Enterate Noticias",
   "autor": "Enterate Noticias",
   "tipo": "nota",
