@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Vox Populi",
+  "autor": "Vox Populi",
+  "tipo": "nota",
+  "titulo": "La política a las piñas: el insólito videojuego que enfrenta a Milei, Massa y otros dirigentes",
+  "texto": "Inspirado en clásicos como Mortal Kombat y Street Fighter, el juego reúne a las principales figuras de la política nacional, les otorga superpoderes y recrea escenarios emblemáticos del país.",
+  "url": "https://www.voxpopuli.net.ar/es-viral/la-politica-a-las-pinas-el-insolito-videojuego-que-enfrenta-a-milei-massa-y-otros-dirigentes/",
+  "publicado": "2026-12-24T18:24:53+00:00",
+  "id": "a40145ccc0b5407a",
+  "titulo_norm": "la política a las piñas el insólito videojuego que enfrenta a milei massa y otros dirigentes",
+  "resumen": "Vox Populi presenta un videojuego de peleas inspirado en Mortal Kombat y Street Fighter, con figuras de la política nacional como Javier Milei y Sergio Massa, a quienes da superpoderes. Es una nota de entretenimiento con tono satírico.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T19:03:58+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "concordia1021digital.com.ar",
   "autor": "concordia1021digital.com.ar",
   "tipo": "nota",
