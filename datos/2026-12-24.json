@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "InfoPlatense",
+  "autor": "InfoPlatense",
+  "tipo": "nota",
+  "titulo": "Kicillof, Cristina y Massa no hablaron de la entrevista de Milei, pero la oposición puso la lupa en lo que dijo sobre $LIBRA",
+  "texto": "Tras la entrevista de Milei con Rosemblat, Kicillof, Cristina y Massa no hablaron. La oposición apuntó a su frase sobre $LIBRA y Paulón pedirá ampliar el juicio político",
+  "url": "https://www.infoplatense.com.ar/kicillof-cristina-y-massa-no-hablaron-de-la-entrevista-de-milei-pero-la-oposicion-puso-la-lupa-en-lo-que-dijo-sobre-libra/",
+  "publicado": "2026-12-24T22:19:35+00:00",
+  "id": "30cad4bd8bbd498f",
+  "titulo_norm": "kicillof cristina y massa no hablaron de la entrevista de milei pero la oposición puso la lupa en lo que dijo sobre libr",
+  "resumen": "Kicillof, Cristina y Massa no comentaron la entrevista de Milei con Rosemblat, mientras la oposición cuestiona una frase de Milei sobre $LIBRA. Paulón pedirá ampliar el juicio político.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T22:34:19+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
