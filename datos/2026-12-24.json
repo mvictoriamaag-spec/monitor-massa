@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "Tras el fallo de la Corte, Cristina y Massa se inclinan por Manzur para competir en Tucumán",
+  "texto": "El fallo contra Insfrán alimentó la lectura que los jueces podrían impugnar al gobernador Jaldo. No descartan un acuerdo de unidad.",
+  "url": "https://www.lapoliticaonline.com/politica/tras-el-fallo-de-la-corte-cristina-y-massa-se-inclinan-por-manzur-para-competir-en-tucuman/",
+  "publicado": "2026-12-24T13:51:00+00:00",
+  "id": "7f32cb9726e409ac",
+  "titulo_norm": "tras el fallo de la corte cristina y massa se inclinan por manzur para competir en tucumán",
+  "resumen": "Tras un fallo de la Corte contra el gobernador Insfrán, Cristina y Sergio Massa se inclinan por Manzur para competir en Tucumán, sin descartar un acuerdo de unidad. La nota sugiere que los jueces podrían impugnar a Jaldo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T15:03:21+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
