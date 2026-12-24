@@ -49,6 +49,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "HOY ROJAS",
+  "autor": "HOY ROJAS",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió con productores rurales y transportistas en Chacabuco para analizar la caída de rentabilidad del sector",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vUkVGOXB2Q0tkUEl4WGE1WmM0SlJ1SERaNnhZNFRZcFhDTlV6bzRWRDIyTVBzb0JZTFlkdnRIMGt0ZTV3aklMTEhsWTV6cDdfNkRXNUw2czBVSnBBd2kwQ3Y5cjMyNGc?oc=5",
+  "publicado": "2026-12-23T20:55:07+00:00",
+  "id": "34ae25c4e43aae0b",
+  "titulo_norm": "sergio massa se reunió con productores rurales y transportistas en chacabuco para analizar la caída de rentabilidad del ",
+  "resumen": "Sergio Massa se reunió con productores rurales y transportistas en Chacabuco para analizar la caída de rentabilidad del sector. El encuentro aparece como una gestión política de escucha frente a una crisis económica que afecta a esas actividades.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-24T06:47:09+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Prisionero en Argentina",
   "autor": "Prisionero en Argentina",
   "tipo": "nota",
