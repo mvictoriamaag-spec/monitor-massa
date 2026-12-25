@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "valencianoticias.com",
+  "autor": "valencianoticias.com",
+  "tipo": "nota",
+  "titulo": "Si alces massa el porró, aniràs de cantó: un refrán con humor",
+  "texto": "",
+  "url": "https://valencianoticias.com/si-alces-massa-el-porro-aniras-de-canto/",
+  "publicado": "2026-12-25T21:26:00+00:00",
+  "id": "ba32f6a82b2ca825",
+  "titulo_norm": "si alces massa el porró anir s de cantó un refrán con humor",
+  "resumen": "Refrán en catalán con humor, \"Si alces massa el porró, aniràs de cantó\". La palabra \"massa\" significa \"demasiado\", no alude a Sergio Massa ni al Frente Renovador.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-25T21:37:21+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Qué Pasa Jujuy",
   "autor": "Qué Pasa Jujuy",
   "tipo": "nota",
