@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Neuquen Post",
+  "autor": "Neuquen Post",
+  "tipo": "nota",
+  "titulo": "Milei, Cristina, Massa y Bullrich se enfrentan en un videojuego que convierte a los políticos en personajes de combate",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcGZFejlTZ1VWVGVreUhfdnNoZVVsZ3FxSDgzN1dEN1ppMnhMRGx6TGJMT3Jnc0R6MmJwelU1ODFyb0JxZ0ZldHhkWGkzWndrNzEyY1VQSVp3bFpZVUhrc3ItbDN3aXJ4TU5yakpnZEZpZTZWR2JGQjk5U2RIbE9CNzZtQ2xRbjU0MG5nVXpwUUdOdVpOaXA1c1l6anJxSXA1R0dQTGg5QnNQbzRuLXhmbGVVUDVRUEFVc3VjSjVVRU00ckFyblhVTWRrY3V4QmxwVDdhR3hJc24?oc=5",
+  "publicado": "2026-12-25T14:50:35+00:00",
+  "id": "2444f3b157cb5071",
+  "titulo_norm": "milei cristina massa y bullrich se enfrentan en un videojuego que convierte a los políticos en personajes de combate",
+  "resumen": "Un videojuego de combate convierte a políticos argentinos en personajes jugables: Milei, Cristina Fernández, Sergio Massa y Patricia Bullrich aparecen enfrentándose entre sí. La nota presenta a Massa como uno de los dirigentes incluidos en el juego.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-25T15:06:36+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
