@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "Las tres certezas del peronismo y los fantasmas que agitan al PRO",
+  "texto": "Axel Kicillof y Máximo Kirchner avanzaron en un entendimiento sobre las reglas electorales de 2027, con Sergio Massa como pieza clave de la negociación. Mientras tanto, el macrismo debate los costos de quedar atado a la suerte de Javier Milei y teme reeditar el destino del radicalismo tras la caída de la Alianza.",
+  "url": "https://www.cronista.com/economia-politica/las-tres-certezas-del-peronismo-y-los-fantasmas-que-agitan-al-pro/",
+  "publicado": "2026-12-25T14:17:29+00:00",
+  "id": "5d7eac0c4d53dde5",
+  "titulo_norm": "las tres certezas del peronismo y los fantasmas que agitan al pro",
+  "resumen": "Nota sobre el peronismo y el PRO. Informa que Axel Kicillof y Máximo Kirchner avanzaron en un entendimiento sobre las reglas electorales de 2027, donde Sergio Massa aparece como pieza clave de la negociación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-25T14:21:20+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Popular",
   "autor": "Diario Popular",
