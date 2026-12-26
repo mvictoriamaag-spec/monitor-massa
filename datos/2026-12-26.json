@@ -16,6 +16,22 @@
   "recolectado": "2026-12-26T23:10:46+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Semanario de Junín",
+  "autor": "Semanario de Junín",
+  "tipo": "nota",
+  "titulo": "Guerrera llamó al Frente Renovador a organizarse en los 135 municipios de la provincia",
+  "texto": "",
+  "url": "https://semanariodejunin.com.ar/nota/77781/guerrera-llamo-al-frente-renovador-a-organizarse-en-los-135-municipios-de-la-provincia/",
+  "publicado": "2026-12-26T22:30:05+00:00",
+  "id": "75e626b771b2e186",
+  "titulo_norm": "guerrera llamó al frente renovador a organizarse en los 135 municipios de la provincia",
+  "resumen": "Alexis Guerrera convocó al Frente Renovador a organizarse en los 135 municipios de la provincia. La nota da cuenta de un llamado político interno del espacio, sin más detalles en el texto disponible.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-26T23:55:38+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Neuquino",
   "autor": "Diario Neuquino",
