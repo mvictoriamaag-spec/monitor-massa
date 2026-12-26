@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Tiempo de San Juan",
+  "autor": "Tiempo de San Juan",
+  "tipo": "nota",
+  "titulo": "Los brindis del poder: el mensaje de los Milei a San Juan, la foto electoral del orreguismo y una carta massista",
+  "texto": "Los hermanos dejaron una advertencia en Olivos. Las señales del orreguismo sobre la continuidad de la fórmula y una fotografía que admite varias lecturas electorales. Las incomodidades en el peronismo y el dirigente massista que gana terreno en el andinismo.",
+  "url": "https://www.tiempodesanjuan.com/politica/los-brindis-del-poder-el-mensaje-de-los-milei-a-san-juan-la-foto-electoral-del-orreguismo-y-una-carta-massista_1798248370",
+  "publicado": "2026-12-26T11:56:46+00:00",
+  "id": "7cea7c130ff09704",
+  "titulo_norm": "los brindis del poder el mensaje de los milei a san juan la foto electoral del orreguismo y una carta massista",
+  "resumen": "Columna política de Tiempo de San Juan sobre el mensaje de los hermanos Milei en Olivos, las señales del orreguismo sobre la continuidad de la fórmula y una foto electoral. Menciona incomodidades en el peronismo y un dirigente massista que gana terreno en el andinismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-26T12:09:16+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "La Rioja",
   "autor": "La Rioja",
