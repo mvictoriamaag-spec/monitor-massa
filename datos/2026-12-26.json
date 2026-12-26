@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario Neuquino",
+  "autor": "Diario Neuquino",
+  "tipo": "nota",
+  "titulo": "El peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre Kicillof, Cristina Kirchner y Massa",
+  "texto": "Los principales sectores del justicialismo bonaerense alcanzaron acuerdos para aprobar el Presupuesto y la Ley Fiscal, pero mantienen diferencias sobre la reelección de los intendentes, la continuidad de las PASO provinciales y el calendario electoral. En paralelo, dirigentes del PJ buscan concretar una reunión con la expresidenta antes de finalizar el año. El […]",
+  "url": "https://diarioneuquino.com.ar/el-peronismo-negocia-las-reglas-electorales-de-2027-sin-resolver-las-diferencias-entre-kicillof-cristina-kirchner-y-massa/",
+  "publicado": "2026-12-26T22:12:45+00:00",
+  "id": "3406afbe834ac038",
+  "titulo_norm": "el peronismo negocia las reglas electorales de 2027 sin resolver las diferencias entre kicillof cristina kirchner y mass",
+  "resumen": "Una nota de Diario Neuquino sobre la negociación del peronismo bonaerense por las reglas electorales de 2027. Menciona a Massa junto a Kicillof y Cristina Kirchner, con diferencias sobre reelección de intendentes, PASO provinciales y calendario, y una reunión pendiente con la expresidenta.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-26T22:25:50+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
