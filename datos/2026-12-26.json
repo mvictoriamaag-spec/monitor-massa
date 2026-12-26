@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "Arrancó la pelea en el peronismo por PBA: todos los candidatos para suceder a Kicillof y a quién responden",
+  "texto": "Con la mirada puesta en las elecciones de 2027, el kicillofismo, La Cámpora, el Frente Renovador y los intendentes despliegan sus propias estrategias para ganar la Provincia de Buenos Aires. Las candidaturas confirmadas, los nombres en danza y las negociaciones pendientes",
+  "url": "https://www.cronista.com/economia-politica/arranco-la-pelea-en-el-peronismo-por-pba-todos-los-candidatos-para-suceder-a-kicillof-y-a-quien-responden/",
+  "publicado": "2026-12-26T14:18:36+00:00",
+  "id": "6f38bb1677b666a0",
+  "titulo_norm": "arrancó la pelea en el peronismo por pba todos los candidatos para suceder a kicillof y a quién responden",
+  "resumen": "Nota de El Cronista sobre la disputa interna del peronismo bonaerense rumbo a 2027 para suceder a Kicillof. Menciona al Frente Renovador junto al kicillofismo, La Cámpora y los intendentes, cada uno con sus estrategias y candidaturas en danza.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-26T14:39:28+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Tiempo de San Juan",
   "autor": "Tiempo de San Juan",
