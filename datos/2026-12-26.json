@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini cuestionó a Javier Milei por la respuesta ante las inundaciones",
+  "texto": "La Cruz Roja registró cerca de 10.000 personas desplazadas y más de 27.900 afectadas por las inundaciones en seis provincias del norte y el Litoral.",
+  "url": "https://elintransigente.com/2026/12/26/sebastian-galmarini-cuestiono-javier-milei-respuesta-inundaciones/",
+  "publicado": "2026-12-26T22:51:05+00:00",
+  "id": "8e3b87e5f296e158",
+  "titulo_norm": "sebastián galmarini cuestionó a javier milei por la respuesta ante las inundaciones",
+  "resumen": "Sebastián Galmarini, dirigente del Frente Renovador, cuestionó al presidente Javier Milei por su respuesta ante las inundaciones. La Cruz Roja registró cerca de 10.000 personas desplazadas y más de 27.900 afectadas en seis provincias del norte y el Litoral.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-26T23:10:46+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Neuquino",
   "autor": "Diario Neuquino",
