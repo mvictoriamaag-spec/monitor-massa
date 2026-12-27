@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Plan M",
+  "autor": "Plan M",
+  "tipo": "nota",
+  "titulo": "De Mendiguren vs. Della Paolera: ¿El plan Milei es un éxito o un fracaso?",
+  "texto": "",
+  "url": "https://www.planm.com.ar/economia/actualidad/de-mendiguren-vs-della-paolera-el-plan-milei-es-un-exito-o-un-fracaso/",
+  "publicado": "2026-12-27T14:47:35+00:00",
+  "id": "6cf370afc492ab35",
+  "titulo_norm": "de mendiguren vs della paolera el plan milei es un éxito o un fracaso",
+  "resumen": "Nota de Plan M que presenta un debate entre José Ignacio De Mendiguren y Della Paolera sobre si el plan económico de Milei es un éxito o un fracaso. De Mendiguren aparece como uno de los protagonistas del intercambio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-27T15:42:37+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Finestre sull'Arte",
   "autor": "Finestre sull'Arte",
   "tipo": "nota",
