@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Clarin.com",
+  "autor": "Clarin.com",
+  "tipo": "nota",
+  "titulo": "Una nueva encuesta midió tres balotajes: Milei vs. Kicillof, Milei vs. Massa y Bullrich vs. Kicillof",
+  "texto": "Es el último estudio nacional de la consultora Synopsis y muestra ventaja libertaria. También evaluó la gestión del Presidente, la imagen de Karina e intención de voto por espacio.",
+  "url": "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-milei-vs-kicillof-milei-vs-massa-bullrich-vs-kicillof_0_zHJ1gAIK3M.html",
+  "publicado": "2026-12-27T09:00:51+00:00",
+  "id": "3b9136857fed425b",
+  "titulo_norm": "una nueva encuesta midió tres balotajes milei vs kicillof milei vs massa y bullrich vs kicillof",
+  "resumen": "Clarín informa sobre una encuesta nacional de la consultora Synopsis que midió tres balotajes hipotéticos, entre ellos Milei vs. Massa, y muestra ventaja libertaria. También evalúa la gestión presidencial, la imagen de Karina Milei y la intención de voto por espacio.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-27T09:11:53+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Enterate Noticias",
   "autor": "Enterate Noticias",
