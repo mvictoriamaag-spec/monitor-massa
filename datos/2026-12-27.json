@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Finestre sull'Arte",
+  "autor": "Finestre sull'Arte",
+  "tipo": "nota",
+  "titulo": "Villa Massoni, la residencia de los Cybo-Malaspina en Massa sale a subasta: el Ministerio evalúa el derecho de tanteo",
+  "texto": "En Massa, el complejo histórico de Villa Massoni se subastará el 12 de febrero de 2027 con un precio de salida de 2,64 millones de euros. Al parecer, el Ministerio de Cultura está valorando su adquisición mediante el derecho de tanteo, mientras que Italia Nostra vuelve a pedir que la villa pase a ser patrimonio público.",
+  "url": "https://www.finestresullarte.info/es/noticias/villa-massoni-la-residencia-de-los-cybo-malaspina-en-massa-sale-a-subasta-el-ministerio-evalua-el-derecho-de-tanteo",
+  "publicado": "2026-12-27T12:39:36+00:00",
+  "id": "0650bb217dce930e",
+  "titulo_norm": "villa massoni la residencia de los cybo malaspina en massa sale a subasta el ministerio evalúa el derecho de tanteo",
+  "resumen": "Nota italiana sobre la subasta de Villa Massoni, residencia de los Cybo-Malaspina en Massa, con precio de salida de 2,64 millones de euros. El Ministerio de Cultura evalúa el derecho de tanteo. No refiere a Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-27T13:42:29+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "MDZ Online",
   "autor": "MDZ Online",
