@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "MDZ Online",
+  "autor": "MDZ Online",
+  "tipo": "nota",
+  "titulo": "Cuál es la estrategia electoral de Sergio Massa para 2027",
+  "texto": "",
+  "url": "https://www.mdzol.com/politica/2026/12/27/cual-es-la-estrategia-electoral-de-sergio-massa-para-2027-2004813.html",
+  "publicado": "2026-12-27T11:09:33+00:00",
+  "id": "115fb3342d0d501b",
+  "titulo_norm": "cuál es la estrategia electoral de sergio massa para 2027",
+  "resumen": "MDZ Online publica una nota sobre la estrategia electoral de Sergio Massa de cara a 2027. Sólo se dispone del título, sin texto de la nota. Aparece como tema político y sin una postura explícita.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-27T11:12:00+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
