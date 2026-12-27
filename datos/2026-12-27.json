@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Bardeo.news",
+  "autor": "Bardeo.news",
+  "tipo": "nota",
+  "titulo": "Midieron 3 escenarios de balotaje entre Milei, Massa, Kicillof y Bullrich",
+  "texto": "Según los datos, el más parejo de todos es entre el actual presidente y el gobernador de Buenos Aires",
+  "url": "https://bardeo.news/politica/midieron-3-escenarios-de-balotaje-entre-milei--massa--kicillof-y-bullrich_a6b31223781a7620217556bc7",
+  "publicado": "2026-12-27T15:03:38+00:00",
+  "id": "97a7acdc3e501573",
+  "titulo_norm": "midieron 3 escenarios de balotaje entre milei massa kicillof y bullrich",
+  "resumen": "Nota sobre una medición de tres escenarios de balotaje presidencial que enfrentan a Milei, Massa, Kicillof y Bullrich. Según los datos, el duelo más parejo sería entre Milei y Kicillof. Massa aparece como uno de los candidatos simulados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-27T16:27:52+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Plan M",
   "autor": "Plan M",
   "tipo": "nota",
