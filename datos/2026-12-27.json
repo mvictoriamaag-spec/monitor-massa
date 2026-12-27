@@ -112,6 +112,22 @@
   "recolectado": "2026-12-27T11:12:00+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "El Ciudadano de Cañuelas",
+  "autor": "El Ciudadano de Cañuelas",
+  "tipo": "nota",
+  "titulo": "Se aprobó la ley de Rasquetti: las estaciones de servicio deben informar los aumentos de combustibles o serán multadas",
+  "texto": "",
+  "url": "https://elciudadano.com.ar/contenido/25342/la-ley-de-rasquetti-que-obliga-a-informar-subas-en-los-surtidores-bonaerenses-y",
+  "publicado": "2026-12-27T11:00:00+00:00",
+  "id": "4254028dd1100298",
+  "titulo_norm": "se aprobó la ley de rasquetti las estaciones de servicio deben informar los aumentos de combustibles o serán multadas",
+  "resumen": "El Ciudadano de Cañuelas informa que se aprobó la ley conocida como 'de Rasquetti', que obliga a las estaciones de servicio a informar los aumentos de combustibles o pagar multas. La nota vincula la norma con Ayelén Rasquetti.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-27T21:43:14+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
