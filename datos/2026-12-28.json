@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Una encuesta muestra que el peronismo ya le ganaría un eventual balotaje a Javier Milei",
+  "texto": "El estudio nacional de Hugo Haime & Asociados ubica a Axel Kicillof y Sergio Massa arriba del Presidente en segunda vuelta. El rechazo emotivo a la reelección libertaria llega al 55%, mientras Patricia Bullrich no suma votos en la fórmula oficialista. La nota Una encuesta muestra que el peronismo ya le ganaría un eventual balotaje a Javier Milei se publicó primero en Infocielo . Escrita por Redacción Infocielo Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/una-encuesta-muestra-que-el-peronismo-ya-le-ganaria-un-eventual-balotaje-a-javier-milei",
+  "publicado": "2026-12-28T18:41:28+00:00",
+  "id": "2960d3990fbdaced",
+  "titulo_norm": "una encuesta muestra que el peronismo ya le ganaría un eventual balotaje a javier milei",
+  "resumen": "Una encuesta de Hugo Haime & Asociados ubica a Axel Kicillof y Sergio Massa por encima de Javier Milei en un balotaje. Además, el rechazo a la reelección libertaria llega al 55%.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T18:45:57+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Formula Live Pulse",
   "autor": "Formula Live Pulse",
