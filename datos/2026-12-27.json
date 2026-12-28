@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Parlamentario",
+  "autor": "Parlamentario",
+  "tipo": "nota",
+  "titulo": "Germán Martínez y Diego Giuliano dieron señales de una posible alianza electoral en Santa Fe para 2027",
+  "texto": "Germán Martínez y Diego Giuliano anunciaron que trabajarán juntos para 2027. Crecen las especulaciones sobre una alianza electoral en Santa Fe.",
+  "url": "https://www.parlamentario.com/2026/12/27/german-martinez-y-diego-giuliano-dieron-senales-de-una-posible-alianza-electoral-en-santa-fe-para-2027/",
+  "publicado": "2026-12-28T01:40:10+00:00",
+  "id": "9bf42d9c8dd1fb4e",
+  "titulo_norm": "germán martínez y diego giuliano dieron señales de una posible alianza electoral en santa fe para 2027",
+  "resumen": "Diego Giuliano y Germán Martínez dieron señales de una posible alianza electoral en Santa Fe para 2027. Anunciaron que trabajarán juntos y crecen las especulaciones sobre el acuerdo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T01:43:41+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Sin Mordaza",
   "autor": "Sin Mordaza",
