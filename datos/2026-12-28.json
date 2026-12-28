@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Enterate Noticias",
+  "autor": "Enterate Noticias",
+  "tipo": "nota",
+  "titulo": "Cristina y Massa impulsan la unidad detrás de Manzur, pero Jaldo se resiste a negociar",
+  "texto": "El peronismo de Tucumán comenzó a explorar un nuevo esquema electoral para 2027. Con el aval de Cristina Fernández de Kirchner y Sergio Massa, la estrategia apunta a construir la unidad partidaria detrás de una eventual candidatura de Juan Manzur a la gobernación, según trascendió desde el PJ nacional. El movimiento se aceleró tras el […]",
+  "url": "https://www.enteratenoticias.com.ar/politica/cristina-y-massa-impulsan-la-unidad-detras-de-manzur-pero-jaldo-se-resiste-a-negociar/",
+  "publicado": "2026-12-28T23:02:21+00:00",
+  "id": "4411e5751e461284",
+  "titulo_norm": "cristina y massa impulsan la unidad detrás de manzur pero jaldo se resiste a negociar",
+  "resumen": "Según trascendió desde el PJ nacional, Cristina Fernández de Kirchner y Sergio Massa respaldan construir unidad en Tucumán detrás de Juan Manzur para la gobernación en 2027. Jaldo, en cambio, se resiste a negociar.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T23:16:37+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
