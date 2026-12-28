@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Aire de Santa Fe",
+  "autor": "Aire de Santa Fe",
+  "tipo": "nota",
+  "titulo": "Rutas nacionales: Diego Giuliano pidió más firmeza frente al gobierno de Javier Milei",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLWlPbHY0TS1iM0NuMkNteWYxUHlYQUtqNzd3c1FYcFlldV9FcTRLbWZZYk5ycGhBTmFhRV8xMDRraEY2OVc5Z1VLcnh6Rk5HbVhlS1J6MGkwR0xYRUxKX1JDVksyOFJrTHo1Q2prTVNXTmZNYm9HM0dFZFhNd1dINFZrY3NIN0VEVVgxczdEYlhBZndiQkc2eTd5OVEwb0JoYnZIX29PT3d1XzF3ZkRlS2RYUG4yaWtMZVNoQ2FlSTZjMnF4am1KLUhacw?oc=5",
+  "publicado": "2026-12-28T21:19:00+00:00",
+  "id": "4d57fe3394904c7b",
+  "titulo_norm": "rutas nacionales diego giuliano pidió más firmeza frente al gobierno de javier milei",
+  "resumen": "Nota de Aire de Santa Fe en la que Diego Giuliano, diputado del Frente Renovador, reclama al gobierno de Javier Milei más firmeza en la cuestión de las rutas nacionales. Solo se dispone del titular, sin desarrollo del texto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T21:31:19+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
   "tipo": "nota",
