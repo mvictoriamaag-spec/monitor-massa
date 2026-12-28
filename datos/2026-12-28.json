@@ -49,6 +49,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Marinucci confirmó el uso de drones para la Ruta 2: cómo funcionarán en el verano",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0RkxmTHIxUEE4TWhvWDNvTlJkRjhpVm1ZaEJreEx3MkhMODhwcDEybG9XcWRZSDJtbGlERWktbERLd1hBRFlmLXhzbWFVYW5RTG1VRUtZcFNSek94MUJ5QTRDTEswRGJxVnZsUDZEWExzR0JXamw3bHJ3?oc=5",
+  "publicado": "2026-12-28T16:15:00+00:00",
+  "id": "14ea8248109364ed",
+  "titulo_norm": "marinucci confirmó el uso de drones para la ruta 2 cómo funcionarán en el verano",
+  "resumen": "Martín Marinucci confirmó el uso de drones en la Ruta 2 y anticipó cómo funcionarán durante el verano. La nota lo presenta como anuncio del dirigente sobre una medida vial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T20:01:02+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Motorcycle Sports",
   "autor": "Motorcycle Sports",
   "tipo": "nota",
