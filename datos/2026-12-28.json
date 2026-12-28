@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "La Letra Chica",
+  "autor": "La Letra Chica",
+  "tipo": "nota",
+  "titulo": "El peronismo lidera en primera vuelta y Kicillof y Massa empatan técnicamente con Milei en un balotaje",
+  "texto": "",
+  "url": "https://laletrachica.com.ar/nota/27238/el-peronismo-lidera-en-primera-vuelta-y-kicillof-y-massa-empatan-tecnicamente-con-milei-en-un-balotaje/",
+  "publicado": "2026-12-28T13:33:06+00:00",
+  "id": "c23021414b5b9a73",
+  "titulo_norm": "el peronismo lidera en primera vuelta y kicillof y massa empatan técnicamente con milei en un balotaje",
+  "resumen": "La nota informa que el peronismo lidera la primera vuelta y que Kicillof y Massa empatan técnicamente con Milei en un eventual balotaje. Menciona a Massa como posible competidor en la contienda presidencial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T18:30:51+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "TheBestF1.es",
   "autor": "TheBestF1.es",
   "tipo": "nota",
