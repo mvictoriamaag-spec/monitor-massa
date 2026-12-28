@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "TheBestF1.es",
+  "autor": "TheBestF1.es",
+  "tipo": "nota",
+  "titulo": "Massa no se rinde: «Mi objetivo principal es ser reconocido campeón de 2008»",
+  "texto": "Felipe Massa continúa decidido a llegar hasta el final en su batalla judicial para conseguir que se le reconozca como campeón del mundo de Fórmula 1 de 2008. El expiloto brasileño, que perdió aquel campeonato por un solo punto frente a Lewis Hamilton, ha vuelto a pronunciarse sobre el conflicto y ha dejado claro que [&hellip;]",
+  "url": "https://www.thebestf1.es/massa-no-se-rinde-mi-objetivo-principal-es-ser-reconocido-campeon-de-2008/",
+  "publicado": "2026-12-28T13:13:07+00:00",
+  "id": "75a9396b165bcb7c",
+  "titulo_norm": "massa no se rinde mi objetivo principal es ser reconocido campeón de 2008",
+  "resumen": "Felipe Massa, expiloto brasileño de Fórmula 1, sigue su batalla judicial para que le reconozcan el título mundial de 2008, que perdió por un punto frente a Lewis Hamilton. No se trata de Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T13:15:25+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "FM Renacer",
   "autor": "FM Renacer",
   "tipo": "nota",
