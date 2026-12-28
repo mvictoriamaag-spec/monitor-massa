@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "0223 (Mar del Plata)",
+  "autor": "0223 (Mar del Plata)",
+  "tipo": "nota",
+  "titulo": "Postergaron una semana los controles con drones en las rutas a Mar del Plata: cuándo comenzarán",
+  "texto": "El operativo de vigilancia aérea con inteligencia artificial estaba previsto para este lunes, pero el Ministerio de Transporte bonaerense confirmó que comenzará el 4 de enero. El ministro Marinucci explicó que los dispositivos todavía están en etapa de entrenamiento y adaptación.",
+  "url": "https://www.0223.com.ar/nota/2026-12-28-15-51-0-postergaron-una-semana-los-controles-con-drones-en-las-rutas-a-mar-del-plata-cuando-comenzaran",
+  "publicado": "2026-12-28T18:51:00+00:00",
+  "id": "4a92ecff0ab7fa27",
+  "titulo_norm": "postergaron una semana los controles con drones en las rutas a mar del plata cuándo comenzarán",
+  "resumen": "El Ministerio de Transporte bonaerense postergó una semana los controles con drones con inteligencia artificial en las rutas a Mar del Plata, que ahora comenzarán el 4 de enero. El ministro Martín Marinucci explicó que los equipos siguen en etapa de entrenamiento y adaptación.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T19:15:55+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "InfoCielo (Buenos Aires)",
   "autor": "InfoCielo (Buenos Aires)",
   "tipo": "nota",
