@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoCielo (Buenos Aires)",
+  "autor": "InfoCielo (Buenos Aires)",
+  "tipo": "nota",
+  "titulo": "Sin acuerdos antes de fin de año: Kicillof se queda sin Letras del Tesoro y 80 intendentes arrancan 2027 sin saber si pueden reelegir",
+  "texto": "Ni el Senado ni Diputados convocaron a sus recintos para la última fecha posible de diciembre y dieron por finalizado el período legislativo 2026. Pese a la presión conjunta de La Cámpora, el Frente Renovador y el radicalismo, quedaron postergadas para febrero la emisión de Letras del Tesoro, los fondos municipales, más de 130 pliegos judiciales y la definición sobre las reelecciones indefinidas de unos 80 intendentes. La nota Sin acuerdos antes de fin de año: Kicillof se queda sin Letras del Tesoro y 80 intendentes arrancan 2027 sin saber si pueden reelegir se publicó primero en Infocielo . Escrita por Gonzalo Seoane Infocielo - Toda la información sobre la provincia de Buenos Aires al instante. Actualizada las 24 horas del día. Política, economía, interés general, deportes, policiales, judiciales, música, cultura, Legislatura, municipios, secciones electorales, elecciones, redes sociales, tendencias, espectáculos, pueblos, viajes, el tiempo, servicios, tránsito, turismo.",
+  "url": "https://www.infocielo.com/politica-y-economia/sin-acuerdos-antes-de-fin-de-ano-kicillof-se-queda-sin-letras-del-tesoro-y-80-intendentes-arrancan-2027-sin-saber-si-pueden-reelegir",
+  "publicado": "2026-12-28T21:34:47+00:00",
+  "id": "edfa4d7b33df558f",
+  "titulo_norm": "sin acuerdos antes de fin de año kicillof se queda sin letras del tesoro y 80 intendentes arrancan 2027 sin saber si pue",
+  "resumen": "Nota sobre el cierre del período legislativo 2026 sin sesiones en Senado ni Diputados. Señala que La Cámpora, el Frente Renovador y el radicalismo presionaron conjuntamente, pero Letras del Tesoro, fondos municipales, pliegos judiciales y reelecciones de intendentes quedaron para febrero.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T21:46:16+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Aire de Santa Fe",
   "autor": "Aire de Santa Fe",
