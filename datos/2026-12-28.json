@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Motorcycle Sports",
+  "autor": "Motorcycle Sports",
+  "tipo": "nota",
+  "titulo": "Rivola: Massa tenía la velocidad de Räikkönen y podría haber sido campeón en 2007",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajRDQUpld0lpM19lRmlPdDkyNE9WcE1HTGZaNE9oMW10eTZvczJUOTFGVDE2ckthUTE5YWtqOUh2d3B6V0JWbmxYY1Z4RmFTU2l3dnpSQ21PaDgycHpOU3pGYnEwUEtlUmFrR1FDYTZJZEllTldiLUx5UTZ3ZmdXOVBMTnkzSG1YNWZERE5CR3RJdkVRSXh3eUN5eV9zcWhRV3RsNQ?oc=5",
+  "publicado": "2026-12-28T13:53:26+00:00",
+  "id": "563989cbbaeb70c4",
+  "titulo_norm": "rivola massa tenía la velocidad de r ikk nen y podría haber sido campeón en 2007",
+  "resumen": "Nota deportiva sobre Felipe Massa, piloto de Fórmula 1, no sobre Sergio Massa. Rivola afirma que Massa tenía la velocidad de Räikkönen y que podría haber sido campeón del mundial en 2007.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T20:16:05+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Letra Chica",
   "autor": "La Letra Chica",
   "tipo": "nota",
