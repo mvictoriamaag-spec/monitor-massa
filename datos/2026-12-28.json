@@ -48,6 +48,22 @@
   "recolectado": "2026-12-28T15:00:20+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "Primera Página",
+  "autor": "Primera Página",
+  "tipo": "nota",
+  "titulo": "Massa tiene la llave de Kicillof y el PRO teme quedar enterrado con Milei",
+  "texto": "",
+  "url": "https://primerapagina.info/politica/massa-tiene-la-llave-de-kicillof-y-el-pro-teme-quedar-enterrado-con-milei_a6b2fc9fd81a76202173f69cc",
+  "publicado": "2026-12-28T12:42:53+00:00",
+  "id": "1474062f46058a55",
+  "titulo_norm": "massa tiene la llave de kicillof y el pro teme quedar enterrado con milei",
+  "resumen": "Nota de Primera Página que sugiere que Sergio Massa tendría un rol clave para Axel Kicillof, mientras el PRO temería quedar relegado junto al gobierno de Javier Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T17:00:48+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "FM Renacer",
   "autor": "FM Renacer",
