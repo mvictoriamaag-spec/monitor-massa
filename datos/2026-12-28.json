@@ -33,6 +33,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Diputados Bonaerenses",
+  "autor": "Diputados Bonaerenses",
+  "tipo": "nota",
+  "titulo": "Marinucci explicó cómo funcionarán los drones que controlarán las rutas bonaerenses durante el verano",
+  "texto": "",
+  "url": "https://diputadosbsas.com.ar/drones-rutas-bonaerenses-costa-atlantica/",
+  "publicado": "2026-12-28T13:00:00+00:00",
+  "id": "28a159d6858eb0b7",
+  "titulo_norm": "marinucci explicó cómo funcionarán los drones que controlarán las rutas bonaerenses durante el verano",
+  "resumen": "Martín Marinucci explica cómo funcionarán los drones que controlarán las rutas bonaerenses durante el verano. Aparece como declaración propia del dirigente sobre una medida de control vial provincial.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T15:00:20+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "FM Renacer",
   "autor": "FM Renacer",
   "tipo": "nota",
