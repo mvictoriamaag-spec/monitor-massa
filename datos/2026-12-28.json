@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Formula Live Pulse",
+  "autor": "Formula Live Pulse",
+  "tipo": "nota",
+  "titulo": "Rivola: «Massa también podría haber sido el campeón de 2007»",
+  "texto": "El exdirector deportivo de Ferrari Massimo Rivola afirma que Felipe Massa tenía el ritmo para ganar el título de 2007 que Kimi Räikkönen logró por un solo",
+  "url": "https://blog.f1livepulse.com/es/rivola-massa-tambien-podria-haber-sido-el-campeon-de-2007",
+  "publicado": "2026-12-28T17:00:01+00:00",
+  "id": "8ba891a9f970fe60",
+  "titulo_norm": "rivola massa también podría haber sido el campeón de 2007",
+  "resumen": "El exdirector deportivo de Ferrari Massimo Rivola afirma que Felipe Massa tenía ritmo para ganar el título de Fórmula 1 de 2007, que Kimi Räikkönen obtuvo por un punto. No se refiere al político Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T17:15:47+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Motorcycle Sports",
   "autor": "Motorcycle Sports",
   "tipo": "nota",
