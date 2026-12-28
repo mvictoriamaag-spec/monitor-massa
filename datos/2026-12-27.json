@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "www.examedia.com.ar",
+  "autor": "www.examedia.com.ar",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano y Germán Martínez anticiparon que trabajarán juntos de cara a 2027 - Sin Mordaza",
+  "texto": "El diputado nacional Diego Giuliano anticipó que trabajará junto a Germán Martínez en la construcción de una propuesta política para Santa Fe de cara a 2027.…",
+  "url": "https://www.examedia.com.ar/portada/post/88505528",
+  "publicado": "2026-12-27T22:08:19+00:00",
+  "id": "da1302de5ff2bae9",
+  "titulo_norm": "diego giuliano y germán martínez anticiparon que trabajarán juntos de cara a 2027 sin mordaza",
+  "resumen": "El diputado nacional Diego Giuliano, dirigente del Frente Renovador, anticipó que trabajará junto a Germán Martínez en una propuesta política para Santa Fe de cara a 2027. Es una declaración propia sobre una futura alianza.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-28T05:29:06+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Sin Mordaza",
   "autor": "Sin Mordaza",
   "tipo": "nota",
