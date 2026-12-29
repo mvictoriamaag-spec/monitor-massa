@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Tribuna de Periodistas",
+  "autor": "Tribuna de Periodistas",
+  "tipo": "nota",
+  "titulo": "Tiembla Massa: fiscal pide indagar a banqueros y famosos por la causa del “rulo” del dólar oficial",
+  "texto": "El fiscal pidió indagar a 79 personas por la compra irregular de dólares oficiales; la causa del “rulo” también salpica a Massa.",
+  "url": "https://periodicotribuna.com.ar/tiembla-massa-fiscal-pide-indagar-a-banqueros-y-famosos-por-la-causa-del-rulo-del-dolar-oficial/",
+  "publicado": "2026-12-28T23:58:22+00:00",
+  "id": "bf8439531ae8b94c",
+  "titulo_norm": "tiembla massa fiscal pide indagar a banqueros y famosos por la causa del rulo del dólar oficial",
+  "resumen": "Tribuna de Periodistas informa que un fiscal pidió indagar a 79 personas, entre ellas banqueros y famosos, por la compra irregular de dólares oficiales en la causa del \"rulo\". La nota señala que el caso también alcanza a Sergio Massa, sin precisar detalles sobre su eventual responsabilidad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T00:06:00+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Enterate Noticias",
   "autor": "Enterate Noticias",
   "tipo": "nota",
