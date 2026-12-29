@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano advirtió que maltratar a los servidores públicos arruina la gestión",
+  "texto": "El diputado vinculó el incumplimiento de cláusulas gatillo, carrera administrativa, capacitación y paritarias con el deterioro de los servicios y la gestión estatal.",
+  "url": "https://elintransigente.com/2026/12/29/diego-giuliano-advirtio-maltratar-servidores-publicos-arruina-gestion/",
+  "publicado": "2026-12-29T22:14:02+00:00",
+  "id": "dc4e8b29ba78c3e4",
+  "titulo_norm": "diego giuliano advirtió que maltratar a los servidores públicos arruina la gestión",
+  "resumen": "Diego Giuliano, diputado del Frente Renovador, advirtió que maltratar a los servidores públicos deteriora la gestión estatal. Vinculó el incumplimiento de cláusulas gatillo, carrera administrativa, capacitación y paritarias con el deterioro de los servicios.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T22:34:42+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "InfoPlatense",
   "autor": "InfoPlatense",
