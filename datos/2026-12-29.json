@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Cronista",
+  "autor": "El Cronista",
+  "tipo": "nota",
+  "titulo": "La encuesta que mira la oposición: cómo capitaliza el peronismo el voto anti-Milei",
+  "texto": "Un relevamiento nacional de Hugo Haime ubica al PJ por encima de La Libertad Avanza en intención de voto. Más de la mitad de los consultados manifiesta sentimientos negativos ante una eventual reelección del Presidente. Los escenarios con Kicillof, Massa y una fórmula libertaria con Bullrich",
+  "url": "https://www.cronista.com/economia-politica/la-encuesta-que-mira-la-oposicion-como-capitaliza-el-peronismo-el-voto-anti-milei/",
+  "publicado": "2026-12-29T12:54:35+00:00",
+  "id": "08c116faba9ad4a7",
+  "titulo_norm": "la encuesta que mira la oposición cómo capitaliza el peronismo el voto anti milei",
+  "resumen": "Encuesta nacional de Hugo Haime, publicada por El Cronista, que ubica al PJ por encima de La Libertad Avanza; más de la mitad expresa sentimientos negativos ante una eventual reelección de Milei. Incluye escenarios con Kicillof, Massa y una fórmula libertaria con Bullrich.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T13:03:16+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Termometro",
   "autor": "El Termometro",
