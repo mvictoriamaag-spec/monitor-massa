@@ -110,5 +110,21 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-29T12:48:17+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Info Quilmes",
+  "autor": "Info Quilmes",
+  "tipo": "nota",
+  "titulo": "Ricardo Rij se reunió con Sergio Massa con el objetivo de construir la unidad del peronismo",
+  "texto": "El concejal quilmeño, que recientemente abandonó el bloque de La Libertad Avanza para conformar Renovación Quilmeña, mantuvo un encuentro con el líder del Frente Renovador. Durante la reunión dialogaron sobre el escenario político y la necesidad de trabajar en la unidad del peronismo de cara a las elecciones de 2027.",
+  "url": "https://www.infoquilmes.com.ar/noticias/57535-ricardo-rij-se-reunio-con-sergio-massa-con-el-objetivo-de-construir-la-unidad-del-peronismo/",
+  "publicado": "2026-12-29T12:30:00+00:00",
+  "id": "6da271665ebb4da2",
+  "titulo_norm": "ricardo rij se reunió con sergio massa con el objetivo de construir la unidad del peronismo",
+  "resumen": "Ricardo Rij, concejal de Quilmes que dejó La Libertad Avanza para crear Renovación Quilmeña, se reunió con Sergio Massa para avanzar en la unidad del peronismo rumbo a 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T16:03:54+00:00"
  }
 ]
