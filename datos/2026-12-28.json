@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Cecilia Moreau, sobre las elecciones de 2027: \"Vamos a ir juntos\"",
+  "texto": "La diputada y referenta del Frente Renovador Cecilia Moreua dio definiciones sobre la elección del 2027. \"Vamos a ir juntos a la elección\".",
+  "url": "https://www.eldestapeweb.com/politica/cecilia-moreau-elecciones-2027-vamos-ir-juntos-20261228213016",
+  "publicado": "2026-12-29T00:44:28+00:00",
+  "id": "6d9bff664f0b646e",
+  "titulo_norm": "cecilia moreau sobre las elecciones de 2027 vamos a ir juntos",
+  "resumen": "La diputada y referenta del Frente Renovador Cecilia Moreau da definiciones sobre la elección de 2027 y afirma \"Vamos a ir juntos\". La nota corresponde al espacio de Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T01:16:52+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Agencia NOVA",
   "autor": "Agencia NOVA",
