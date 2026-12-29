@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "LU24 – Radio Tres Arroyos",
+  "autor": "LU24 – Radio Tres Arroyos",
+  "tipo": "nota",
+  "titulo": "(audio) José Garibotti encabezó un encuentro del Frente Renovador en Chaves y llamó a la unidad del peronismo",
+  "texto": "",
+  "url": "https://www.lu24.com.ar/regionales/audio-jose-garibotti-encabezo-un-encuentro-del-frente-renovador-en-chaves-y-llam",
+  "publicado": "2026-12-29T14:05:19+00:00",
+  "id": "eb25885f96772ace",
+  "titulo_norm": "audio josé garibotti encabezó un encuentro del frente renovador en chaves y llamó a la unidad del peronismo",
+  "resumen": "Audio de LU24 Radio Tres Arroyos sobre un encuentro del Frente Renovador en Chaves, encabezado por José Garibotti, donde llamó a la unidad del peronismo. Se nombra al espacio Frente Renovador, sin mención directa de Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T14:18:27+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Lupa",
   "autor": "La Lupa",
   "tipo": "nota",
