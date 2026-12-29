@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "InfoPlatense",
+  "autor": "InfoPlatense",
+  "tipo": "nota",
+  "titulo": "Milei perdería un balotaje contra Kicillof o contra Massa, pero ganaría en primera vuelta si el peronismo va dividido",
+  "texto": "Encuesta de Haime: Milei perdería un balotaje con Kicillof (46% a 41,1%) o Massa, pero ganaría en primera vuelta si el peronismo va con dos candidatos.",
+  "url": "https://www.infoplatense.com.ar/milei-perderia-un-balotaje-contra-kicillof-o-contra-massa-pero-ganaria-en-primera-vuelta-si-el-peronismo-va-dividido/",
+  "publicado": "2026-12-29T21:53:25+00:00",
+  "id": "cbf4a4b1545eba8b",
+  "titulo_norm": "milei perdería un balotaje contra kicillof o contra massa pero ganaría en primera vuelta si el peronismo va dividido",
+  "resumen": "Encuesta de Haime según la cual Milei perdería un balotaje contra Kicillof (46% a 41,1%) o contra Massa, pero ganaría en primera vuelta si el peronismo va con dos candidatos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T22:04:37+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Política Online",
   "autor": "La Política Online",
