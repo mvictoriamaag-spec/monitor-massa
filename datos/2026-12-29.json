@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Lupa",
+  "autor": "La Lupa",
+  "tipo": "nota",
+  "titulo": "Pancho Massa promete Miami a alcaldes electos | El Ojo del Cuervo",
+  "texto": "",
+  "url": "https://lalupa.pe/programa/elojodelcuervo/pancho-massa-promete-miami-a-alcaldes-electos-129490",
+  "publicado": "2026-12-29T13:05:00+00:00",
+  "id": "22f8008f53dbaa0b",
+  "titulo_norm": "pancho massa promete miami a alcaldes electos el ojo del cuervo",
+  "resumen": "Nota de humor político en la que 'Pancho Massa' promete un viaje a Miami a alcaldes electos. El apodo y el tono irónico sugieren una referencia a Sergio Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T13:18:20+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Cronista",
   "autor": "El Cronista",
