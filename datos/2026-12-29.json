@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Capgròs",
+  "autor": "Capgròs",
+  "tipo": "nota",
+  "titulo": "La Orquesta Sinfónica Sant Cugat lleva el Concierto de Año Nuevo a La Massa Teatre",
+  "texto": "La Orquesta Sinfónica Sant Cugat ofrecerá un repertorio con piezas tan conocidas como la 'Rapsodia húngara núm. 2' y la 'Danza del fuego'",
+  "url": "https://capgros.elnacional.cat/es/enjoy/que-hacemos/orquesta-sinfonica-sant-cugat-lleva-concierto-ano-nuevo-massa-teatre_820273_102.html",
+  "publicado": "2026-12-29T16:57:33+00:00",
+  "id": "f55ceccb52fa7d25",
+  "titulo_norm": "la orquesta sinfónica sant cugat lleva el concierto de año nuevo a la massa teatre",
+  "resumen": "La Orquesta Sinfónica Sant Cugat presentará su Concierto de Año Nuevo en La Massa Teatre, con obras como la Rapsodia húngara núm. 2 y la Danza del fuego. La palabra \"Massa\" corresponde al nombre de la sala, no a Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T18:34:08+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
