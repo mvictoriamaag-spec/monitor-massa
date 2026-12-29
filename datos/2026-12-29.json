@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Tras la baja de la inflación, midieron a Milei contra Kicillof y Massa",
+  "texto": "Un estudio de la consultora Delfos advierte un cambio en las expectativas económicas de los argentinos que comienza a trasladarse al escenario electoral. Se analizó su el presidente mejora la intención de voto en todos los escenarios.",
+  "url": "https://perfil.com/cordoba/tras-la-baja-de-la-inflacion-midieron-a-milei-contra-kicillof-y-massa-aayw86K0aHbU",
+  "publicado": "2026-12-29T19:13:20+00:00",
+  "id": "8bff1696496c0ba3",
+  "titulo_norm": "tras la baja de la inflación midieron a milei contra kicillof y massa",
+  "resumen": "Una encuesta de la consultora Delfos mide un cambio en las expectativas económicas tras la baja de la inflación y lo traslada a escenarios electorales, como Milei frente a Kicillof y Massa. Según el texto, el presidente mejora su intención de voto en todos los escenarios.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T19:19:11+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Destape",
+  "autor": "El Destape",
+  "tipo": "nota",
+  "titulo": "Cecilia Moreau: “El peronismo va a ir unido en 2027”",
+  "texto": "Cecilia Moreau: “El peronismo va a ir unido en 2027”",
+  "url": "https://www.eldestapeweb.com/multimedia/9vGDi95ITnU/cecilia-moreau-el-peronismo-va-a-ir-unido-en-2027",
+  "publicado": "2026-12-29T17:30:09+00:00",
+  "id": "a9c7689cfada6b0d",
+  "titulo_norm": "cecilia moreau el peronismo va a ir unido en 2027",
+  "resumen": "Cecilia Moreau afirma que el peronismo irá unido en las elecciones de 2027. La nota es una declaración suya sobre la unidad del espacio de cara a la próxima elección.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T19:19:11+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Capgròs",
   "autor": "Capgròs",
