@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "El Litoral",
+  "autor": "El Litoral",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano cuestionó el rumbo del Congreso en 2026 y pidió no achicarse ante Milei",
+  "texto": "En diálogo con El Litoral, el diputado nacional santafesino repasó el año parlamentario, alertó por la pérdida de 25.000 empleos y fijó ejes para 2027.",
+  "url": "https://www.ellitoral.com/politica/diego-giuliano-congreso-nacion-santa-fe-maximiliano-pullaro-balance-legislativo-2026-tarifas-electricas_0_YmdwKGgZuM.html",
+  "publicado": "2026-12-29T01:31:10+00:00",
+  "id": "997db7f87515e9ad",
+  "titulo_norm": "diego giuliano cuestionó el rumbo del congreso en 2026 y pidió no achicarse ante milei",
+  "resumen": "El diputado nacional santafesino Diego Giuliano cuestiona el rumbo del Congreso en 2026 y pide no achicarse ante Milei. Alerta por la pérdida de 25.000 empleos y fija ejes para 2027.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T01:34:03+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Destape",
   "autor": "El Destape",
