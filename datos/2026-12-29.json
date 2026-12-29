@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "nacional",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "Buenos Aires: el factor Massa-Kirchner que puede detonar el tablero electoral del peronismo",
+  "texto": "Una candidatura de cualquiera de los dos a la gobernación podría desactivar la interna que impulsa Kicillof. El temor del MDF a una jugada sobre el cierre de listas.",
+  "url": "https://www.letrap.com.ar/politica/buenos-aires-el-factor-massa-kirchner-que-puede-detonar-el-tablero-electoral-del-peronismo-n5429351",
+  "publicado": "2026-12-29T21:06:00+00:00",
+  "id": "7e94688287931421",
+  "titulo_norm": "buenos aires el factor massa kirchner que puede detonar el tablero electoral del peronismo",
+  "resumen": "Nota de Letra P que analiza cómo una candidatura de Sergio Massa o de Kirchner a la gobernación bonaerense podría alterar la interna del peronismo impulsada por Kicillof. Menciona el temor del MDF a una jugada en el cierre de listas.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T21:49:35+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Crónica",
   "autor": "Crónica",
   "tipo": "nota",
