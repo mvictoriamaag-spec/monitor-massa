@@ -209,6 +209,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Paddock News 24",
+  "autor": "Paddock News 24",
+  "tipo": "nota",
+  "titulo": "F1 | Ferrari: Massa también pudo ganar el Mundial de 2007, el recuerdo de Rivola",
+  "texto": "Massimo Rivola recuerda por qué Felipe Massa también pudo aspirar al título de Ferrari en el Mundial de F1 de 2007, ganado por Kimi Räikkönen.",
+  "url": "https://www.paddocknews24.com/es/news-f1/f1-ferrari-massa-tambien-pudo-ganar-el-mundial-de-2007-el-recuerdo-de-rivola/",
+  "publicado": "2026-12-28T14:40:04+00:00",
+  "id": "aacc2a9a3dc5f96a",
+  "titulo_norm": "f1 ferrari massa también pudo ganar el mundial de 2007 el recuerdo de rivola",
+  "resumen": "Massimo Rivola, team principal de Ferrari, recuerda que Felipe Massa pudo pelear el Mundial de F1 de 2007, título que ganó Kimi Räikkönen. Se trata del piloto brasileño, no de Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T09:02:43+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Motorcycle Sports",
   "autor": "Motorcycle Sports",
   "tipo": "nota",
