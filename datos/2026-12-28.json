@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Agencia NOVA",
+  "autor": "Agencia NOVA",
+  "tipo": "nota",
+  "titulo": "Adrián Pérez y el Tinder de la política: reabre chat con Massa, guiño a Talerico y se prueba el traje de vicepresidente",
+  "texto": "José Adrián Pérez vuelve a moverse en el tablero político. El dirigente que supo pasar por la Coalición Cívica ARI (CCA) de Elisa Lilita Carrió, desembarcar en el Frente Renovador (FR) de Sergio Massa, ocupar un cargo de relevancia durante el Gobierno de Mauricio Macri y posteriormente vincularse con Confianza Pública, el espacio de Graciela Ocaña, estaría protagonizando nuevos acercamientos que podrían modificar su ubicación dentro del mapa partidario.",
+  "url": "https://www.agencianova.com/nota.asp?n=2026_12_28&id=177167&id_tiponota=4",
+  "publicado": "2026-12-29T00:09:31+00:00",
+  "id": "6552fd493f807c45",
+  "titulo_norm": "adrián pérez y el tinder de la política reabre chat con massa guiño a talerico y se prueba el traje de vicepresidente",
+  "resumen": "Agencia NOVA describe los nuevos acercamientos político de José Adrián Pérez, exdirigente del Frente Renovador, que reabrió un chat con Sergio Massa. Según la nota, podría cambiar su ubicación en el mapa partidario.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T00:17:01+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Tribuna de Periodistas",
   "autor": "Tribuna de Periodistas",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-28T23:16:37+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "Donald Trump ataca Cuba: las razones del silencio de Sergio Massa",
+  "texto": "La interna del peronismo y los lazos con Washington pesan. Axel Kicillof y Cristina Kirchner repudiaron el ataque de Estados Unidos contra la isla.",
+  "url": "https://www.letrap.com.ar/politica/donald-trump-ataca-cuba-las-razones-del-silencio-sergio-massa-n5429327",
+  "publicado": "2026-12-28T22:10:00+00:00",
+  "id": "427929fb0c42f460",
+  "titulo_norm": "donald trump ataca cuba las razones del silencio de sergio massa",
+  "resumen": "Letra P analiza el silencio de Sergio Massa tras el ataque de Estados Unidos contra Cuba, atribuyéndolo a la interna del peronismo y a sus lazos con Washington. Axel Kicillof y Cristina Kirchner repudiaron la acción.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T00:17:01+00:00"
  },
  {
   "plataforma": "interior",
