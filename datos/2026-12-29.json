@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Mirador Provincial",
+  "autor": "Mirador Provincial",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano criticó el rumbo del Congreso para 2026 y pidió no achicarse ante Milei",
+  "texto": "En una entrevista con El Litoral, el diputado nacional santafesino Diego Giuliano realizó un balance crítico de la labor parlamentaria de 2026 y alertó que en los últimos tres años se perdieron 25.000 puestos de trabajo formales en la provincia. El legislador opositor cuestionó con dureza el impacto de las políticas nacionales en el territorio […]",
+  "url": "https://www.miradorprovincial.com/2026/12/29/diego-giuliano-critico-el-rumbo-del-congreso-para-2026-y-pidio-no-achicarse-ante-milei/",
+  "publicado": "2026-12-29T13:33:13+00:00",
+  "id": "7069eb21cacd90aa",
+  "titulo_norm": "diego giuliano criticó el rumbo del congreso para 2026 y pidió no achicarse ante milei",
+  "resumen": "Diego Giuliano, diputado santafesino, hace un balance crítico de la labor parlamentaria de 2026 en El Litoral. Advierte que se perdieron 25.000 empleos formales en la provincia en tres años y cuestiona con dureza el impacto de las políticas nacionales.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T14:33:23+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Lupa",
   "autor": "La Lupa",
   "tipo": "nota",
