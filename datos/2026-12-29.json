@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "La Política Online",
+  "autor": "La Política Online",
+  "tipo": "nota",
+  "titulo": "Encuesta: Milei pierde el ballotage contra Kicillof o Massa",
+  "texto": "Un sondeo de Haime reveló que el 55% rechaza la reelección del libertario y que Bullrich no le aporta votos como vice.",
+  "url": "https://www.lapoliticaonline.com/politica/encuesta-milei-pierde-el-ballotage-contra-kicillof-o-massa/",
+  "publicado": "2026-12-29T21:18:55+00:00",
+  "id": "aca50d4160738040",
+  "titulo_norm": "encuesta milei pierde el ballotage contra kicillof o massa",
+  "resumen": "La Política Online difunde una encuesta de Haime según la cual el 55% rechaza la reelección de Milei y Bullrich no suma votos como vice. Sondea escenarios de ballotage con Kicillof o Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T21:34:41+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Crónica",
   "autor": "Crónica",
   "tipo": "nota",
