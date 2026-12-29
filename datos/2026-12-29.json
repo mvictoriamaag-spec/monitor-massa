@@ -1,0 +1,34 @@
+[
+ {
+  "plataforma": "portal",
+  "fuente": "El Termometro",
+  "autor": "El Termometro",
+  "tipo": "nota",
+  "titulo": "Ricardo Rij se reunió con Sergio Massa",
+  "texto": "El concejal de Quilmes, Ricardo Rij, se reunió en las últimas horas con Sergio Massa. Lo mostró en sus redes",
+  "url": "https://eltermometroweb.com/2026/12/ricardo-rij-se-reunio-con-sergio-massa/",
+  "publicado": "2026-12-29T12:35:22+00:00",
+  "id": "da088135ad982149",
+  "titulo_norm": "ricardo rij se reunió con sergio massa",
+  "resumen": "El concejal de Quilmes Ricardo Rij se reunió con Sergio Massa y lo difundió en sus redes sociales. La nota registra el encuentro sin detallar su contenido ni alcance político.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T12:48:17+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Que Pasa Web",
+  "autor": "Que Pasa Web",
+  "tipo": "nota",
+  "titulo": "Julio Zamora profundiza su perfil peronista: gestos hacia Kicillof y críticas elípticas a Massa",
+  "texto": "Tras haber competido electoralmente por fuera de Fuerza Patria en 2025, el intendente de Tigre comienza a mostrar definiciones políticas en el marco de la discusión por el liderazgo del peronismo rumbo a las presidenciales de 2027.",
+  "url": "https://www.quepasaweb.com.ar/julio-zamora-profundiza-su-perfil-peronista-gestos-hacia-kicillof-y-criticas-elipticas-a-massa-szn1/",
+  "publicado": "2026-12-29T12:34:54+00:00",
+  "id": "c362b33eb1cd186e",
+  "titulo_norm": "julio zamora profundiza su perfil peronista gestos hacia kicillof y críticas elípticas a massa",
+  "resumen": "El intendente de Tigre, Julio Zamora, muestra definiciones peronistas con gestos hacia Kicillof y críticas elípticas a Sergio Massa en la disputa por el liderazgo del peronismo rumbo a 2027. Tras competir por fuera de Fuerza Patria en 2025.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T12:48:17+00:00"
+ }
+]
