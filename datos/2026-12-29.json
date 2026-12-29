@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "C5N",
+  "autor": "C5N",
+  "tipo": "nota",
+  "titulo": "Diego Giuliano: \"Los fondos hídricos de la provincia fueron timbeados por el Ministro de Finanzas\"",
+  "texto": "El diputado por Santa Fe cuestionó a Luis Caputo por el uso de recursos, alertó por obras frenadas y miles de evacuados en el Litoral y reclamó asistencia estatal.",
+  "url": "https://www.c5n.com/politica/diego-giuliano-los-fondos-hidricos-la-provincia-fueron-timbeados-el-ministro-finanzas-n258384",
+  "publicado": "2026-12-29T23:40:00+00:00",
+  "id": "4afaddb1e620d2d7",
+  "titulo_norm": "diego giuliano los fondos hídricos de la provincia fueron timbeados por el ministro de finanzas",
+  "resumen": "El diputado santafesino Diego Giuliano cuestionó a Luis Caputo por usar fondos hídricos provinciales, alertó por obras frenadas y miles de evacuados en el Litoral y reclamó asistencia estatal.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-29T23:49:50+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Desalambrar",
   "autor": "Desalambrar",
