@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Prensa Mercosur",
+  "autor": "Prensa Mercosur",
+  "tipo": "nota",
+  "titulo": "Estados Unidos: creatina aumenta massa magra e força em adultos de 45 a 65 anos sem treino estruturado",
+  "texto": "Um estudo clínico da Universidade Texas A&M, nos Estados Unidos, indica que a creatina pode trazer ganhos de massa magra e de força mesmo em pessoas que não seguem um programa regular de exercícios.Durante 12…",
+  "url": "https://prensamercosur.org/2026/12/30/estados-unidos-creatina-aumenta-massa-magra-e-forca-em-adultos-de-45-a-65-anos-sem-treino-estruturado/",
+  "publicado": "2026-12-30T16:36:07+00:00",
+  "id": "97b226ccc0f3f9e4",
+  "titulo_norm": "estados unidos creatina aumenta massa magra e for a em adultos de 45 a 65 anos sem treino estruturado",
+  "resumen": "Nota de Prensa Mercosur sobre un estudio de la Universidad Texas A&M: la creatina aumenta la masa magra y la fuerza en adultos de 45 a 65 años sin entrenamiento. 'Massa' es un falso positivo, no refiere a Sergio Massa.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T16:37:18+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Motorsport.com España",
   "autor": "Motorsport.com España",
   "tipo": "nota",
