@@ -17,6 +17,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Conexión 7400",
+  "autor": "Conexión 7400",
+  "tipo": "nota",
+  "titulo": "El Frente Renovador inauguró la nueva sede de la “Casa Eduardo ‘Chino’ Correa”",
+  "texto": "El espacio, ubicado en San Martín 2871, abrió sus puertas este martes con un concurrido acto que contó con la presencia de autoridades, funcionarios y militantes.",
+  "url": "https://lu32.com.ar/locales/el-frente-renovador-inauguro-la-nueva-sede-de-la--casa-eduardo--chino--correa-_a6b343eee81a7620217a96c5d",
+  "publicado": "2026-12-29T23:36:25+00:00",
+  "id": "64f8c083e53261f8",
+  "titulo_norm": "el frente renovador inauguró la nueva sede de la casa eduardo chino correa",
+  "resumen": "Nota de Conexión 7400 que informa la inauguración de la nueva sede del Frente Renovador, la “Casa Eduardo ‘Chino’ Correa”, en San Martín 2871. El acto reunió a autoridades, funcionarios y militantes.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T00:19:54+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Desalambrar",
   "autor": "Desalambrar",
   "tipo": "nota",
