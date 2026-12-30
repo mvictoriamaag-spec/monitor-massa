@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Motorsport.com España",
+  "autor": "Motorsport.com España",
+  "tipo": "nota",
+  "titulo": "El otro Mundial de F1 que Massa pudo ganar más allá de 2008 y que ha caído en el olvido",
+  "texto": "Massimo Rivola, exdirector deportivo de Ferrari, asegura que Felipe Massa era tan rápido como Kimi Räikkönen y que podría haber ganado el Mundial de 2007.",
+  "url": "https://es.motorsport.com/f1/news/rivola-recuerda-otro-mundial-massa-pudo-ganar/10885512/",
+  "publicado": "2026-12-30T14:47:06+00:00",
+  "id": "e536eff8add2dce1",
+  "titulo_norm": "el otro mundial de f1 que massa pudo ganar más allá de 2008 y que ha caído en el olvido",
+  "resumen": "Nota sobre el expiloto de Fórmula 1 Felipe Massa. Massimo Rivola, exdirector deportivo de Ferrari, sostiene que era tan rápido como Kimi Räikkönen y que pudo ganar el Mundial de 2007. No se refiere al dirigente político.",
+  "relevante": 0,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T14:51:58+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "La Noticia Web",
   "autor": "La Noticia Web",
   "tipo": "nota",
