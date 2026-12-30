@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "La Noticia Web",
+  "autor": "La Noticia Web",
+  "tipo": "nota",
+  "titulo": "Sergio Massa, el nombre que congelan los 16 precandidatos a gobernador para el 2027",
+  "texto": "La carrera por la sucesión de Axel Kicillof comenzó mucho antes de lo esperado. Con más de quince dirigentes que ya manifestaron sus intenciones o aparecen en las conversaciones internas, el peronismo bonaerense enfrenta un problema que todavía no consigue resolver: cómo ordenar una disputa que amenaza con convertirse en una competencia multitudinaria. En ese … Continuar leyendo \"Sergio Massa, el nombre que congelan los 16 precandidatos a gobernador para el 2027\"",
+  "url": "https://www.lanoticiaweb.com.ar/sergio-massa-el-nombre-que-congelan-los-16-precandidatos-a-gobernador-para-el-2027/",
+  "publicado": "2026-12-30T13:43:52+00:00",
+  "id": "dda4375cec5e403e",
+  "titulo_norm": "sergio massa el nombre que congelan los 16 precandidatos a gobernador para el 2027",
+  "resumen": "Nota sobre la sucesión de Axel Kicillof en la gobernación bonaerense rumbo a 2027, con más de quince precandidatos. El título dice que esos aspirantes 'congelan' el nombre de Sergio Massa, sin que el texto aclare esa postura.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T14:37:10+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "La Nación",
   "autor": "La Nación",
