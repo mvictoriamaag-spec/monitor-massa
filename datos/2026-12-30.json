@@ -110,5 +110,21 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2026-12-30T12:36:40+00:00"
+ },
+ {
+  "plataforma": "portal",
+  "fuente": "Tucuman24",
+  "autor": "Tucuman24",
+  "tipo": "nota",
+  "titulo": "Milei pierde el ballotage contra Kicillof o Massa",
+  "texto": "Un sondeo de Haime reveló que el 55% rechaza la reelección del libertario y que Bullrich no le aporta votos",
+  "url": "https://tucuman24.com/nota/231137/milei-pierde-el-ballotage-contra-kicillof-o-massa.html",
+  "publicado": "2026-12-30T04:48:03+00:00",
+  "id": "19407e1be2b425cb",
+  "titulo_norm": "milei pierde el ballotage contra kicillof o massa",
+  "resumen": "Nota de Tucumán24 sobre un sondeo de Haime según el cual Milei perdería un ballotage frente a Kicillof o Massa. El 55% rechaza su reelección y Bullrich no le suma votos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T21:23:17+00:00"
  }
 ]
