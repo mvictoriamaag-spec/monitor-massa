@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "En Linea Noticias",
+  "autor": "En Linea Noticias",
+  "tipo": "nota",
+  "titulo": "El Foro Olavarría inauguró la nueva sede de la Casa Eduardo “Chino” Correa con un mensaje de Sergio Massa",
+  "texto": "Imágenes Mauricio Latorre El espacio encabezado por Eduardo Rodríguez abrió sus puertas este martes 29 de diciembre en San Martín 2871. Participaron la jefa de Gabinete, Mercedes Landívar, el ex intendente José Eseverri, concejales y representantes de distintos sectores de Unión por la Patria. En la tarde de este martes 29 de diciembre, desde las […]",
+  "url": "https://enlineanoticias.com.ar/tapa/el-foro-olavarria-inauguro-la-nueva-sede-de-la-casa-eduardo-chino-correa-con-un-mensaje-de-sergio-massa/",
+  "publicado": "2026-12-30T02:56:14+00:00",
+  "id": "c4526e49bd57dd27",
+  "titulo_norm": "el foro olavarría inauguró la nueva sede de la casa eduardo chino correa con un mensaje de sergio massa",
+  "resumen": "El Foro Olavarría inauguró su nueva sede, Casa Eduardo \"Chino\" Correa, con un mensaje de Sergio Massa. Participaron la jefa de Gabinete Mercedes Landívar, el ex intendente José Eseverri y concejales de Unión por la Patria.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T03:05:22+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Página/12",
   "autor": "Página/12",
