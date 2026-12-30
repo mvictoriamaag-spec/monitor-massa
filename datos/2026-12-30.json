@@ -81,6 +81,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "Visión Política",
+  "autor": "Visión Política",
+  "tipo": "nota",
+  "titulo": "Massa le pide a Llaryora unir al peronismo para voltear a Milei en 2027",
+  "texto": "Le ofrece armar las listas nacionales de octubre si el gobernante junta al PJ cordobés",
+  "url": "https://visionpolitica.com.ar/nacionales/massa-le-pide-a-llaryora-unir-al-peronismo-para-voltear-a-milei-en-2027_a6b33fa4d81a7620217a0a538",
+  "publicado": "2026-12-30T17:00:00+00:00",
+  "id": "e4166f89fac1862f",
+  "titulo_norm": "massa le pide a llaryora unir al peronismo para voltear a milei en 2027",
+  "resumen": "Sergio Massa le pide al gobernador Martín Llaryora que una al peronismo cordobés para derrotar a Javier Milei en 2027. A cambio, le ofrece armar las listas nacionales de octubre si Llaryora logra esa unidad.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T22:52:55+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Prensa Mercosur",
   "autor": "Prensa Mercosur",
   "tipo": "nota",
