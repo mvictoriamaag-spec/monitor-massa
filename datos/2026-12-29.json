@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "Página/12",
+  "autor": "Página/12",
+  "tipo": "nota",
+  "titulo": "El peronismo prepara el verano de una campaña que todavía no tiene candidatos",
+  "texto": "Kicillof se moverá entre La Plata y los puntos turísticos bonaerenses. Massa hará base en Pinamar. Sin destino fijo, Máximo Kirchner se asoma. Los pendientes.",
+  "url": "https://www.pagina12.com.ar/2026/12/30/el-peronismo-prepara-el-verano-de-una-campana-que-todavia-no-tiene-candidatos/",
+  "publicado": "2026-12-30T02:30:37+00:00",
+  "id": "e889db2581543d01",
+  "titulo_norm": "el peronismo prepara el verano de una campaña que todavía no tiene candidatos",
+  "resumen": "Nota de Página/12 sobre la estrategia del peronismo para el verano, con una campaña que aún no tiene candidatos definidos. Menciona que Kicillof recorrerá La Plata y puntos turísticos bonaerenses, Massa hará base en Pinamar y Máximo Kirchner podría sumarse sin destino fijo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T02:35:21+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Suburbano Digital",
   "autor": "El Suburbano Digital",
