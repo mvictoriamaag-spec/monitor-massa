@@ -1,5 +1,37 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Sebastián Galmarini ironizó sobre el avance de LLA en Chubut y otros distritos",
+  "texto": "Karina Milei desplazó al diputado César Treffinger y designó interventor a Damián Torres para alinear el partido en Chubut con la Casa Rosada y respaldar a Ignacio Torres.",
+  "url": "https://elintransigente.com/2026/12/30/sebastian-galmarini-ironizo-sobre-avance-lla-chubut-otros-distritos/",
+  "publicado": "2026-12-30T21:57:25+00:00",
+  "id": "678d400cd4e84dfd",
+  "titulo_norm": "sebastián galmarini ironizó sobre el avance de lla en chubut y otros distritos",
+  "resumen": "Sebastián Galmarini ironizó sobre el avance de La Libertad Avanza en Chubut y otros distritos, en una crítica al oficialismo. La nota describe que Karina Milei desplazó a César Treffinger y designó a Damián Torres como interventor del partido para alinearlo con la Casa Rosada.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T22:07:57+00:00"
+ },
+ {
+  "plataforma": "nacional",
+  "fuente": "El Intransigente",
+  "autor": "El Intransigente",
+  "tipo": "nota",
+  "titulo": "Guillermo Michel advirtió por desigualdades y juicios por la ciudadanía por inversión",
+  "texto": "El diputado advirtió que la exclusión para extranjeros naturalizados por inversiones relevantes creará dos tipos de contribuyentes y anticipó que puede derivar en juicios contra el Estado.",
+  "url": "https://elintransigente.com/2026/12/30/diputados-rechazo-pedido-guillermo-michel-modificar-articulo-194/",
+  "publicado": "2026-12-30T21:04:27+00:00",
+  "id": "c18971fcbd9df81c",
+  "titulo_norm": "guillermo michel advirtió por desigualdades y juicios por la ciudadanía por inversión",
+  "resumen": "Guillermo Michel advirtió que excluir a extranjeros naturalizados por inversiones relevantes creará dos tipos de contribuyentes y podría derivar en juicios contra el Estado. Es una declaración crítica del diputado sobre esa medida de ciudadanía por inversión.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T22:07:57+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Chaco Día por Día",
   "autor": "Chaco Día por Día",
