@@ -96,6 +96,22 @@
   "recolectado": "2026-12-30T00:19:54+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "El Chubut",
+  "autor": "El Chubut",
+  "tipo": "nota",
+  "titulo": "Cristian Ayala no descarta que Arcioni integre alguna lista en las próximas elecciones",
+  "texto": "El dirigente del Frente Renovador sostuvo que las candidaturas de la alianza peronista todavía no están definidas y que las propuestas podrán presentarse hasta el 15 de enero.",
+  "url": "https://www.elchubut.com.ar/regionales/2026-12-29-20-32-0-cristian-ayala-no-descarta-que-arcioni-integre-alguna-lista-en-las-proximas-elecciones",
+  "publicado": "2026-12-29T23:32:00+00:00",
+  "id": "d57669c39f053a5c",
+  "titulo_norm": "cristian ayala no descarta que arcioni integre alguna lista en las próximas elecciones",
+  "resumen": "Cristian Ayala, dirigente del Frente Renovador, no descarta que Arcioni integre alguna lista en las próximas elecciones en Chubut. Afirma que las candidaturas de la alianza peronista aún no están definidas y que las propuestas podrán presentarse hasta el 15 de enero.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-30T03:20:21+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Desalambrar",
   "autor": "Desalambrar",
