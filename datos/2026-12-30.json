@@ -113,6 +113,22 @@
  },
  {
   "plataforma": "portal",
+  "fuente": "NotiAR",
+  "autor": "NotiAR",
+  "tipo": "nota",
+  "titulo": "Dólar blue: el “GS7” del Banco Central, el rol de Migueles y un exconcejal alineado con Sergio Massa - Por Nicolás Pizzi",
+  "texto": "El dictamen del fiscal Picardi rescata los mensajes de un grupo de WhatsApp de funcionarios del BCRA; uno de los citados es un dirigente del Frente Renovador&nbsp; El día que allanaron su casa, en diciembre de 2025, Martín Migueles entregó voluntariamente su celular de la marca Apple y la clave para...",
+  "url": "https://www.notiar.com.ar/index.php/component/k2/144327-dolar-blue-el-gs7-del-banco-central-el-rol-de-migueles-y-un-exconcejal-alineado-con-sergio-massa-por-nicolas-pizzi",
+  "publicado": "2026-12-30T14:55:00+00:00",
+  "id": "d4921e3b77356f1e",
+  "titulo_norm": "dólar blue el gs7 del banco central el rol de migueles y un exconcejal alineado con sergio massa por nicolás pizzi",
+  "resumen": "Dictamen del fiscal Picardi que rescata mensajes de un grupo de WhatsApp de funcionarios del BCRA vinculados al dólar blue. Entre los citados hay un dirigente del Frente Renovador y un exconcejal alineado con Massa; Martín Migueles entregó su celular tras un allanamiento.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T12:40:00+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Motorsport.com España",
   "autor": "Motorsport.com España",
   "tipo": "nota",
