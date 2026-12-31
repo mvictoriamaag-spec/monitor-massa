@@ -32,6 +32,22 @@
   "recolectado": "2026-12-31T12:55:05+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Urgente24",
+  "autor": "Urgente24",
+  "tipo": "nota",
+  "titulo": "Tercios Sí / No en Chubut, el tope 15/01/2027 a las 23:59 y Sergio Massa",
+  "texto": "César Treffinger con tiempo hasta el 15/01/2027 a las 23:59 para registrar su candidatura. El PJ, con referencia en Sergio Massa, anhela elecciones de tercios.",
+  "url": "https://urgente24.com/actualidad/tercios-si-no-chubut-el-tope-15012027-las-2359-y-sergio-massa-n639531",
+  "publicado": "2026-12-31T11:56:49+00:00",
+  "id": "3a2877b21d3d12f9",
+  "titulo_norm": "tercios sí no en chubut el tope 15 01 2027 a las 23 59 y sergio massa",
+  "resumen": "Nota sobre el debate por elecciones de tercios en Chubut: el PJ, con referencia en Sergio Massa, anhela esa modalidad. Menciona también el plazo para registrar candidaturas de César Treffinger, con tope el 15/01/2027 a las 23:59.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T13:40:05+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
