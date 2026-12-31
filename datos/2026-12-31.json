@@ -32,6 +32,22 @@
   "recolectado": "2026-12-31T18:25:43+00:00"
  },
  {
+  "plataforma": "interior",
+  "fuente": "HOY ROJAS",
+  "autor": "HOY ROJAS",
+  "tipo": "nota",
+  "titulo": "Sergio Massa se reunió con productores rurales y transportistas en Chacabuco para analizar la caída de rentabilidad del sector",
+  "texto": "",
+  "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52553",
+  "publicado": "2026-12-31T14:59:49+00:00",
+  "id": "72023485f434ad3e",
+  "titulo_norm": "sergio massa se reunió con productores rurales y transportistas en chacabuco para analizar la caída de rentabilidad del ",
+  "resumen": "Sergio Massa se reunió con productores rurales y transportistas en Chacabuco para analizar la caída de rentabilidad del sector. La nota presenta el encuentro como una instancia de escucha y análisis de la situación económica del campo y el transporte.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T20:26:22+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
