@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "interior",
+  "fuente": "El Liberal",
+  "autor": "El Liberal",
+  "tipo": "nota",
+  "titulo": "Kicillof viajará a Brasil para la asunción de Lula y podría reunirse con Massa y Máximo Kirchner",
+  "texto": "El gobernador bonaerense confirmó que participará de la ceremonia prevista para el 5 de enero en Brasilia. Javier Milei no fue invitado, mientras que Victoria Villarruel sí recibió una convocatoria en medio de la tensión diplomática entre ambos países.",
+  "url": "https://www.elliberal.com.ar/nota/102919/2026/12/kicillof-viajara-a-brasil-para-la-asuncion-de-lula-y-podria-reunirse-con-massa-y-maximo-kirchner",
+  "publicado": "2026-12-31T21:45:00+00:00",
+  "id": "7014b43304abc111",
+  "titulo_norm": "kicillof viajará a brasil para la asunción de lula y podría reunirse con massa y máximo kirchner",
+  "resumen": "Kicillof confirmó que viajará a Brasilia para la asunción de Lula, el 5 de enero, y podría reunirse con Sergio Massa y Máximo Kirchner. Milei no fue invitado; Villarruel sí recibió convocatoria, en medio de tensión diplomática.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T22:11:16+00:00"
+ },
+ {
+  "plataforma": "interior",
   "fuente": "Los Andes (Mendoza)",
   "autor": "Los Andes (Mendoza)",
   "tipo": "nota",
