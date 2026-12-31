@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Provincia Noticias",
+  "autor": "Provincia Noticias",
+  "tipo": "nota",
+  "titulo": "Malena Galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la Provincia",
+  "texto": "",
+  "url": "https://provincianoticias.com.ar/nota/23287/malena-galmarini-pidio-ordenar-al-peronismo-y-reclamo-mas-acuerdos-para-impulsar-reformas-en-la-provincia/",
+  "publicado": "2026-12-31T21:56:15+00:00",
+  "id": "302d15cc54ab3ed4",
+  "titulo_norm": "malena galmarini pidió ordenar al peronismo y reclamó más acuerdos para impulsar reformas en la provincia",
+  "resumen": "Malena Galmarini pidió al peronismo que se ordene y reclamó más acuerdos políticos para impulsar reformas en la Provincia de Buenos Aires.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T23:26:18+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "El Liberal",
   "autor": "El Liberal",
