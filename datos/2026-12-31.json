@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Diario Popular",
+  "autor": "Diario Popular",
+  "tipo": "nota",
+  "titulo": "Axel Kicillof viajará a Brasil para la asunción de Lula y se espera por Massa y Máximo Kirchner",
+  "texto": "El gobernador bonaerense participará de la ceremonia del 5 de enero en Brasilia, en medio de la tensión diplomática entre Milei y el mandatario brasileño, que no invitó al presidente argentino.",
+  "url": "https://www.diariopopular.com.ar/politica/axel-kicillof-viajara-brasil-la-asuncion-lula-y-se-espera-massa-y-maximo-kirchner-n936610",
+  "publicado": "2026-12-31T21:21:00+00:00",
+  "id": "f197dcdd7055323d",
+  "titulo_norm": "axel kicillof viajará a brasil para la asunción de lula y se espera por massa y máximo kirchner",
+  "resumen": "Kicillof viajará a Brasilia para la asunción de Lula el 5 de enero, en medio de tensión diplomática con Milei, que no fue invitado. Se espera también la presencia de Sergio Massa y Máximo Kirchner.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T21:34:22+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Diario El Norte - San Nicolás",
   "autor": "Diario El Norte - San Nicolás",
   "tipo": "nota",
