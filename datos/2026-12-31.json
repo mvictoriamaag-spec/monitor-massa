@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Impacto Castex",
+  "autor": "Impacto Castex",
+  "tipo": "nota",
+  "titulo": "Milei aventaja a Kicillof y Massa en dos balotajes, según una encuesta",
+  "texto": "Un relevamiento de Opinaia midió escenarios electorales para 2027 y ubicó al Presidente cinco puntos por encima de Axel Kicillof y ocho sobre Sergio Massa. También registró una mejora en la evaluación de la economía y en la imagen de Javier Milei.",
+  "url": "https://impactocastex.com.ar/politica/24088/milei-aventaja-a-kicillof-y-massa-en-dos-balotajes-segun-una-encuesta",
+  "publicado": "2026-12-31T13:00:12+00:00",
+  "id": "4d2977d5c7f5d552",
+  "titulo_norm": "milei aventaja a kicillof y massa en dos balotajes según una encuesta",
+  "resumen": "Encuesta de Opinaia sobre escenarios electorales para 2027: Milei aventaja a Axel Kicillof por cinco puntos y a Sergio Massa por ocho en balotajes. También mejora su evaluación de la economía y su imagen.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T13:09:59+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Letra P",
   "autor": "Letra P",
