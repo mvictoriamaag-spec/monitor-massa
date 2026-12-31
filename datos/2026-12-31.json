@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "Diario El Norte - San Nicolás",
+  "autor": "Diario El Norte - San Nicolás",
+  "tipo": "nota",
+  "titulo": "Kicillof viajará a Brasil para la asunción de Lula y podría coincidir con Máximo Kirchner y Sergio Massa",
+  "texto": "",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTFQ4WENJaDZCNHc2MzBGa3ZXSUw1TDB3d0lZUWNmM3F2TTNfTzJLSmR5WGY1cDE2TTNVMnJXNGF1R0ZZdUN4OC1tWW9PRGFJa1ZvYW1MTFlLNjc2ME5uT2w2RkltdVpiaFNNQXkxVnRpMXZzQng3UF9hSXBPNGU4RWN5UVVmQnphU3puR1gwUDI4SFptOWtvVUJDNUNPRGxyR1NpRmRfX0dLbnIzOVp0eHpUazV3Wl91ZkNsMVRIdVFKSGZqS2YwLU9BMFU3VTQ?oc=5",
+  "publicado": "2026-12-31T20:38:49+00:00",
+  "id": "e5572060b0871f3a",
+  "titulo_norm": "kicillof viajará a brasil para la asunción de lula y podría coincidir con máximo kirchner y sergio massa",
+  "resumen": "Kicillof viajaría a Brasil para la asunción de Lula, donde podría coincidir con Máximo Kirchner y Sergio Massa. La nota pone a Massa como posible presente en el mismo evento, sin confirmar la asistencia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T20:56:12+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
