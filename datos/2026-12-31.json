@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Tribuna de Periodistas",
+  "autor": "Tribuna de Periodistas",
+  "tipo": "nota",
+  "titulo": "Dólares y cuevas “truchas”: cómo es el millonario entramado vinculado a hombres de Alberto y Massa",
+  "texto": "La trama empezó en pleno cepo, cuando nadie podía comprar dólares oficiales… o apenas unas migajas. Entonces, un puñado de allegados al poder, principalmente a Sergio Massa",
+  "url": "https://periodicotribuna.com.ar/dolares-y-cuevas-truchas-investigan-un-millonario-entramado-vinculado-a-hombres-de-alberto-y-massa/",
+  "publicado": "2026-12-31T17:02:36+00:00",
+  "id": "bfe47f35ba2180cc",
+  "titulo_norm": "dólares y cuevas truchas cómo es el millonario entramado vinculado a hombres de alberto y massa",
+  "resumen": "Tribuna de Periodistas describe un entramado de compra de dólares y \"cuevas\" durante el cepo cambiario, en el que allegados al poder, principalmente Sergio Massa, aparecen como protagonistas. El texto disponible es breve y no detalla más hechos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T18:25:43+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Impacto Castex",
   "autor": "Impacto Castex",
   "tipo": "nota",
