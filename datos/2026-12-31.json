@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Letra P",
+  "autor": "Letra P",
+  "tipo": "nota",
+  "titulo": "La autarquía judicial, víctima del conflicto entre Axel Kicillof, La Cámpora y el Frente Renovador",
+  "texto": "La pelea por los proyectos legislativos que buscan modificar el mapa judicial de la provincia de Buenos Aires desplazó una discusión histórica.",
+  "url": "https://www.letrap.com.ar/judiciales/la-autarquia-judicial-victima-del-conflicto-axel-kicillof-la-campora-y-el-frente-renovador-n5429324",
+  "publicado": "2026-12-31T12:13:00+00:00",
+  "id": "199eca5b5f81c17b",
+  "titulo_norm": "la autarquía judicial víctima del conflicto entre axel kicillof la cámpora y el frente renovador",
+  "resumen": "Nota que describe el conflicto entre Axel Kicillof, La Cámpora y el Frente Renovador por proyectos que modifican el mapa judicial bonaerense, desplazando una discusión histórica sobre la autarquía judicial. El Frente Renovador aparece como uno de los actores en pugna.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T12:55:05+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Clarin.com",
   "autor": "Clarin.com",
   "tipo": "nota",
