@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Los Andes (Mendoza)",
+  "autor": "Los Andes (Mendoza)",
+  "tipo": "nota",
+  "titulo": "Asunción de Lula en Brasil: posible encuentro entre Kicillof, Máximo y Massa, y una invitación a Villarruel por encima de Milei",
+  "texto": "El gobernador bonaerense confirmó que estará en Brasilia el 5 de enero. También se espera la presencia de Sergio Massa y Máximo Kirchner, mientras que Cristina Kirchner no podrá asistir por su prisión domiciliaria.",
+  "url": "https://www.losandes.com.ar/politica/asuncion-lula-brasil-posible-encuentro-kicillof-maximo-y-massa-y-una-invitacion-villarruel-encima-milei-n6019907",
+  "publicado": "2026-12-31T21:39:00+00:00",
+  "id": "4356837f796231c4",
+  "titulo_norm": "asunción de lula en brasil posible encuentro entre kicillof máximo y massa y una invitación a villarruel por encima de m",
+  "resumen": "Nota de Los Andes sobre la asunción de Lula en Brasil, donde se espera a Kicillof, Máximo Kirchner y Sergio Massa. Se menciona además una invitación a Villarruel por encima de Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T21:56:20+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Diario Popular",
   "autor": "Diario Popular",
