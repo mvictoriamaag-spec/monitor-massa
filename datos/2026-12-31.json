@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "nacional",
+  "fuente": "TN",
+  "autor": "TN",
+  "tipo": "nota",
+  "titulo": "Axel Kicillof confirmó que irá a la asunción de Lula en Brasil y se esperan las presencias de Máximo Kirchner y Massa",
+  "texto": "El gobernador bonaerense viajará el 5 de enero a la capital del país vecino para la ceremonia de jura, donde Javier Milei no fue invitado en medio de la crisis diplomática que atraviesan ambas administraciones.",
+  "url": "https://tn.com.ar/politica/2026/12/31/axel-kicillof-confirmo-que-ira-a-la-asuncion-de-lula-en-brasil-y-se-esperan-las-presencias-de-maximo-kirchner-y-massa/",
+  "publicado": "2026-12-31T20:08:10+00:00",
+  "id": "b3f7ccedeace3a49",
+  "titulo_norm": "axel kicillof confirmó que irá a la asunción de lula en brasil y se esperan las presencias de máximo kirchner y massa",
+  "resumen": "Kicillof confirmó que viajará el 5 de enero a Brasil para la asunción de Lula, donde Milei no fue invitado por la crisis diplomática. El título anticipa la presencia de Massa y Máximo Kirchner.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2026-12-31T20:10:51+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "Tribuna de Periodistas",
   "autor": "Tribuna de Periodistas",
