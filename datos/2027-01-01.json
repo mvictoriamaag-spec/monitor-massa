@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "InfoPlatense",
+  "autor": "InfoPlatense",
+  "tipo": "nota",
+  "titulo": "Milei no fue invitado a la asunción de Lula, pero Kicillof, Villarruel, Massa y Macri sí",
+  "texto": "El presidente brasileño asume su nuevo mandato el 5 de enero en Brasilia. Kicillof va a estar: será su primera […]",
+  "url": "https://www.infoplatense.com.ar/milei-no-fue-invitado-a-la-asuncion-de-lula-pero-kicillof-villarruel-massa-y-macri-si/",
+  "publicado": "2027-01-01T19:26:38+00:00",
+  "id": "2a843ecbf09a228c",
+  "titulo_norm": "milei no fue invitado a la asunción de lula pero kicillof villarruel massa y macri sí",
+  "resumen": "Nota sobre la asunción de Lula en Brasilia del 5 de enero: Milei no fue invitado, mientras que Kicillof, Villarruel, Massa y Macri sí lo fueron. Massa aparece como invitado al acto, sin declaraciones propias.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-01T19:28:15+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "El Destape",
   "autor": "El Destape",
