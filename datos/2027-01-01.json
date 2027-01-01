@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "617 News",
+  "autor": "617 News",
+  "tipo": "nota",
+  "titulo": "Kicillof, Massa y Máximo: la asunción de Lula puede convertirse en una foto política del peronismo",
+  "texto": "Kicillof viajará a Brasil para la asunción de Lula y podría coincidir con Massa y Máximo Kirchner. Milei no fue invitado, pero sí Villarruel.",
+  "url": "https://617.news/kicillof-massa-maximo-kirchner-asuncion-lula/",
+  "publicado": "2027-01-01T19:46:42+00:00",
+  "id": "71bd59b9291a654d",
+  "titulo_norm": "kicillof massa y máximo la asunción de lula puede convertirse en una foto política del peronismo",
+  "resumen": "Kicillof viajará a Brasil para la asunción de Lula y podría coincidir allí con Massa y Máximo Kirchner, lo que podría convertirse en una foto política del peronismo. Milei no fue invitado; Villarruel sí.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-01T19:58:26+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "InfoPlatense",
   "autor": "InfoPlatense",
   "tipo": "nota",
@@ -14,6 +30,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2027-01-01T19:28:15+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Diario Huarpe",
+  "autor": "Diario Huarpe",
+  "tipo": "nota",
+  "titulo": "Gioja rompió la veda y pidió por Massa y Rossi",
+  "texto": "Huarpe",
+  "url": "https://www.diariohuarpe.com/tag/de-rossi-con-foto",
+  "publicado": "2027-01-01T16:40:12+00:00",
+  "id": "5b6eda0f73d1755d",
+  "titulo_norm": "gioja rompió la veda y pidió por massa y rossi",
+  "resumen": "Gioja rompió la veda y pidió por Massa y Rossi, en una intervención pública que muestra apoyo político a ambos dirigentes. La nota tiene poco texto y el detalle surge solo del título.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-01T19:58:26+00:00"
  },
  {
   "plataforma": "nacional",
