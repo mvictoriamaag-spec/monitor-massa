@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Zona Norte Diario Online",
+  "autor": "Zona Norte Diario Online",
+  "tipo": "nota",
+  "titulo": "Tigre: Zamora denunció una maniobra con bots y lanzó una indirecta al massismo: “La ventajita de siempre”",
+  "texto": "El intendente de Tigre aseguró que inundaron sus redes sociales con comentarios favorables en árabe e inglés para instalar la idea de que había contratado cuentas falsas. Habló de “política berreta” y puso en duda el origen de los recursos destinados a la maniobra. El intendente de Tigre, Julio Zamora,…",
+  "url": "https://www.zonanortediario.com.ar/01/01/2027/tigre-zamora-denuncio-una-maniobra-con-bots-y-lanzo-una-indirecta-al-massismo-la-ventajita-de-siempre/",
+  "publicado": "2027-01-01T22:40:57+00:00",
+  "id": "9ea360bf647d5fcf",
+  "titulo_norm": "tigre zamora denunció una maniobra con bots y lanzó una indirecta al massismo la ventajita de siempre",
+  "resumen": "El intendente de Tigre, Julio Zamora, denunció que inundaron sus redes con comentarios favorables en árabe e inglés para instalar que contrató cuentas falsas. Lanzó una indirecta al massismo («la ventajita de siempre») y cuestionó el origen de los recursos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-01T23:13:44+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
   "tipo": "nota",
