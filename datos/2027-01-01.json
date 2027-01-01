@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "HolaSalta Noticias",
+  "autor": "HolaSalta Noticias",
+  "tipo": "nota",
+  "titulo": "El peronismo ante el año electoral: la interna entre Kicillof y Massa con Cristina Kirchner",
+  "texto": "",
+  "url": "https://holasalta.com/post/el-peronismo-ante-el-ano-electoral-la-interna-entre-kicillof-y-massa-con-cristina-kirchner/",
+  "publicado": "2027-01-01T06:26:08+00:00",
+  "id": "337ff956b5f56fed",
+  "titulo_norm": "el peronismo ante el año electoral la interna entre kicillof y massa con cristina kirchner",
+  "resumen": "Nota que aborda la interna del peronismo de cara al año electoral, con foco en la disputa entre Kicillof y Sergio Massa en relación con Cristina Kirchner.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-01T06:41:59+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Infobae",
   "autor": "Infobae",
