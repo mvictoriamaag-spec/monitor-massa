@@ -32,6 +32,22 @@
   "recolectado": "2027-01-01T21:13:29+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Radio Gol",
+  "autor": "Radio Gol",
+  "tipo": "nota",
+  "titulo": "José Luis Manzano calificó con un «9 u 8,50» la gestión de Milei y marcó su crítica a la devaluación de Massa",
+  "texto": "José Luis Manzano calificó con un «9 u 8,50» la gestión de Milei y marcó su crítica a la devaluación de Massa",
+  "url": "https://www.radiogol.com.ar/politica/jose-luis-manzano-califico-con-un-9-u-850-la-gestion-de-milei-y-marco-su-critica-a-la-devaluacion-de-massa-240933/",
+  "publicado": "2027-01-01T20:27:17+00:00",
+  "id": "a8445f21ce611332",
+  "titulo_norm": "josé luis manzano calificó con un 9 u 8 50 la gestión de milei y marcó su crítica a la devaluación de massa",
+  "resumen": "José Luis Manzano calificó la gestión de Javier Milei con un «9 u 8,50» y, al mismo tiempo, criticó la devaluación impulsada durante la gestión de Sergio Massa como ministro de Economía.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-01T23:58:45+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Uno (Mendoza)",
   "autor": "Diario Uno (Mendoza)",
