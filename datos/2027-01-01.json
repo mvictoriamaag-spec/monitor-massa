@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario Uno (Mendoza)",
+  "autor": "Diario Uno (Mendoza)",
+  "tipo": "nota",
+  "titulo": "Kicillof confirmó que irá a la asunción de Lula: esperan a Sergio Massa y Máximo Kirchner",
+  "texto": "El gobernador Axel Kicillof viajará a Brasilia para la asunción de Luiz Inácio Lula da Silva en medio de tensiones diplomáticas bilaterales.",
+  "url": "https://www.diariouno.com.ar/politica/kicillof-confirmo-que-ira-la-asuncion-lula-esperan-sergio-massa-y-maximo-kirchner-n1631566",
+  "publicado": "2027-01-01T20:23:00+00:00",
+  "id": "bf977d6f62250925",
+  "titulo_norm": "kicillof confirmó que irá a la asunción de lula esperan a sergio massa y máximo kirchner",
+  "resumen": "Kicillof viajará a Brasilia para la asunción de Lula en medio de tensiones diplomáticas bilaterales. El titular indica que se espera la presencia de Sergio Massa y Máximo Kirchner en el acto.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-01T20:28:23+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "617 News",
   "autor": "617 News",
