@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "Olé",
+  "autor": "Olé",
+  "tipo": "nota",
+  "titulo": "El hijo de Massa demuestra que lleva la conducción en la sangre",
+  "texto": "<p>Alta velocidad en su casa, un fenómeno<br _mce_bogus=\"1\"></p>",
+  "url": "https://www.ole.com.ar/autos/hijo-massa-demuestra-lleva-conduccion-sangre_3_r1-_Cbkq1M.html",
+  "publicado": "2027-01-01T02:57:25+00:00",
+  "id": "381c16e7d3995e96",
+  "titulo_norm": "el hijo de massa demuestra que lleva la conducción en la sangre",
+  "resumen": "Nota de Olé sobre el hijo de Sergio Massa, presentado como alguien que lleva la conducción en la sangre por su desempeño a alta velocidad. Es contenido de tono familiar y deportivo, sin aspectos políticos.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-01T03:56:49+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Provincia Noticias",
   "autor": "Provincia Noticias",
   "tipo": "nota",
