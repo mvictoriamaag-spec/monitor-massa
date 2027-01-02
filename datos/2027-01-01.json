@@ -16,6 +16,22 @@
   "recolectado": "2027-01-01T23:13:44+00:00"
  },
  {
+  "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\"",
+  "texto": "El empresario y ex ministro del Interior de Carlos Saúl Menem elogió la gestión libertaria. También habló de Axel Kicillof y de Sergio Massa.",
+  "url": "https://www.clarin.com/politica/jose-luis-manzano-puso-9-gobierno-milei-destaco-velocidad-ajuste-vio-disciplina-fiscal-monetaria_0_Mxch8FfkpV.html",
+  "publicado": "2027-01-01T22:12:42+00:00",
+  "id": "799fc3f79b369c95",
+  "titulo_norm": "josé luis manzano le puso un 9 al gobierno de milei y destacó la velocidad del ajuste nunca se vio esta disciplina fisca",
+  "resumen": "El empresario y ex ministro del Interior José Luis Manzano le pone un 9 a la gestión de Milei y destaca la velocidad del ajuste y la disciplina fiscal y monetaria. La nota dice también que habló de Axel Kicillof y de Sergio Massa, sin detallar lo que dijo sobre Massa.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T00:28:49+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "El Intransigente",
   "autor": "El Intransigente",
