@@ -112,6 +112,22 @@
   "recolectado": "2027-01-01T19:28:15+00:00"
  },
  {
+  "plataforma": "portal",
+  "fuente": "Primera Edición",
+  "autor": "Primera Edición",
+  "tipo": "nota",
+  "titulo": "Kicillof asistirá a la asunción de Lula que invitó a Sergio Massa, Mauricio Macri y Victoria Villarruel",
+  "texto": "El gobernador de Buenos Aires, Axel Kicillof, confirmó su asistencia a la asunción del presidente de Brasil, Luiz Inácio Lula da Silva, el próximo 5 de enero en Brasilia. La confirmación del líder bonaerense se da luego de que Lula no invitara al mandatario argentino, Javier Milei, a la ceremonia, pero sí a la vicepresidenta Victoria Villarruel.",
+  "url": "https://www.primeraedicion.com.ar/nota/101173693/kicillof-asistira-a-la-asuncion-de-lula-que-invito-a-sergio-massa-mauricio-macri-y-victoria-villarruel/",
+  "publicado": "2027-01-01T18:55:11+00:00",
+  "id": "eb9c65024086d339",
+  "titulo_norm": "kicillof asistirá a la asunción de lula que invitó a sergio massa mauricio macri y victoria villarruel",
+  "resumen": "Kicillof confirmó que asistirá a la asunción de Lula da Silva el 5 de enero en Brasilia. Lula invitó a Sergio Massa, Mauricio Macri y Victoria Villarruel, pero no a Javier Milei.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T01:29:21+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario Huarpe",
   "autor": "Diario Huarpe",
