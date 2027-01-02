@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "dataene.com.ar",
+  "autor": "dataene.com.ar",
+  "tipo": "nota",
+  "titulo": "Lula invitó a Kicillof, Massa y Villarruel y dejó afuera a Milei",
+  "texto": "La ceremonia será el 5 de enero en Brasilia. También se espera a Máximo Kirchner, mientras Cristina Kirchner cumple prisión domiciliaria.",
+  "url": "https://dataene.com.ar/nota/17560/lula-invito-a-kicillof-massa-y-villarruel-y-dejo-afuera-a-milei",
+  "publicado": "2027-01-02T13:05:22+00:00",
+  "id": "4fb8fefa9fd4b3c2",
+  "titulo_norm": "lula invitó a kicillof massa y villarruel y dejó afuera a milei",
+  "resumen": "Nota breve sobre la invitación de Lula a la ceremonia del 5 de enero en Brasilia, donde figuran Kicillof, Massa y Villarruel, y se deja afuera a Milei. Se menciona además que se espera a Máximo Kirchner.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T13:15:36+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "InfoBAN",
   "autor": "InfoBAN",
