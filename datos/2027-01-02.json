@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Perfil",
+  "autor": "Perfil",
+  "tipo": "nota",
+  "titulo": "Encuesta: midieron tres escenarios de balotaje y en todos el gran ganador es el Gobierno",
+  "texto": "La consultora Synopis evaluó a Javier Milei y Patricia Bullrich enfrentándose en eventuales desempates con Axel Kicillof o Sergio Massa. El oficialismo obtuvo mejores números que en meses anteriores de 2026. Leer más",
+  "url": "https://www.perfil.com/politica/encuesta-midieron-tres-escenarios-de-balotaje-y-en-todos-el-gran-ganador-es-el-gobierno-aLErB7N3Kg4S",
+  "publicado": "2027-01-02T08:30:00+00:00",
+  "id": "6fed7bb2b92dc644",
+  "titulo_norm": "encuesta midieron tres escenarios de balotaje y en todos el gran ganador es el gobierno",
+  "resumen": "Encuesta de la consultora Synopsis que midió tres escenarios de balotaje con Javier Milei y Patricia Bullrich frente a Axel Kicillof o Sergio Massa. Según la nota, el Gobierno obtuvo mejores números que en meses anteriores de 2026.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T08:45:03+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "TN",
   "autor": "TN",
   "tipo": "nota",
