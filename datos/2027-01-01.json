@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "portal",
+  "fuente": "NewsDigitales",
+  "autor": "NewsDigitales",
+  "tipo": "nota",
+  "titulo": "Milei negó un \"plan platita\" y un hombre de Massa lo cruzó: por qué dice que ya lo hizo",
+  "texto": "",
+  "url": "https://www.newsdigitales.com/politica/353977-milei-nego-un-plan-platita-y-un-hombre-de-massa-lo-cruzo-por-que-dice-que-ya-lo-hizo/",
+  "publicado": "2027-01-02T01:30:00+00:00",
+  "id": "2e36b537d65cec21",
+  "titulo_norm": "milei negó un plan platita y un hombre de massa lo cruzó por qué dice que ya lo hizo",
+  "resumen": "Milei negó la existencia de un \"plan platita\" y un hombre de Sergio Massa lo cruzó, sosteniendo que el Gobierno ya lo habría implementado. Crítica del massismo al presidente.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T01:44:38+00:00"
+ },
+ {
+  "plataforma": "portal",
   "fuente": "Zona Norte Diario Online",
   "autor": "Zona Norte Diario Online",
   "tipo": "nota",
