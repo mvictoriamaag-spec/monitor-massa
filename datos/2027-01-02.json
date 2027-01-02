@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "Diario El Norte - San Nicolás",
+  "autor": "Diario El Norte - San Nicolás",
+  "tipo": "nota",
+  "titulo": "Asunción de Lula: Kicillof, Villarruel, Macri y Massa viajan a Brasilia; Milei no fue invitado",
+  "texto": "",
+  "url": "https://diarioelnorte.com.ar/asuncion-de-lula-kicillof-villarruel-macri-y-massa-viajan-a-brasilia-milei-no-fue-invitado/",
+  "publicado": "2027-01-02T13:32:18+00:00",
+  "id": "a6d497c51dce72c1",
+  "titulo_norm": "asunción de lula kicillof villarruel macri y massa viajan a brasilia milei no fue invitado",
+  "resumen": "Sergio Massa viajará a Brasilia junto a Kicillof, Villarruel y Macri para la asunción de Lula da Silva. La nota señala que Milei no fue invitado a la ceremonia.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T13:45:39+00:00"
+ },
+ {
   "plataforma": "portal",
   "fuente": "dataene.com.ar",
   "autor": "dataene.com.ar",
@@ -30,6 +46,22 @@
   "relevante": 1,
   "resumen_ia": true,
   "recolectado": "2027-01-02T13:00:33+00:00"
+ },
+ {
+  "plataforma": "interior",
+  "fuente": "Chaco Día por Día",
+  "autor": "Chaco Día por Día",
+  "tipo": "nota",
+  "titulo": "Michel: “El gobierno baja impuestos a las lanchas de lujo mientras castiga a las pymes y a los laburantes”",
+  "texto": "El diputado nacional Guillermo Michel cuestionó la política tributaria del gobierno y afirmó que las rebajas de impuestos beneficiaron a los sectores de mayores recursos, mientras que el costo recayó sobre los trabajadores, los jubilados y las pymes. “El gobierno baja impuestos a las lanchas de lujo mientras castiga a las pymes y a los laburantes”, sostuvo el legislador entrerriano en declaraciones a programas de streaming. Michel rechazó el discurso oficial sobre la baja de la presión fiscal y señaló que los alivios se concentraron en dos tributos: Bienes Personales para cuentas en el exterior, “que benefició a 10.000 personas”, y el impuesto a embarcaciones y aeronaves. El referente del Frente Renovador mencionó además la reducción del impuesto a los autos de alta gama, la quita de Ganancias “a los extranjeros que compran la ciudadanía argentina” y las ventajas del Régimen de Incentivo para Grandes Inversiones (RIGI), que, según dijo, “les bajó ganancias, IVA, derechos de importación y exportación a las mineras, petroleras y otras inversiones concentradas”. Sobre el denominado Súper RIGI, objetó que “les baja las contribuciones patronales a las inversiones tecnológicas, como si lo necesitaran”. De acuerdo con su planteo, ese gasto tributario “representa, en promedio y con los proyectos en ejecución, 1,5 puntos del PBI”. “La pregunta es ¿cómo compensó esa baja de recaudación?”, planteó el diputado, y respondió que el gobierno “les subió el Impuesto a las Ganancias a 1 millón",
+  "url": "https://chacodiapordia.com/michel-el-gobierno-baja-impuestos-a-las-lanchas-de-lujo-mientras-castiga-a-las-pymes-y-a-los-laburantes/",
+  "publicado": "2027-01-02T10:40:45+00:00",
+  "id": "3cd977cfcdcecdc8",
+  "titulo_norm": "michel el gobierno baja impuestos a las lanchas de lujo mientras castiga a las pymes y a los laburantes",
+  "resumen": "El diputado nacional Guillermo Michel, del Frente Renovador, criticó la política tributaria del gobierno: dijo que las rebajas favorecieron a lanchas de lujo, grandes inversiones y extranjeros, mientras se castigó a pymes, trabajadores y jubilados.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T13:45:39+00:00"
  },
  {
   "plataforma": "nacional",
