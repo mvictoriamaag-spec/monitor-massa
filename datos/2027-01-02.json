@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "interior",
+  "fuente": "InfoBAN",
+  "autor": "InfoBAN",
+  "tipo": "nota",
+  "titulo": "Julio Zamora denunció una operación con bots y apuntó indirectamente contra el massismo",
+  "texto": "Política | El intendente cuestionó la aparición de comentarios de cuentas presuntamente falsas en sus redes sociales y aseguró que buscan perjudicar su imagen. Sin mencionar a Sergio Massa, habló de “la ventajita de siempre”. El intendente de Tigre, Julio Zamora, comenzó el 2027 con fuertes cuestionamientos hacia sus adversarios políticos tras…",
+  "url": "https://www.infoban.com.ar/02/01/2027/julio-zamora-denuncio-una-operacion-con-bots-y-apunto-indirectamente-contra-el-massismo/",
+  "publicado": "2027-01-02T12:26:00+00:00",
+  "id": "601df275c91b75c6",
+  "titulo_norm": "julio zamora denunció una operación con bots y apuntó indirectamente contra el massismo",
+  "resumen": "El intendente de Tigre, Julio Zamora, denunció comentarios de cuentas presuntamente falsas en sus redes y habló de una operación para dañar su imagen. Sin nombrar a Sergio Massa, sus dichos apuntan indirectamente contra el massismo.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T13:00:33+00:00"
+ },
+ {
   "plataforma": "nacional",
   "fuente": "Clarín",
   "autor": "Clarín",
