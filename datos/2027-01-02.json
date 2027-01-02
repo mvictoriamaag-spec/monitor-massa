@@ -1,5 +1,21 @@
 [
  {
+  "plataforma": "portal",
+  "fuente": "DameNoticias",
+  "autor": "DameNoticias",
+  "tipo": "nota",
+  "titulo": "La agenda política del verano: Milei busca posicionarse, Kicillof evita definiciones y Massa prepara su estrategia",
+  "texto": "",
+  "url": "https://www.damenoticias.com/nota/663929-la-agenda-politica-del-verano-milei-busca-posicionarse-kicillof-evita-definiciones-y-massa-prepara-su-estrategia",
+  "publicado": "2027-01-02T14:31:41+00:00",
+  "id": "aec7e9bb61385562",
+  "titulo_norm": "la agenda política del verano milei busca posicionarse kicillof evita definiciones y massa prepara su estrategia",
+  "resumen": "Nota de agenda política de verano que ubica a Sergio Massa preparando su estrategia, junto a Milei buscando posicionarse y Kicillof evitando definiciones. Aparece como actor político en la coyuntura.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T14:46:01+00:00"
+ },
+ {
   "plataforma": "interior",
   "fuente": "Diario El Norte - San Nicolás",
   "autor": "Diario El Norte - San Nicolás",
