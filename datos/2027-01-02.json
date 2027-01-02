@@ -1,6 +1,22 @@
 [
  {
   "plataforma": "nacional",
+  "fuente": "Clarín",
+  "autor": "Clarín",
+  "tipo": "nota",
+  "titulo": "Sin Milei, el peronismo tendrá su primera oportunidad de mostrar una foto de unidad en la asunción de Lula",
+  "texto": "Axel Kicillof, Sergio Massa y Máximo Kirchner fueron invitados a la ceremonia del próximo 5 de enero en Brasilia, en el comienzo de un año electoral en Argentina. El mandatario brasileño también invitó a Cristina Kirchner y a Victoria Villarruel. Dejó afuera a Javier Milei en medio de la crisis diplomática entre ambos países.",
+  "url": "https://www.clarin.com/politica/milei-peronismo-primera-oportunidad-mostrar-foto-unidad-asuncion-lula_0_KstFiGzgIL.html",
+  "publicado": "2027-01-02T09:00:24+00:00",
+  "id": "f0f4b3a4a1e3edc6",
+  "titulo_norm": "sin milei el peronismo tendrá su primera oportunidad de mostrar una foto de unidad en la asunción de lula",
+  "resumen": "Clarín informa que Axel Kicillof, Sergio Massa y Máximo Kirchner fueron invitados a la asunción de Lula en Brasilia el 5 de enero, en un año electoral argentino. Lula también invitó a Cristina Kirchner y Victoria Villarruel, pero dejó afuera a Javier Milei por la crisis diplomática.",
+  "relevante": 1,
+  "resumen_ia": true,
+  "recolectado": "2027-01-02T11:30:19+00:00"
+ },
+ {
+  "plataforma": "nacional",
   "fuente": "Perfil",
   "autor": "Perfil",
   "tipo": "nota",
